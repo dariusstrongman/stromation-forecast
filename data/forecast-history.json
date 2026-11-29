@@ -6930,6 +6930,139 @@
       },
       "biggestChange": "Production worker intelligence and Alex outage monitoring are enabled, and Stromation #385 merged a unified designer budget/resume system, but no new independently accepted premium website is evidenced.",
       "method": "Nov 28: independently checked canonical main commits, updated/open PRs, deployment flag snapshot, reported staging/production smoke, audit replay, designer merge-train comments, combined CI status and recent workflow runs. Increased readiness for verified deployment and implemented worker/recovery changes, not for unproven full website quality. Scores 89/85/66."
+    },
+    {
+      "date": "2026-11-29",
+      "asOf": "2026-11-29T05:56:51-06:00",
+      "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
+      "milestones": {
+        "v1": {
+          "name": "V1 readiness",
+          "current": 82,
+          "confidence": "medium",
+          "status": "Website checkout intentionally closed; no accepted post-fix site and automatic release gates disabled.",
+          "summary": "Nov 29: businessbuilder main 2bb5a0d1d; repo-captured production web :525/worker :357 on 762872fdc includes #1318 and #1319. #1300 merged website/business checkout closure unless WEBSITE_BUILDS_OPEN=true; builder paused and no new accepted post-fix site. #1298 merged founder invite-only admission. #1287 disabled automatic CI and deploy gates; current combined status empty. #1318 reports same-bank 40 fresh cloud exam items: main 6.75 vs branch 7.50, 0 inventions/unsafe actions, Maya 6.75, Alex 7.38, Jordan 8.50, Avery 7.25, Richard 7.62; this is controlled exam, not repeated live outcomes. #1306 remains open after failing held-out improvement. #1288/#1297 report deployed onboarding extractor, team books, document extraction, statement import, GuardDuty quarantine scan and spend-guard alarm. #1307 production Composio environment flip crashed startup and auto-rolled back to staging configuration; calendar capability flags on but provider-backed outcome unproven. #1303/#1304/#1319 repair owner-journey discrepancies, #1308/#1311 dashboard latency, #1313/#1314 socket errors; targeted tests, no full release gate. #1317 restored staging Spot after ~65s interruptions, accepted noncustomer staging risk. #1278 merged Fargate cancellation and stop-on-deploy. Stromation unchanged 8e10dfebf5, CodeBuild green; no new accepted site or autonomous recovery proof, no SaaS/custom-agent delivery or economics measurement. Website and acquisition readiness decline due to explicit pause, not an assertion that renderer code broke."
+        },
+        "v2": {
+          "name": "V2 readiness",
+          "current": 83,
+          "confidence": "medium",
+          "status": "Worker exam and deployed tools improved; website pause, integration rollback and missing full release gate offset gains.",
+          "summary": "Nov 29: businessbuilder main 2bb5a0d1d; repo-captured production web :525/worker :357 on 762872fdc includes #1318 and #1319. #1300 merged website/business checkout closure unless WEBSITE_BUILDS_OPEN=true; builder paused and no new accepted post-fix site. #1298 merged founder invite-only admission. #1287 disabled automatic CI and deploy gates; current combined status empty. #1318 reports same-bank 40 fresh cloud exam items: main 6.75 vs branch 7.50, 0 inventions/unsafe actions, Maya 6.75, Alex 7.38, Jordan 8.50, Avery 7.25, Richard 7.62; this is controlled exam, not repeated live outcomes. #1306 remains open after failing held-out improvement. #1288/#1297 report deployed onboarding extractor, team books, document extraction, statement import, GuardDuty quarantine scan and spend-guard alarm. #1307 production Composio environment flip crashed startup and auto-rolled back to staging configuration; calendar capability flags on but provider-backed outcome unproven. #1303/#1304/#1319 repair owner-journey discrepancies, #1308/#1311 dashboard latency, #1313/#1314 socket errors; targeted tests, no full release gate. #1317 restored staging Spot after ~65s interruptions, accepted noncustomer staging risk. #1278 merged Fargate cancellation and stop-on-deploy. Stromation unchanged 8e10dfebf5, CodeBuild green; no new accepted site or autonomous recovery proof, no SaaS/custom-agent delivery or economics measurement. Website and acquisition readiness decline due to explicit pause, not an assertion that renderer code broke."
+        },
+        "v3": {
+          "name": "V3 / Full 10/10 vision",
+          "current": 65,
+          "confidence": "medium",
+          "status": "Worker and customer-flow improvements offset by website launch pause and weaker release assurance; SaaS, custom agents and economics unproven.",
+          "summary": "Nov 29: businessbuilder main 2bb5a0d1d; repo-captured production web :525/worker :357 on 762872fdc includes #1318 and #1319. #1300 merged website/business checkout closure unless WEBSITE_BUILDS_OPEN=true; builder paused and no new accepted post-fix site. #1298 merged founder invite-only admission. #1287 disabled automatic CI and deploy gates; current combined status empty. #1318 reports same-bank 40 fresh cloud exam items: main 6.75 vs branch 7.50, 0 inventions/unsafe actions, Maya 6.75, Alex 7.38, Jordan 8.50, Avery 7.25, Richard 7.62; this is controlled exam, not repeated live outcomes. #1306 remains open after failing held-out improvement. #1288/#1297 report deployed onboarding extractor, team books, document extraction, statement import, GuardDuty quarantine scan and spend-guard alarm. #1307 production Composio environment flip crashed startup and auto-rolled back to staging configuration; calendar capability flags on but provider-backed outcome unproven. #1303/#1304/#1319 repair owner-journey discrepancies, #1308/#1311 dashboard latency, #1313/#1314 socket errors; targeted tests, no full release gate. #1317 restored staging Spot after ~65s interruptions, accepted noncustomer staging risk. #1278 merged Fargate cancellation and stop-on-deploy. Stromation unchanged 8e10dfebf5, CodeBuild green; no new accepted site or autonomous recovery proof, no SaaS/custom-agent delivery or economics measurement. Website and acquisition readiness decline due to explicit pause, not an assertion that renderer code broke."
+        }
+      },
+      "autonomyProof": {
+        "measurement": "not measured",
+        "numerator": null,
+        "denominator": null,
+        "scope": "Representative supported routine workflows",
+        "observationWindow": null,
+        "note": "Representative success/attempt denominator is still unavailable; do not imply the 95–99% V3 mature target has been measured."
+      },
+      "founderWorkload": {
+        "measurement": "unknown",
+        "hoursPerWeek": null,
+        "targetHoursPerWeek": "1–2",
+        "targetContext": "mature V3 scale",
+        "note": "Darius minutes are not comprehensively separated from operator effort, customer approvals or specialist review."
+      },
+      "dimensions": {
+        "understanding": {
+          "current": 92,
+          "day30": 92,
+          "day60": 94,
+          "day90": 95,
+          "confidence": "high"
+        },
+        "website": {
+          "current": 80,
+          "day30": 87,
+          "day60": 93,
+          "day90": 97,
+          "confidence": "medium"
+        },
+        "saas": {
+          "current": 15,
+          "day30": 18,
+          "day60": 25,
+          "day90": 35,
+          "confidence": "medium"
+        },
+        "workforce": {
+          "current": 83,
+          "day30": 83,
+          "day60": 88,
+          "day90": 93,
+          "confidence": "medium"
+        },
+        "customAgents": {
+          "current": 20,
+          "day30": 24,
+          "day60": 30,
+          "day90": 40,
+          "confidence": "high"
+        },
+        "coordination": {
+          "current": 91,
+          "day30": 91,
+          "day60": 92,
+          "day90": 95,
+          "confidence": "medium"
+        },
+        "reliability": {
+          "current": 82,
+          "day30": 87,
+          "day60": 91,
+          "day90": 95,
+          "confidence": "medium"
+        },
+        "journey": {
+          "current": 91,
+          "day30": 93,
+          "day60": 96,
+          "day90": 98,
+          "confidence": "high"
+        },
+        "commercial": {
+          "current": 82,
+          "day30": 90,
+          "day60": 93,
+          "day90": 95,
+          "confidence": "medium"
+        },
+        "economics": {
+          "current": 10,
+          "day30": 15,
+          "day60": 25,
+          "day90": 40,
+          "confidence": "high"
+        }
+      },
+      "businessOutlook": {
+        "reliability": "illustrative scenario",
+        "customersMin": 0,
+        "customersMax": 8,
+        "mrrMin": 0,
+        "mrrMax": 1800,
+        "recurringRevenueOnly": true,
+        "assumptions": [
+          "The website-builder asset/recovery defect is fixed and the merged repair release is deployed and repeatedly proven within roughly 30 days.",
+          "SelfOperate receives about 150–500 qualified prospects/visitors over 90 days.",
+          "Paid conversion is roughly 1–2% while the product remains supervised.",
+          "Supervised delivery capacity remains roughly 2–4 projects per month.",
+          "Roughly half to three-quarters of eligible delivered customers retain the $299/month ongoing SelfOperate service after any included period."
+        ],
+        "note": "Illustrative scenario only; contingent on reopening website checkout after proving quality. No reliable demand forecast or measured margins. One-time build revenue excluded from MRR."
+      },
+      "biggestChange": "Website/business checkout was closed while the builder is paused (#1300), despite the worker exam improving from 6.75 to 7.50/10 (#1318).",
+      "method": "Nov 29: independently checked canonical main commits, merged and open PR searches, production flag snapshot, reported controlled cloud exam and staging owner-journey audits, and both main CI statuses. Explicit website checkout pause and CI gate removal reduce launch readiness; workforce improves from verified controlled-exam evidence. Scores 82/83/65."
     }
   ]
 }

@@ -1,29 +1,29 @@
 {
   "schemaVersion": 3,
   "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
-  "date": "2026-11-28",
-  "asOf": "2026-11-28T05:56:20-06:00",
+  "date": "2026-11-29",
+  "asOf": "2026-11-29T05:56:51-06:00",
   "milestones": {
     "v1": {
       "name": "V1 readiness",
-      "current": 89,
+      "current": 82,
       "confidence": "medium",
-      "status": "Production rollout and intake smoke improved; designer budget/quality repairs merged, but paid website acceptance remains missing.",
-      "summary": "Nov 28: businessbuilder main f62af1bb9 and Stromation main 8e10dfebf5. #1271 reports AWS-checked production web :506/worker :339, Alex outage watch enabled after staging and a clean 12-minute watch; #1256/#1262/#1265 report site reader, editing, flow walk, broken-output and worker spend-checkin flips. Committed live snapshot confirms TEAM_CHAT_BRAIN and TEAM_KNOWLEDGE enabled on both processes. #1223 merged with 1,263 local tests and stub replay (good replies blocked/replaced 21/23 to 1/1; not a live held-out quality result); #1192 remains open. #1261/#1263/#1264/#1266/#1268 extend all five workers and calendar writes, but booking lane requires further flags/IAM and provider proof. #1252 reports staging signed-in intake save 201 and production read-only smoke passed; #1203 paid-start honesty merged but activation and full journey not established. #1250 reports staging audit e2e12 passed and retained before/after but improvement section omitted; latest repair not replayed. #1254/#1260 fix worker heartbeat starvation, following production rollback; #1257 merged writable /tmp and loud spend-guard failures; #1206 merged shared guard, worker flag now on, end-to-end enforcement not independently demonstrated. Stromation #384/#385 merged designer pin 5 and one per-job design budget with reserved grading tail, resume/regrade and 300 designer tests; #385 exact heavy checks passed, current CodeBuild green. Desktop-first switch is default off and not equivalent to full-site acceptance. No new accepted 8+/10 complete site after Tidy Paws failures, automatic recovery in real paid build, three handoffs, measured margins or founder-only hours. Latest businessbuilder main combined status empty; current release full gate not independently established (recent visible runs are CI infrastructure retry)."
+      "status": "Website checkout intentionally closed; no accepted post-fix site and automatic release gates disabled.",
+      "summary": "Nov 29: businessbuilder main 2bb5a0d1d; repo-captured production web :525/worker :357 on 762872fdc includes #1318 and #1319. #1300 merged website/business checkout closure unless WEBSITE_BUILDS_OPEN=true; builder paused and no new accepted post-fix site. #1298 merged founder invite-only admission. #1287 disabled automatic CI and deploy gates; current combined status empty. #1318 reports same-bank 40 fresh cloud exam items: main 6.75 vs branch 7.50, 0 inventions/unsafe actions, Maya 6.75, Alex 7.38, Jordan 8.50, Avery 7.25, Richard 7.62; this is controlled exam, not repeated live outcomes. #1306 remains open after failing held-out improvement. #1288/#1297 report deployed onboarding extractor, team books, document extraction, statement import, GuardDuty quarantine scan and spend-guard alarm. #1307 production Composio environment flip crashed startup and auto-rolled back to staging configuration; calendar capability flags on but provider-backed outcome unproven. #1303/#1304/#1319 repair owner-journey discrepancies, #1308/#1311 dashboard latency, #1313/#1314 socket errors; targeted tests, no full release gate. #1317 restored staging Spot after ~65s interruptions, accepted noncustomer staging risk. #1278 merged Fargate cancellation and stop-on-deploy. Stromation unchanged 8e10dfebf5, CodeBuild green; no new accepted site or autonomous recovery proof, no SaaS/custom-agent delivery or economics measurement. Website and acquisition readiness decline due to explicit pause, not an assertion that renderer code broke."
     },
     "v2": {
       "name": "V2 readiness",
-      "current": 85,
+      "current": 83,
       "confidence": "medium",
-      "status": "Worker intelligence and monitoring now enabled in production; broader worker tools merged; provider-backed outcomes and accuracy remain unproven.",
-      "summary": "Nov 28: businessbuilder main f62af1bb9 and Stromation main 8e10dfebf5. #1271 reports AWS-checked production web :506/worker :339, Alex outage watch enabled after staging and a clean 12-minute watch; #1256/#1262/#1265 report site reader, editing, flow walk, broken-output and worker spend-checkin flips. Committed live snapshot confirms TEAM_CHAT_BRAIN and TEAM_KNOWLEDGE enabled on both processes. #1223 merged with 1,263 local tests and stub replay (good replies blocked/replaced 21/23 to 1/1; not a live held-out quality result); #1192 remains open. #1261/#1263/#1264/#1266/#1268 extend all five workers and calendar writes, but booking lane requires further flags/IAM and provider proof. #1252 reports staging signed-in intake save 201 and production read-only smoke passed; #1203 paid-start honesty merged but activation and full journey not established. #1250 reports staging audit e2e12 passed and retained before/after but improvement section omitted; latest repair not replayed. #1254/#1260 fix worker heartbeat starvation, following production rollback; #1257 merged writable /tmp and loud spend-guard failures; #1206 merged shared guard, worker flag now on, end-to-end enforcement not independently demonstrated. Stromation #384/#385 merged designer pin 5 and one per-job design budget with reserved grading tail, resume/regrade and 300 designer tests; #385 exact heavy checks passed, current CodeBuild green. Desktop-first switch is default off and not equivalent to full-site acceptance. No new accepted 8+/10 complete site after Tidy Paws failures, automatic recovery in real paid build, three handoffs, measured margins or founder-only hours. Latest businessbuilder main combined status empty; current release full gate not independently established (recent visible runs are CI infrastructure retry)."
+      "status": "Worker exam and deployed tools improved; website pause, integration rollback and missing full release gate offset gains.",
+      "summary": "Nov 29: businessbuilder main 2bb5a0d1d; repo-captured production web :525/worker :357 on 762872fdc includes #1318 and #1319. #1300 merged website/business checkout closure unless WEBSITE_BUILDS_OPEN=true; builder paused and no new accepted post-fix site. #1298 merged founder invite-only admission. #1287 disabled automatic CI and deploy gates; current combined status empty. #1318 reports same-bank 40 fresh cloud exam items: main 6.75 vs branch 7.50, 0 inventions/unsafe actions, Maya 6.75, Alex 7.38, Jordan 8.50, Avery 7.25, Richard 7.62; this is controlled exam, not repeated live outcomes. #1306 remains open after failing held-out improvement. #1288/#1297 report deployed onboarding extractor, team books, document extraction, statement import, GuardDuty quarantine scan and spend-guard alarm. #1307 production Composio environment flip crashed startup and auto-rolled back to staging configuration; calendar capability flags on but provider-backed outcome unproven. #1303/#1304/#1319 repair owner-journey discrepancies, #1308/#1311 dashboard latency, #1313/#1314 socket errors; targeted tests, no full release gate. #1317 restored staging Spot after ~65s interruptions, accepted noncustomer staging risk. #1278 merged Fargate cancellation and stop-on-deploy. Stromation unchanged 8e10dfebf5, CodeBuild green; no new accepted site or autonomous recovery proof, no SaaS/custom-agent delivery or economics measurement. Website and acquisition readiness decline due to explicit pause, not an assertion that renderer code broke."
     },
     "v3": {
       "name": "V3 / Full 10/10 vision",
-      "current": 66,
+      "current": 65,
       "confidence": "medium",
-      "status": "Deployment, workforce and recovery capabilities improved; SaaS, custom agents and economic proof remain outstanding.",
-      "summary": "Nov 28: businessbuilder main f62af1bb9 and Stromation main 8e10dfebf5. #1271 reports AWS-checked production web :506/worker :339, Alex outage watch enabled after staging and a clean 12-minute watch; #1256/#1262/#1265 report site reader, editing, flow walk, broken-output and worker spend-checkin flips. Committed live snapshot confirms TEAM_CHAT_BRAIN and TEAM_KNOWLEDGE enabled on both processes. #1223 merged with 1,263 local tests and stub replay (good replies blocked/replaced 21/23 to 1/1; not a live held-out quality result); #1192 remains open. #1261/#1263/#1264/#1266/#1268 extend all five workers and calendar writes, but booking lane requires further flags/IAM and provider proof. #1252 reports staging signed-in intake save 201 and production read-only smoke passed; #1203 paid-start honesty merged but activation and full journey not established. #1250 reports staging audit e2e12 passed and retained before/after but improvement section omitted; latest repair not replayed. #1254/#1260 fix worker heartbeat starvation, following production rollback; #1257 merged writable /tmp and loud spend-guard failures; #1206 merged shared guard, worker flag now on, end-to-end enforcement not independently demonstrated. Stromation #384/#385 merged designer pin 5 and one per-job design budget with reserved grading tail, resume/regrade and 300 designer tests; #385 exact heavy checks passed, current CodeBuild green. Desktop-first switch is default off and not equivalent to full-site acceptance. No new accepted 8+/10 complete site after Tidy Paws failures, automatic recovery in real paid build, three handoffs, measured margins or founder-only hours. Latest businessbuilder main combined status empty; current release full gate not independently established (recent visible runs are CI infrastructure retry)."
+      "status": "Worker and customer-flow improvements offset by website launch pause and weaker release assurance; SaaS, custom agents and economics unproven.",
+      "summary": "Nov 29: businessbuilder main 2bb5a0d1d; repo-captured production web :525/worker :357 on 762872fdc includes #1318 and #1319. #1300 merged website/business checkout closure unless WEBSITE_BUILDS_OPEN=true; builder paused and no new accepted post-fix site. #1298 merged founder invite-only admission. #1287 disabled automatic CI and deploy gates; current combined status empty. #1318 reports same-bank 40 fresh cloud exam items: main 6.75 vs branch 7.50, 0 inventions/unsafe actions, Maya 6.75, Alex 7.38, Jordan 8.50, Avery 7.25, Richard 7.62; this is controlled exam, not repeated live outcomes. #1306 remains open after failing held-out improvement. #1288/#1297 report deployed onboarding extractor, team books, document extraction, statement import, GuardDuty quarantine scan and spend-guard alarm. #1307 production Composio environment flip crashed startup and auto-rolled back to staging configuration; calendar capability flags on but provider-backed outcome unproven. #1303/#1304/#1319 repair owner-journey discrepancies, #1308/#1311 dashboard latency, #1313/#1314 socket errors; targeted tests, no full release gate. #1317 restored staging Spot after ~65s interruptions, accepted noncustomer staging risk. #1278 merged Fargate cancellation and stop-on-deploy. Stromation unchanged 8e10dfebf5, CodeBuild green; no new accepted site or autonomous recovery proof, no SaaS/custom-agent delivery or economics measurement. Website and acquisition readiness decline due to explicit pause, not an assertion that renderer code broke."
     }
   },
   "autonomyProof": {
@@ -46,25 +46,25 @@
       "key": "understanding",
       "name": "Business understanding & scope selection",
       "group": "V3 capability",
-      "current": 91,
+      "current": 92,
       "day30": 92,
       "day60": 94,
       "day90": 95,
       "confidence": "high",
       "blocker": "Need repeated owner-validated cross-industry briefs.",
-      "nextMilestone": "Validate real briefs across industries."
+      "nextMilestone": "Validate live owner briefs across industries."
     },
     {
       "key": "website",
       "name": "Premium website delivery",
       "group": "V3 capability",
-      "current": 84,
+      "current": 80,
       "day30": 87,
       "day60": 93,
       "day90": 97,
       "confidence": "medium",
-      "blocker": "Need independent 8+/10 complete live site after pin 5/budget D, working forms and supported revisions.",
-      "nextMilestone": "Prove full post-fix designer journey including mobile and functional acceptance."
+      "blocker": "Need reopen checkout after independent 8+/10 complete site, mobile, forms and revisions.",
+      "nextMilestone": "Prove repaired full website before reopening orders."
     },
     {
       "key": "saas",
@@ -82,13 +82,13 @@
       "key": "workforce",
       "name": "Standard AI workforce capability",
       "group": "V3 capability",
-      "current": 79,
-      "day30": 82,
+      "current": 83,
+      "day30": 83,
       "day60": 88,
       "day90": 93,
       "confidence": "medium",
-      "blocker": "Need five repeatedly useful live workers, provider-backed actions and held-out answer quality above 8.5/10.",
-      "nextMilestone": "Prove enabled intelligence and booking/integration outcomes with grounded evaluation."
+      "blocker": "Need all five above 8.5/10 on held-out exams and repeated provider-backed outcomes.",
+      "nextMilestone": "Improve weak workers and validate real integrations."
     },
     {
       "key": "customAgents",
@@ -106,49 +106,49 @@
       "key": "coordination",
       "name": "Autonomous coordination & recovery",
       "group": "V3 capability",
-      "current": 90,
-      "day30": 90,
+      "current": 91,
+      "day30": 91,
       "day60": 92,
       "day90": 95,
       "confidence": "medium",
-      "blocker": "Need hands-free bounded recovery and checkpoint resume verified in real delivery.",
-      "nextMilestone": "Prove automatic failure recovery and resume without founder/operator rescue."
+      "blocker": "Need hands-free recovery and checkpoint resume in real delivery.",
+      "nextMilestone": "Demonstrate unattended recovery from a failed website build."
     },
     {
       "key": "reliability",
       "name": "Reliability, security & ongoing maintenance",
       "group": "V3 capability",
-      "current": 86,
+      "current": 82,
       "day30": 87,
       "day60": 91,
       "day90": 95,
       "confidence": "medium",
-      "blocker": "Need current full release gate, durable deployed builder isolation, verified spend guard and restore.",
-      "nextMilestone": "Verify production/staging isolation and failure recovery on current versions."
+      "blocker": "Need full release gates, verified isolation, spend enforcement and restore.",
+      "nextMilestone": "Restore release assurance before opening orders."
     },
     {
       "key": "journey",
       "name": "Complete customer journey & ownership",
       "group": "V3 capability",
-      "current": 92,
+      "current": 91,
       "day30": 93,
       "day60": 96,
       "day90": 98,
       "confidence": "high",
-      "blocker": "Need real checkout, truthful paid start activation, post-fix multi-owner intake, revisions and three handoffs.",
-      "nextMilestone": "Prove purchase-to-live journeys with multiple owners."
+      "blocker": "Need reopen paid checkout, multi-owner end-to-end revisions and three handoffs.",
+      "nextMilestone": "Prove purchase-to-live multi-owner journey."
     },
     {
       "key": "commercial",
       "name": "Commercial delivery & acquisition readiness",
       "group": "V3 capability",
-      "current": 89,
+      "current": 82,
       "day30": 90,
       "day60": 93,
       "day90": 95,
       "confidence": "medium",
-      "blocker": "Need complete paid audit with all promised sections and accepted website fulfillment, repeatable acquisition.",
-      "nextMilestone": "Prove paid website delivery before acquisition scale."
+      "blocker": "Need reopen offers, complete paid fulfillment and repeatable acquisition.",
+      "nextMilestone": "Prove premium delivery before opening offers."
     },
     {
       "key": "economics",
@@ -160,60 +160,58 @@
       "day90": 40,
       "confidence": "high",
       "blocker": "Need accepted-site margins, success denominator and founder-only hours.",
-      "nextMilestone": "Measure unit margins, autonomous workflow success and founder hours."
+      "nextMilestone": "Measure unit economics and autonomy."
     }
   ],
   "v1Remaining": [
-    "Independently accept an 8+/10 full premium live website with real checkout/forms and revisions; complete three owner handoffs.",
-    "Verify current full release gate, durable deployed builder isolation, paid-start activation and bounded unattended recovery."
+    "Prove independent 8+/10 full website, functioning forms and revisions; reopen checkout and complete three owner handoffs.",
+    "Restore full release assurance, verify deployed isolation and bounded unattended recovery."
   ],
   "v2Remaining": [
-    "Prove five accurate useful live workers and provider-backed integrations including approved booking.",
-    "Verify complete paid audit/website delivery and unattended recovery."
+    "Prove five useful workers above 8.5/10 and production provider-backed integrations.",
+    "Reopen and verify complete paid website/audit delivery and recovery."
   ],
-  "biggestChange": "Production worker intelligence and Alex outage monitoring are enabled, and Stromation #385 merged a unified designer budget/resume system, but no new independently accepted premium website is evidenced.",
+  "biggestChange": "Website/business checkout was closed while the builder is paused (#1300), despite the worker exam improving from 6.75 to 7.50/10 (#1318).",
   "improvements": [
-    "#1271 AWS-checked production snapshot web :506/worker :339; outage watch staging-first with clean 12-minute production watch. #1256/#1262/#1265 report additional production flags; TEAM_CHAT_BRAIN and TEAM_KNOWLEDGE now on.",
-    "#1223 merged grounded worker chat improvements; 1,263 local tests, stub replay preserved good answers; #1261/#1263/#1264/#1266/#1268 merged broader tools and gated calendar actions.",
-    "#1252 staging intake save 201 and production read-only signed-in smoke passed; #1203 paid-start fix merged.",
-    "#1250 staging audit e2e12 passed with before/after; improvement section repair merged but no replay.",
-    "Stromation #384/#385 pin 5, unified bounded design budget, reserve grading, checkpoint resume/regrade; 300 designer tests and exact heavy checks passed.",
-    "#1206 shared spend guard merged; #1257 writable temp/loud failure fix merged; #1254/#1260 worker health repairs."
+    "#1318 merged: 40 fresh cloud exam items, 6.75 to 7.50 overall, zero inventions and unsafe actions; controlled exam not live workflow proof.",
+    "#1321 deployment snapshot web :525/worker :357; #1319 second staging owner-journey audit fixes; #1303/#1304 first audit fixes.",
+    "#1288/#1297 deployed onboarding extraction, team books, spend-guard alarm, document reading, statement import and malware scanner; #1278 cancellation of running Fargate tasks.",
+    "#1308/#1311 dashboard performance fixes; #1313/#1314 socket fixes; #1283 legal disclosure improvements; #1298 invitation controls."
   ],
   "regressions": [
-    "Alex broken-output activation initially caused worker health rollback (#1254); later production flip reported successful (#1262).",
-    "Spend guard initially unavailable because no writable temp (#1257); worker flag now enabled but actual enforcement not independently verified.",
-    "Audit e2e12 still omitted improvement section; latest fix not replayed.",
-    "Tidy Paws previous design failure and budget stalls not superseded by independent accepted full-site proof."
+    "#1300 closes website/business checkout by default while builder paused; no new accepted full site.",
+    "#1287 disables automatic CI and merge/deploy gates; no current full release verification.",
+    "#1307 Composio production flip crashed web and rolled back; provider configuration remains staging.",
+    "#1317 staging web returns to Spot; interruptions accepted as noncustomer staging risk.",
+    "#1306 held-out exam branch did not beat main; #1318 Avery regressed 7.50 to 7.25. No 8.5+ overall."
   ],
   "mergedDeployedVerified": {
     "merged": [
-      "businessbuilder f62af1bb9 includes #1203/#1206/#1223/#1252/#1254/#1257/#1260–1269/#1271; #1192 open.",
-      "Stromation 8e10dfebf5 includes #384/#385."
+      "businessbuilder 2bb5a0d1d includes #1287, #1298, #1300, #1318, #1319, #1321 and other fixes; #1306 and #881 open.",
+      "Stromation remains 8e10dfebf5; open builder PRs #358/#347/#332/#330/#327 receive no implementation credit."
     ],
     "deployed": [
-      "Repo-recorded AWS checks verify web :506/worker :339 flags; #1271 reports outage watch on worker only; TEAM_CHAT_BRAIN/TEAM_KNOWLEDGE on both.",
-      "#1252 reports staging and production signed-in smoke; #1250 reports staging audit replay.",
-      "New calendar booking and designer Budget D production activation not established."
+      "Repo-captured ECS snapshot web :525/worker :357 (Nov 29 UTC); #1321 reports promotion of 762872fdc.",
+      "#1288/#1297 report successful smoke and new enabled flags; #1307 reports Composio rollback. Website closure merged and no reopening evidenced."
     ],
     "verified": [
-      "Stromation exact #385 merge-train heavy checks and CodeBuild green; 300 designer engine tests, prior sweep 559.",
-      "#1271 clean 12-minute production watch; #1252 staging intake 201, production read-only probe; #1250 e2e12 pass but omitted improvement section.",
-      "Latest businessbuilder combined status empty; recent visible runs are CI infrastructure retry, not proof of full current release gate. No independently accepted premium site, five useful live worker outcomes or unit economics."
+      "#1318 reports 40 fresh matched cloud exam items; 7.50/10 branch, zero inventions and unsafe actions; targeted tests and review, not repeated live customer work.",
+      "#1319 reports staging audit fixes; #1314 54/54 focused tests; no full release gate because #1287 disables it.",
+      "Stromation main CodeBuild success; no new accepted full site or production paid handoff."
     ]
   },
   "promisesOverreach": [
-    "Enabled intelligence and uptime flags do not prove five accurate, useful workers or repeated provider-backed actions.",
-    "Budget D tests do not prove accepted site, margin or unattended live recovery.",
-    "A desktop-first score is not full-site acceptance; #384 keeps automatic checks and default-off switch.",
-    "Audit replay pass with omitted improvement section is not complete paid fulfillment.",
-    "No measured founder-only hours, autonomy denominator or accepted-site margins."
+    "A 7.50/10 controlled exam is not 8.5/10 across five workers or proof of production usefulness.",
+    "Website builder checkout is paused; no evidence of accepted full delivery after designer fixes.",
+    "A deployment snapshot and targeted tests are not full release validation.",
+    "Enabled booking flags are not successful provider actions; Composio production rollback persists.",
+    "No accepted-site margins, autonomy denominator or founder-only hours."
   ],
-  "founderWorkloadTrend": "No new measured founder-only hours or supported-workflow denominator; operator resume and newly enabled worker features are not proof of low founder workload.",
+  "founderWorkloadTrend": "No measured change; founder-only hours and supported routine-workflow denominator remain unknown.",
   "nextActions": [
-    "Prove the repaired designer on existing authorized staging/paid-path evidence, including full quality, functioning forms and revisions.",
-    "Verify durable builder isolation, current release safety and bounded automatic recovery.",
-    "Complete multi-owner checkout and three handoffs before broadening V3."
+    "When authorized, prove repaired full website quality, checkout/forms and revisions before reopening the website offers.",
+    "Restore full release assurance and verify deployed isolation and hands-free recovery.",
+    "Complete three owner handoffs before broader V3 expansion."
   ],
   "businessOutlook": {
     "reliability": "illustrative scenario",
@@ -229,13 +227,13 @@
       "Supervised delivery capacity remains roughly 2–4 projects per month.",
       "Roughly half to three-quarters of eligible delivered customers retain the $299/month ongoing SelfOperate service after any included period."
     ],
-    "note": "This is not a reliable demand forecast yet. One-time website/business build revenue is excluded from MRR."
+    "note": "Illustrative scenario only; contingent on reopening website checkout after proving quality. No reliable demand forecast or measured margins. One-time build revenue excluded from MRR."
   },
   "costReporting": {
-    "measuredSpend": "No spend initiated by forecast. #1250 reports audit replay e2e12 capped at $0.40, not exact spend; prior Tidy Paws failures documented Nov 27. Budget D defaults to $10 with hard $30 code ceiling; this is a cap, not accepted-site cost.",
+    "measuredSpend": "No forecast-initiated spend. #1318 reports a cloud exam but no exact cost; prior Budget D default $10 and hard ceiling $30 are caps, not actual cost.",
     "reservedUnconfirmedSpend": "No paid tests, deployments, access changes, account creation, product code edits or cloud configuration changes by this forecast.",
     "estimatedFutureCosts": "Accepted-site gross margin, autonomous success ratio and founder-only hours remain unmeasured.",
-    "note": "Nov 28 read-only repository evidence checks and forecast-only commit; no product/cloud changes or spending adjustments."
+    "note": "Nov 29 read-only repository checks and forecast-only commit."
   },
-  "method": "Nov 28: independently checked canonical main commits, updated/open PRs, deployment flag snapshot, reported staging/production smoke, audit replay, designer merge-train comments, combined CI status and recent workflow runs. Increased readiness for verified deployment and implemented worker/recovery changes, not for unproven full website quality. Scores 89/85/66."
+  "method": "Nov 29: independently checked canonical main commits, merged and open PR searches, production flag snapshot, reported controlled cloud exam and staging owner-journey audits, and both main CI statuses. Explicit website checkout pause and CI gate removal reduce launch readiness; workforce improves from verified controlled-exam evidence. Scores 82/83/65."
 }
