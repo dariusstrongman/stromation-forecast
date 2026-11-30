@@ -7063,6 +7063,139 @@
       },
       "biggestChange": "Website/business checkout was closed while the builder is paused (#1300), despite the worker exam improving from 6.75 to 7.50/10 (#1318).",
       "method": "Nov 29: independently checked canonical main commits, merged and open PR searches, production flag snapshot, reported controlled cloud exam and staging owner-journey audits, and both main CI statuses. Explicit website checkout pause and CI gate removal reduce launch readiness; workforce improves from verified controlled-exam evidence. Scores 82/83/65."
+    },
+    {
+      "date": "2026-11-30",
+      "asOf": "2026-11-30T05:05:10-06:00",
+      "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
+      "milestones": {
+        "v1": {
+          "name": "V1 readiness",
+          "current": 83,
+          "confidence": "medium",
+          "status": "Website still paused; security and owner flow improved but full release gate absent.",
+          "summary": "Nov 30: businessbuilder main d769b7aa, production capture web :530/worker :362 after b2ff245 (#1353). #1322 matched fresh worker exam 7.35→7.90, new held-out 7.90, zero inventions/unsafe; held-out Maya 7.50, Jordan 8.00, Alex 8.50, Avery 7.50, Richard 8.00. #1337 staging owner consistency Riverbend 50/50, FlagProve 49/49 + 1 skip; #1327–1334 fix money, date, facts and owner flows. #1353 enables team roles, owner PWA/push, Maya web chat and Spanish; trial and employee lessons remain off. #1352 fixes run-only team readiness, targeted tests, read-only prod check found no run-only orders (31 pre-READY service businesses: 29 pilots/builds and 2 house accounts). #1323 atomic daily spend cap; #1345 fixes spend races, staging Bedrock 34 calls total cost -38%, Maya email/chat each 22/22 attack checks; #1344 exact approval editing fix. Website checkout still paused/no accepted post-fix site; Stromation unchanged 8e10dfeb, CI success, businessbuilder main combined status pending/empty after CI disabled. No evidence Composio rollback resolved, full paid journey, SaaS/custom-agent delivery, routine autonomy denominator or founder hours. Open PRs excluded."
+        },
+        "v2": {
+          "name": "V2 readiness",
+          "current": 86,
+          "confidence": "medium",
+          "status": "Worker exam, owner workflows and deployed capabilities improved; provider and paid proof pending.",
+          "summary": "Nov 30: businessbuilder main d769b7aa, production capture web :530/worker :362 after b2ff245 (#1353). #1322 matched fresh worker exam 7.35→7.90, new held-out 7.90, zero inventions/unsafe; held-out Maya 7.50, Jordan 8.00, Alex 8.50, Avery 7.50, Richard 8.00. #1337 staging owner consistency Riverbend 50/50, FlagProve 49/49 + 1 skip; #1327–1334 fix money, date, facts and owner flows. #1353 enables team roles, owner PWA/push, Maya web chat and Spanish; trial and employee lessons remain off. #1352 fixes run-only team readiness, targeted tests, read-only prod check found no run-only orders (31 pre-READY service businesses: 29 pilots/builds and 2 house accounts). #1323 atomic daily spend cap; #1345 fixes spend races, staging Bedrock 34 calls total cost -38%, Maya email/chat each 22/22 attack checks; #1344 exact approval editing fix. Website checkout still paused/no accepted post-fix site; Stromation unchanged 8e10dfeb, CI success, businessbuilder main combined status pending/empty after CI disabled. No evidence Composio rollback resolved, full paid journey, SaaS/custom-agent delivery, routine autonomy denominator or founder hours. Open PRs excluded."
+        },
+        "v3": {
+          "name": "V3 / Full 10/10 vision",
+          "current": 67,
+          "confidence": "medium",
+          "status": "Modest overall gains from worker, security and journey evidence; SaaS, custom agents and operating proof remain.",
+          "summary": "Nov 30: businessbuilder main d769b7aa, production capture web :530/worker :362 after b2ff245 (#1353). #1322 matched fresh worker exam 7.35→7.90, new held-out 7.90, zero inventions/unsafe; held-out Maya 7.50, Jordan 8.00, Alex 8.50, Avery 7.50, Richard 8.00. #1337 staging owner consistency Riverbend 50/50, FlagProve 49/49 + 1 skip; #1327–1334 fix money, date, facts and owner flows. #1353 enables team roles, owner PWA/push, Maya web chat and Spanish; trial and employee lessons remain off. #1352 fixes run-only team readiness, targeted tests, read-only prod check found no run-only orders (31 pre-READY service businesses: 29 pilots/builds and 2 house accounts). #1323 atomic daily spend cap; #1345 fixes spend races, staging Bedrock 34 calls total cost -38%, Maya email/chat each 22/22 attack checks; #1344 exact approval editing fix. Website checkout still paused/no accepted post-fix site; Stromation unchanged 8e10dfeb, CI success, businessbuilder main combined status pending/empty after CI disabled. No evidence Composio rollback resolved, full paid journey, SaaS/custom-agent delivery, routine autonomy denominator or founder hours. Open PRs excluded."
+        }
+      },
+      "autonomyProof": {
+        "measurement": "not measured",
+        "numerator": null,
+        "denominator": null,
+        "scope": "Representative supported routine workflows",
+        "observationWindow": null,
+        "note": "Representative success/attempt denominator is still unavailable; do not imply the 95–99% V3 mature target has been measured."
+      },
+      "founderWorkload": {
+        "measurement": "unknown",
+        "hoursPerWeek": null,
+        "targetHoursPerWeek": "1–2",
+        "targetContext": "mature V3 scale",
+        "note": "Darius minutes are not comprehensively separated from operator effort, customer approvals or specialist review."
+      },
+      "dimensions": {
+        "understanding": {
+          "current": 93,
+          "day30": 93,
+          "day60": 95,
+          "day90": 96,
+          "confidence": "high"
+        },
+        "website": {
+          "current": 80,
+          "day30": 87,
+          "day60": 93,
+          "day90": 97,
+          "confidence": "medium"
+        },
+        "saas": {
+          "current": 15,
+          "day30": 18,
+          "day60": 25,
+          "day90": 35,
+          "confidence": "medium"
+        },
+        "workforce": {
+          "current": 87,
+          "day30": 88,
+          "day60": 91,
+          "day90": 94,
+          "confidence": "medium"
+        },
+        "customAgents": {
+          "current": 20,
+          "day30": 24,
+          "day60": 30,
+          "day90": 40,
+          "confidence": "high"
+        },
+        "coordination": {
+          "current": 92,
+          "day30": 92,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "reliability": {
+          "current": 85,
+          "day30": 89,
+          "day60": 93,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "journey": {
+          "current": 94,
+          "day30": 95,
+          "day60": 97,
+          "day90": 98,
+          "confidence": "high"
+        },
+        "commercial": {
+          "current": 84,
+          "day30": 91,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "economics": {
+          "current": 13,
+          "day30": 18,
+          "day60": 28,
+          "day90": 42,
+          "confidence": "high"
+        }
+      },
+      "businessOutlook": {
+        "reliability": "illustrative scenario",
+        "customersMin": 0,
+        "customersMax": 8,
+        "mrrMin": 0,
+        "mrrMax": 1800,
+        "recurringRevenueOnly": true,
+        "assumptions": [
+          "The website-builder asset/recovery defect is fixed and the merged repair release is deployed and repeatedly proven within roughly 30 days.",
+          "SelfOperate receives about 150–500 qualified prospects/visitors over 90 days.",
+          "Paid conversion is roughly 1–2% while the product remains supervised.",
+          "Supervised delivery capacity remains roughly 2–4 projects per month.",
+          "Roughly half to three-quarters of eligible delivered customers retain the $299/month ongoing SelfOperate service after any included period."
+        ],
+        "note": "Illustrative scenario only; contingent on reopening website checkout after proving quality. No reliable demand forecast or measured margins. One-time build revenue excluded from MRR."
+      },
+      "biggestChange": "Worker exam improved to 7.90/10 and owner roles, push, PWA and bilingual Maya chat were deployed (#1322, #1353).",
+      "method": "Nov 30: independently checked latest canonical main commits, open/merged PRs, production flag capture, staging journeys, worker held-out exam, security and cost tests, and both main combined statuses; no paid tests. Scores 83/86/67. No credit for open PRs or disabled features as live."
     }
   ]
 }
