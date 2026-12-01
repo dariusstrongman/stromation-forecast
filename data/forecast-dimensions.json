@@ -1,29 +1,29 @@
 {
   "schemaVersion": 3,
   "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
-  "date": "2026-11-30",
-  "asOf": "2026-11-30T05:05:10-06:00",
+  "date": "2026-12-01",
+  "asOf": "2026-12-01T06:03:49-06:00",
   "milestones": {
     "v1": {
       "name": "V1 readiness",
       "current": 83,
       "confidence": "medium",
-      "status": "Website still paused; security and owner flow improved but full release gate absent.",
-      "summary": "Nov 30: businessbuilder main d769b7aa, production capture web :530/worker :362 after b2ff245 (#1353). #1322 matched fresh worker exam 7.35→7.90, new held-out 7.90, zero inventions/unsafe; held-out Maya 7.50, Jordan 8.00, Alex 8.50, Avery 7.50, Richard 8.00. #1337 staging owner consistency Riverbend 50/50, FlagProve 49/49 + 1 skip; #1327–1334 fix money, date, facts and owner flows. #1353 enables team roles, owner PWA/push, Maya web chat and Spanish; trial and employee lessons remain off. #1352 fixes run-only team readiness, targeted tests, read-only prod check found no run-only orders (31 pre-READY service businesses: 29 pilots/builds and 2 house accounts). #1323 atomic daily spend cap; #1345 fixes spend races, staging Bedrock 34 calls total cost -38%, Maya email/chat each 22/22 attack checks; #1344 exact approval editing fix. Website checkout still paused/no accepted post-fix site; Stromation unchanged 8e10dfeb, CI success, businessbuilder main combined status pending/empty after CI disabled. No evidence Composio rollback resolved, full paid journey, SaaS/custom-agent delivery, routine autonomy denominator or founder hours. Open PRs excluded."
+      "status": "Website still paused; customer journey and safety fixes, no complete release verification.",
+      "summary": "Dec 1: businessbuilder main 1ca923d3b4; reported production r78 web :534/worker :366 on 921e977 (#1381) enables employee lessons and owner MCP. #1366 MCP OAuth/business-scoped tools, #1376 SDK schema fix and #1378 Staff token lookup fix from staging proof; final production customer connector outcome not shown. #1363 staging lesson replay improved Maya's style; #1373 owner-enabled simple chat auto-answer with fact/practice/budget gates; #1356 Spanish reply repair. #1383 fixes a live stale-approval safety gap across channels (~900 local tests reported), merged after r78; deployment unverified. #1382 repairs duplicate dashboard reads but reports web write contract still failing; #1354–1362 and #1364–1380 owner audit fixes, no full gate. #1360 Avery research unavailable without provider pricing; Twilio not connected in prod (#1383), no evidence Composio rollback resolved. #1365 Richard image generation merged but off and IAM missing; free trial off. No new held-out workforce score beyond 7.90, no accepted site, paid fulfillment, complete SaaS/custom agent delivery or autonomy/economics measurement. Stromation main unchanged 8e10dfebf, combined CI success; businessbuilder main pending with zero checks. Open PRs receive no implemented credit."
     },
     "v2": {
       "name": "V2 readiness",
-      "current": 86,
+      "current": 87,
       "confidence": "medium",
-      "status": "Worker exam, owner workflows and deployed capabilities improved; provider and paid proof pending.",
-      "summary": "Nov 30: businessbuilder main d769b7aa, production capture web :530/worker :362 after b2ff245 (#1353). #1322 matched fresh worker exam 7.35→7.90, new held-out 7.90, zero inventions/unsafe; held-out Maya 7.50, Jordan 8.00, Alex 8.50, Avery 7.50, Richard 8.00. #1337 staging owner consistency Riverbend 50/50, FlagProve 49/49 + 1 skip; #1327–1334 fix money, date, facts and owner flows. #1353 enables team roles, owner PWA/push, Maya web chat and Spanish; trial and employee lessons remain off. #1352 fixes run-only team readiness, targeted tests, read-only prod check found no run-only orders (31 pre-READY service businesses: 29 pilots/builds and 2 house accounts). #1323 atomic daily spend cap; #1345 fixes spend races, staging Bedrock 34 calls total cost -38%, Maya email/chat each 22/22 attack checks; #1344 exact approval editing fix. Website checkout still paused/no accepted post-fix site; Stromation unchanged 8e10dfeb, CI success, businessbuilder main combined status pending/empty after CI disabled. No evidence Composio rollback resolved, full paid journey, SaaS/custom-agent delivery, routine autonomy denominator or founder hours. Open PRs excluded."
+      "status": "Owner MCP and employee lessons enabled; provider gaps and paid outcomes remain.",
+      "summary": "Dec 1: businessbuilder main 1ca923d3b4; reported production r78 web :534/worker :366 on 921e977 (#1381) enables employee lessons and owner MCP. #1366 MCP OAuth/business-scoped tools, #1376 SDK schema fix and #1378 Staff token lookup fix from staging proof; final production customer connector outcome not shown. #1363 staging lesson replay improved Maya's style; #1373 owner-enabled simple chat auto-answer with fact/practice/budget gates; #1356 Spanish reply repair. #1383 fixes a live stale-approval safety gap across channels (~900 local tests reported), merged after r78; deployment unverified. #1382 repairs duplicate dashboard reads but reports web write contract still failing; #1354–1362 and #1364–1380 owner audit fixes, no full gate. #1360 Avery research unavailable without provider pricing; Twilio not connected in prod (#1383), no evidence Composio rollback resolved. #1365 Richard image generation merged but off and IAM missing; free trial off. No new held-out workforce score beyond 7.90, no accepted site, paid fulfillment, complete SaaS/custom agent delivery or autonomy/economics measurement. Stromation main unchanged 8e10dfebf, combined CI success; businessbuilder main pending with zero checks. Open PRs receive no implemented credit."
     },
     "v3": {
       "name": "V3 / Full 10/10 vision",
-      "current": 67,
+      "current": 68,
       "confidence": "medium",
-      "status": "Modest overall gains from worker, security and journey evidence; SaaS, custom agents and operating proof remain.",
-      "summary": "Nov 30: businessbuilder main d769b7aa, production capture web :530/worker :362 after b2ff245 (#1353). #1322 matched fresh worker exam 7.35→7.90, new held-out 7.90, zero inventions/unsafe; held-out Maya 7.50, Jordan 8.00, Alex 8.50, Avery 7.50, Richard 8.00. #1337 staging owner consistency Riverbend 50/50, FlagProve 49/49 + 1 skip; #1327–1334 fix money, date, facts and owner flows. #1353 enables team roles, owner PWA/push, Maya web chat and Spanish; trial and employee lessons remain off. #1352 fixes run-only team readiness, targeted tests, read-only prod check found no run-only orders (31 pre-READY service businesses: 29 pilots/builds and 2 house accounts). #1323 atomic daily spend cap; #1345 fixes spend races, staging Bedrock 34 calls total cost -38%, Maya email/chat each 22/22 attack checks; #1344 exact approval editing fix. Website checkout still paused/no accepted post-fix site; Stromation unchanged 8e10dfeb, CI success, businessbuilder main combined status pending/empty after CI disabled. No evidence Composio rollback resolved, full paid journey, SaaS/custom-agent delivery, routine autonomy denominator or founder hours. Open PRs excluded."
+      "status": "Incremental workforce, owner journey and controlled autonomy improvement; large delivery and economic gaps remain.",
+      "summary": "Dec 1: businessbuilder main 1ca923d3b4; reported production r78 web :534/worker :366 on 921e977 (#1381) enables employee lessons and owner MCP. #1366 MCP OAuth/business-scoped tools, #1376 SDK schema fix and #1378 Staff token lookup fix from staging proof; final production customer connector outcome not shown. #1363 staging lesson replay improved Maya's style; #1373 owner-enabled simple chat auto-answer with fact/practice/budget gates; #1356 Spanish reply repair. #1383 fixes a live stale-approval safety gap across channels (~900 local tests reported), merged after r78; deployment unverified. #1382 repairs duplicate dashboard reads but reports web write contract still failing; #1354–1362 and #1364–1380 owner audit fixes, no full gate. #1360 Avery research unavailable without provider pricing; Twilio not connected in prod (#1383), no evidence Composio rollback resolved. #1365 Richard image generation merged but off and IAM missing; free trial off. No new held-out workforce score beyond 7.90, no accepted site, paid fulfillment, complete SaaS/custom agent delivery or autonomy/economics measurement. Stromation main unchanged 8e10dfebf, combined CI success; businessbuilder main pending with zero checks. Open PRs receive no implemented credit."
     }
   },
   "autonomyProof": {
@@ -82,12 +82,12 @@
       "key": "workforce",
       "name": "Standard AI workforce capability",
       "group": "V3 capability",
-      "current": 87,
+      "current": 88,
       "day30": 88,
       "day60": 91,
       "day90": 94,
       "confidence": "medium",
-      "blocker": "Need all five consistently 8.5+/10 and production provider-backed outcomes; trial and lessons off.",
+      "blocker": "Need all five consistently 8.5+/10 and live provider-backed outcomes; Twilio, Composio, research and images gaps.",
       "nextMilestone": "Improve held-out scores and verify production integrations."
     },
     {
@@ -106,12 +106,12 @@
       "key": "coordination",
       "name": "Autonomous coordination & recovery",
       "group": "V3 capability",
-      "current": 92,
-      "day30": 92,
+      "current": 93,
+      "day30": 93,
       "day60": 94,
       "day90": 96,
       "confidence": "medium",
-      "blocker": "Need hands-free recovery and checkpoint resume in real delivery.",
+      "blocker": "Need hands-free failure recovery and checkpoint resume in real delivery.",
       "nextMilestone": "Demonstrate unattended recovery from a failed website build."
     },
     {
@@ -123,19 +123,19 @@
       "day60": 93,
       "day90": 96,
       "confidence": "medium",
-      "blocker": "Need full release gates, deployed isolation, recovery and spend enforcement proof.",
+      "blocker": "Need full release gates, web write contract repair, deployed fact guard, isolation and restore proof.",
       "nextMilestone": "Restore release assurance and verify deployed controls."
     },
     {
       "key": "journey",
       "name": "Complete customer journey & ownership",
       "group": "V3 capability",
-      "current": 94,
+      "current": 95,
       "day30": 95,
       "day60": 97,
       "day90": 98,
       "confidence": "high",
-      "blocker": "Need complete paid customer journeys and three handoffs; trial remains off.",
+      "blocker": "Need complete paid customer journeys and three handoffs; free trial remains off.",
       "nextMilestone": "Prove purchase-to-live journeys."
     },
     {
@@ -168,46 +168,45 @@
     "Restore release assurance, verify deployed isolation and unattended recovery."
   ],
   "v2Remaining": [
-    "Prove five useful workers at 8.5+/10 and live provider-backed integrations.",
+    "Prove all five employees consistently 8.5+/10, production integrations and learning outcomes.",
     "Verify paid website/audit and ongoing-service fulfillment and recovery."
   ],
-  "biggestChange": "Worker exam improved to 7.90/10 and owner roles, push, PWA and bilingual Maya chat were deployed (#1322, #1353).",
+  "biggestChange": "Employee learning and the owner ChatGPT/Claude MCP connector were enabled in production (#1381), with bounded Maya chat auto-answer implemented.",
   "improvements": [
-    "#1322 fresh matched and held-out 7.90/10, zero inventions or unsafe actions.",
-    "#1337 staging owner consistency 50/50 and 49/49 + one skip; #1327–1334 corrections.",
-    "#1353 production flag capture web :530/worker :362 enables team roles, owner PWA/push, Maya chat and languages.",
-    "#1323 atomic daily spend cap; #1345 staging Bedrock 34 calls total cost -38%, both Maya attack suites 22/22, spend races fixed; #1344 exact approval edit fix.",
-    "#1352 run-only readiness rule, targeted tests; no live run-only orders observed."
+    "#1381 production flag capture web :534/worker :366 enables employee lessons and owner MCP; #1366 scoped OAuth and #1376/#1378 SDK staging fixes.",
+    "#1363 staging replay shows lesson affects Maya draft; #1373 opt-in simple fact chat auto-answer with approval and safety gates.",
+    "#1383 merged cross-channel stale approval safety repair, ~900 local tests reported; #1382 dashboard read repair.",
+    "#1354–1362 and #1364–1380 owner journey audit fixes including Spanish, team membership, counts, finances and queued status."
   ],
   "regressions": [
-    "Website checkout remains intentionally paused; no accepted new site.",
-    "Automatic businessbuilder release gates remain disabled; main status pending with no checks.",
-    "Composio production rollback has no new resolution evidence; free trial and employee lessons remain off."
+    "Website checkout remains paused; no accepted new site.",
+    "Automatic release gates remain disabled; web write contract still fails on main per #1382.",
+    "#1383 identified live stale-approval issue; repair merged after latest recorded deployment, production proof pending.",
+    "Avery research unavailable; Twilio not connected, Composio rollback unresolved; trial and Richard images off."
   ],
   "mergedDeployedVerified": {
     "merged": [
-      "businessbuilder d769b7aa includes #1322–1353 changes; #1306 and #881 open.",
-      "Stromation main unchanged 8e10dfeb; open PRs excluded."
+      "businessbuilder 1ca923d3b4 includes #1381–1384 and earlier audit fixes; Stromation unchanged 8e10dfebf; open PRs excluded."
     ],
     "deployed": [
-      "#1353 repo-captured completed production task definitions web :530 / worker :362; new flags enabled as described; no direct live probe."
+      "#1381 reports r78 web :534 / worker :366 on 921e977 with lessons and owner MCP enabled; #1383 merged later, not confirmed deployed."
     ],
     "verified": [
-      "#1322 controlled matched and held-out exams 7.90; #1337 staging consistency; #1345 staging cost and live Bedrock attack tests; #1352 targeted tests and read-only production check.",
-      "Stromation CodeBuild success; businessbuilder full gate absent."
+      "#1363 staging prompt replay; #1376/#1378 staging SDK issues and targeted tests; #1373 targeted chat tests; #1383 ~900 local tests; no direct production end-to-end probe.",
+      "Stromation main CodeBuild success; businessbuilder main status pending with zero checks."
     ]
   },
   "promisesOverreach": [
-    "Worker exam is not repeated production outcomes or five workers consistently above target.",
-    "Deployed flags are not proof of provider-backed actions; trial and lessons off.",
-    "Staging caching savings are not end-to-end margins.",
-    "No completed SaaS/custom-agent handoff, accepted new site, measured autonomy or founder hours."
+    "MCP and lessons flags are not repeated production outcomes; latest workforce exam still 7.90/10.",
+    "Maya safety fix merged after latest recorded deployment; no full release verification.",
+    "No proof of connected Twilio, resolved Composio, available Avery research or live Richard image generation.",
+    "No accepted site, complete paid journeys, SaaS/custom-agent delivery, measured margins or autonomy."
   ],
   "founderWorkloadTrend": "Unmeasured; no founder-only hours or routine-workflow denominator.",
   "nextActions": [
     "Prove the website builder to the established quality floor before reopening offers.",
-    "Restore release assurance and prove isolation/recovery.",
-    "Then verify real paid customer journeys and worker outcomes."
+    "Restore release assurance and verify deployment of safety fixes, isolation and recovery.",
+    "Then verify paid customer journeys and production workforce integrations."
   ],
   "businessOutlook": {
     "reliability": "illustrative scenario",
@@ -226,10 +225,10 @@
     "note": "Illustrative scenario only; contingent on reopening website checkout after proving quality. No reliable demand forecast or measured margins. One-time build revenue excluded from MRR."
   },
   "costReporting": {
-    "measuredSpend": "No forecast-initiated spend. #1322 reports $14.20 cloud exam; #1345 reports $0.24 attack suite and 38% lower total cost on 34 staging Bedrock calls.",
+    "measuredSpend": "No forecast-initiated spend; no new representative operating cost measurement identified.",
     "reservedUnconfirmedSpend": "No paid tests, deployments, access changes or product edits initiated by forecast.",
-    "estimatedFutureCosts": "Paid-service margins and founder-only workload still unmeasured.",
-    "note": "Nov 30 read-only product audit and forecast-only commit."
+    "estimatedFutureCosts": "Paid-service margins and founder-only workload remain unmeasured.",
+    "note": "Dec 1 read-only product audit and forecast-only commit."
   },
-  "method": "Nov 30: independently checked latest canonical main commits, open/merged PRs, production flag capture, staging journeys, worker held-out exam, security and cost tests, and both main combined statuses; no paid tests. Scores 83/86/67. No credit for open PRs or disabled features as live."
+  "method": "Dec 1: independently checked canonical main commits, recent merged/open PRs, reported deployed r78 flags, targeted staging/SDK and local safety tests, and both main combined statuses; no paid tests. Scores 83/87/68. Disabled features and open PRs not credited as live."
 }

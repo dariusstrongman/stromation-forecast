@@ -7196,6 +7196,139 @@
       },
       "biggestChange": "Worker exam improved to 7.90/10 and owner roles, push, PWA and bilingual Maya chat were deployed (#1322, #1353).",
       "method": "Nov 30: independently checked latest canonical main commits, open/merged PRs, production flag capture, staging journeys, worker held-out exam, security and cost tests, and both main combined statuses; no paid tests. Scores 83/86/67. No credit for open PRs or disabled features as live."
+    },
+    {
+      "date": "2026-12-01",
+      "asOf": "2026-12-01T06:03:49-06:00",
+      "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
+      "milestones": {
+        "v1": {
+          "name": "V1 readiness",
+          "current": 83,
+          "confidence": "medium",
+          "status": "Website still paused; customer journey and safety fixes, no complete release verification.",
+          "summary": "Dec 1: businessbuilder main 1ca923d3b4; reported production r78 web :534/worker :366 on 921e977 (#1381) enables employee lessons and owner MCP. #1366 MCP OAuth/business-scoped tools, #1376 SDK schema fix and #1378 Staff token lookup fix from staging proof; final production customer connector outcome not shown. #1363 staging lesson replay improved Maya's style; #1373 owner-enabled simple chat auto-answer with fact/practice/budget gates; #1356 Spanish reply repair. #1383 fixes a live stale-approval safety gap across channels (~900 local tests reported), merged after r78; deployment unverified. #1382 repairs duplicate dashboard reads but reports web write contract still failing; #1354–1362 and #1364–1380 owner audit fixes, no full gate. #1360 Avery research unavailable without provider pricing; Twilio not connected in prod (#1383), no evidence Composio rollback resolved. #1365 Richard image generation merged but off and IAM missing; free trial off. No new held-out workforce score beyond 7.90, no accepted site, paid fulfillment, complete SaaS/custom agent delivery or autonomy/economics measurement. Stromation main unchanged 8e10dfebf, combined CI success; businessbuilder main pending with zero checks. Open PRs receive no implemented credit."
+        },
+        "v2": {
+          "name": "V2 readiness",
+          "current": 87,
+          "confidence": "medium",
+          "status": "Owner MCP and employee lessons enabled; provider gaps and paid outcomes remain.",
+          "summary": "Dec 1: businessbuilder main 1ca923d3b4; reported production r78 web :534/worker :366 on 921e977 (#1381) enables employee lessons and owner MCP. #1366 MCP OAuth/business-scoped tools, #1376 SDK schema fix and #1378 Staff token lookup fix from staging proof; final production customer connector outcome not shown. #1363 staging lesson replay improved Maya's style; #1373 owner-enabled simple chat auto-answer with fact/practice/budget gates; #1356 Spanish reply repair. #1383 fixes a live stale-approval safety gap across channels (~900 local tests reported), merged after r78; deployment unverified. #1382 repairs duplicate dashboard reads but reports web write contract still failing; #1354–1362 and #1364–1380 owner audit fixes, no full gate. #1360 Avery research unavailable without provider pricing; Twilio not connected in prod (#1383), no evidence Composio rollback resolved. #1365 Richard image generation merged but off and IAM missing; free trial off. No new held-out workforce score beyond 7.90, no accepted site, paid fulfillment, complete SaaS/custom agent delivery or autonomy/economics measurement. Stromation main unchanged 8e10dfebf, combined CI success; businessbuilder main pending with zero checks. Open PRs receive no implemented credit."
+        },
+        "v3": {
+          "name": "V3 / Full 10/10 vision",
+          "current": 68,
+          "confidence": "medium",
+          "status": "Incremental workforce, owner journey and controlled autonomy improvement; large delivery and economic gaps remain.",
+          "summary": "Dec 1: businessbuilder main 1ca923d3b4; reported production r78 web :534/worker :366 on 921e977 (#1381) enables employee lessons and owner MCP. #1366 MCP OAuth/business-scoped tools, #1376 SDK schema fix and #1378 Staff token lookup fix from staging proof; final production customer connector outcome not shown. #1363 staging lesson replay improved Maya's style; #1373 owner-enabled simple chat auto-answer with fact/practice/budget gates; #1356 Spanish reply repair. #1383 fixes a live stale-approval safety gap across channels (~900 local tests reported), merged after r78; deployment unverified. #1382 repairs duplicate dashboard reads but reports web write contract still failing; #1354–1362 and #1364–1380 owner audit fixes, no full gate. #1360 Avery research unavailable without provider pricing; Twilio not connected in prod (#1383), no evidence Composio rollback resolved. #1365 Richard image generation merged but off and IAM missing; free trial off. No new held-out workforce score beyond 7.90, no accepted site, paid fulfillment, complete SaaS/custom agent delivery or autonomy/economics measurement. Stromation main unchanged 8e10dfebf, combined CI success; businessbuilder main pending with zero checks. Open PRs receive no implemented credit."
+        }
+      },
+      "autonomyProof": {
+        "measurement": "not measured",
+        "numerator": null,
+        "denominator": null,
+        "scope": "Representative supported routine workflows",
+        "observationWindow": null,
+        "note": "Representative success/attempt denominator is still unavailable; do not imply the 95–99% V3 mature target has been measured."
+      },
+      "founderWorkload": {
+        "measurement": "unknown",
+        "hoursPerWeek": null,
+        "targetHoursPerWeek": "1–2",
+        "targetContext": "mature V3 scale",
+        "note": "Darius minutes are not comprehensively separated from operator effort, customer approvals or specialist review."
+      },
+      "dimensions": {
+        "understanding": {
+          "current": 93,
+          "day30": 93,
+          "day60": 95,
+          "day90": 96,
+          "confidence": "high"
+        },
+        "website": {
+          "current": 80,
+          "day30": 87,
+          "day60": 93,
+          "day90": 97,
+          "confidence": "medium"
+        },
+        "saas": {
+          "current": 15,
+          "day30": 18,
+          "day60": 25,
+          "day90": 35,
+          "confidence": "medium"
+        },
+        "workforce": {
+          "current": 88,
+          "day30": 88,
+          "day60": 91,
+          "day90": 94,
+          "confidence": "medium"
+        },
+        "customAgents": {
+          "current": 20,
+          "day30": 24,
+          "day60": 30,
+          "day90": 40,
+          "confidence": "high"
+        },
+        "coordination": {
+          "current": 93,
+          "day30": 93,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "reliability": {
+          "current": 85,
+          "day30": 89,
+          "day60": 93,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "journey": {
+          "current": 95,
+          "day30": 95,
+          "day60": 97,
+          "day90": 98,
+          "confidence": "high"
+        },
+        "commercial": {
+          "current": 84,
+          "day30": 91,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "economics": {
+          "current": 13,
+          "day30": 18,
+          "day60": 28,
+          "day90": 42,
+          "confidence": "high"
+        }
+      },
+      "businessOutlook": {
+        "reliability": "illustrative scenario",
+        "customersMin": 0,
+        "customersMax": 8,
+        "mrrMin": 0,
+        "mrrMax": 1800,
+        "recurringRevenueOnly": true,
+        "assumptions": [
+          "The website-builder asset/recovery defect is fixed and the merged repair release is deployed and repeatedly proven within roughly 30 days.",
+          "SelfOperate receives about 150–500 qualified prospects/visitors over 90 days.",
+          "Paid conversion is roughly 1–2% while the product remains supervised.",
+          "Supervised delivery capacity remains roughly 2–4 projects per month.",
+          "Roughly half to three-quarters of eligible delivered customers retain the $299/month ongoing SelfOperate service after any included period."
+        ],
+        "note": "Illustrative scenario only; contingent on reopening website checkout after proving quality. No reliable demand forecast or measured margins. One-time build revenue excluded from MRR."
+      },
+      "biggestChange": "Employee learning and the owner ChatGPT/Claude MCP connector were enabled in production (#1381), with bounded Maya chat auto-answer implemented.",
+      "method": "Dec 1: independently checked canonical main commits, recent merged/open PRs, reported deployed r78 flags, targeted staging/SDK and local safety tests, and both main combined statuses; no paid tests. Scores 83/87/68. Disabled features and open PRs not credited as live."
     }
   ]
 }
