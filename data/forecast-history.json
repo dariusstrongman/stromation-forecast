@@ -7329,6 +7329,138 @@
       },
       "biggestChange": "Employee learning and the owner ChatGPT/Claude MCP connector were enabled in production (#1381), with bounded Maya chat auto-answer implemented.",
       "method": "Dec 1: independently checked canonical main commits, recent merged/open PRs, reported deployed r78 flags, targeted staging/SDK and local safety tests, and both main combined statuses; no paid tests. Scores 83/87/68. Disabled features and open PRs not credited as live."
+    },
+    {
+      "date": "2026-12-02",
+      "asOf": "2026-12-02T06:00:00-06:00",
+      "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
+      "milestones": {
+        "v1": {
+          "name": "V1 readiness",
+          "current": 84,
+          "confidence": "medium",
+          "status": "Website paused; targeted write contract repaired, full release gate absent.",
+          "summary": "Dec 2: businessbuilder main 9233cb66d5; latest repo-reported production r80 web :536/worker :368 on e7abec9 (#1399), includes fact-approval and role isolation fixes. #1386 reports write contract 19 passed; #1391/#1392 fix seat permissions and chat outbox; #1411/#1412/#1416 improve role views and tenant-scoped activation. #1407/#1419 fix ATSHack staging simulated-week gaps (7 emails without drafts, inaccurate Avery totals, missing first checks); #1408 studio clock, #1414/#1417 post routing/provider outage handling. #1404/#1413 priced Exa research, production outcome unverified. #1418 bounded HTTP site-reader fallback stops repeated paid reads; outdated inspector image still needs rebuild in both environments. #1406 staging open signup and build-interest list, production signup/trial unverified. #1415 merges $99/month founding price (was $299) and $49 custom employee; margins unmeasured. #1400 Gemini MCP merged; #1396 smarter model flags off; Maya pre-fix exam about 6.2, no comparable post-fix held-out score. #1402 removes Langfuse, retains usage accounting. Website purchases paused; no accepted site, paid handoffs, full SaaS/custom-agent delivery, measured autonomy or founder hours. Stromation unchanged 8e10dfebf5, CodeBuild green; open designer #386 held on budget/cloud judges. Businessbuilder main pending zero checks. Full linked staging simulation and Maya exam reports returned 404 on main; use PR-reported evidence only."
+        },
+        "v2": {
+          "name": "V2 readiness",
+          "current": 88,
+          "confidence": "medium",
+          "status": "Worker defects repaired in code; repeat simulation and production outcomes needed.",
+          "summary": "Dec 2: businessbuilder main 9233cb66d5; latest repo-reported production r80 web :536/worker :368 on e7abec9 (#1399), includes fact-approval and role isolation fixes. #1386 reports write contract 19 passed; #1391/#1392 fix seat permissions and chat outbox; #1411/#1412/#1416 improve role views and tenant-scoped activation. #1407/#1419 fix ATSHack staging simulated-week gaps (7 emails without drafts, inaccurate Avery totals, missing first checks); #1408 studio clock, #1414/#1417 post routing/provider outage handling. #1404/#1413 priced Exa research, production outcome unverified. #1418 bounded HTTP site-reader fallback stops repeated paid reads; outdated inspector image still needs rebuild in both environments. #1406 staging open signup and build-interest list, production signup/trial unverified. #1415 merges $99/month founding price (was $299) and $49 custom employee; margins unmeasured. #1400 Gemini MCP merged; #1396 smarter model flags off; Maya pre-fix exam about 6.2, no comparable post-fix held-out score. #1402 removes Langfuse, retains usage accounting. Website purchases paused; no accepted site, paid handoffs, full SaaS/custom-agent delivery, measured autonomy or founder hours. Stromation unchanged 8e10dfebf5, CodeBuild green; open designer #386 held on budget/cloud judges. Businessbuilder main pending zero checks. Full linked staging simulation and Maya exam reports returned 404 on main; use PR-reported evidence only."
+        },
+        "v3": {
+          "name": "V3 / Full 10/10 vision",
+          "current": 69,
+          "confidence": "medium",
+          "status": "Improved coordination, permission controls and commercial preparation; major delivery and economic gaps remain.",
+          "summary": "Dec 2: businessbuilder main 9233cb66d5; latest repo-reported production r80 web :536/worker :368 on e7abec9 (#1399), includes fact-approval and role isolation fixes. #1386 reports write contract 19 passed; #1391/#1392 fix seat permissions and chat outbox; #1411/#1412/#1416 improve role views and tenant-scoped activation. #1407/#1419 fix ATSHack staging simulated-week gaps (7 emails without drafts, inaccurate Avery totals, missing first checks); #1408 studio clock, #1414/#1417 post routing/provider outage handling. #1404/#1413 priced Exa research, production outcome unverified. #1418 bounded HTTP site-reader fallback stops repeated paid reads; outdated inspector image still needs rebuild in both environments. #1406 staging open signup and build-interest list, production signup/trial unverified. #1415 merges $99/month founding price (was $299) and $49 custom employee; margins unmeasured. #1400 Gemini MCP merged; #1396 smarter model flags off; Maya pre-fix exam about 6.2, no comparable post-fix held-out score. #1402 removes Langfuse, retains usage accounting. Website purchases paused; no accepted site, paid handoffs, full SaaS/custom-agent delivery, measured autonomy or founder hours. Stromation unchanged 8e10dfebf5, CodeBuild green; open designer #386 held on budget/cloud judges. Businessbuilder main pending zero checks. Full linked staging simulation and Maya exam reports returned 404 on main; use PR-reported evidence only."
+        }
+      },
+      "autonomyProof": {
+        "measurement": "not measured",
+        "numerator": null,
+        "denominator": null,
+        "scope": "Representative supported routine workflows",
+        "observationWindow": null,
+        "note": "Representative success/attempt denominator is still unavailable; do not imply the 95–99% V3 mature target has been measured."
+      },
+      "founderWorkload": {
+        "measurement": "unknown",
+        "hoursPerWeek": null,
+        "targetHoursPerWeek": "1–2",
+        "targetContext": "mature V3 scale",
+        "note": "Darius minutes are not comprehensively separated from operator effort, customer approvals or specialist review."
+      },
+      "dimensions": {
+        "understanding": {
+          "current": 93,
+          "day30": 93,
+          "day60": 95,
+          "day90": 96,
+          "confidence": "high"
+        },
+        "website": {
+          "current": 80,
+          "day30": 87,
+          "day60": 93,
+          "day90": 97,
+          "confidence": "medium"
+        },
+        "saas": {
+          "current": 15,
+          "day30": 18,
+          "day60": 25,
+          "day90": 35,
+          "confidence": "medium"
+        },
+        "workforce": {
+          "current": 89,
+          "day30": 89,
+          "day60": 91,
+          "day90": 94,
+          "confidence": "medium"
+        },
+        "customAgents": {
+          "current": 20,
+          "day30": 24,
+          "day60": 30,
+          "day90": 40,
+          "confidence": "high"
+        },
+        "coordination": {
+          "current": 94,
+          "day30": 94,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "reliability": {
+          "current": 86,
+          "day30": 89,
+          "day60": 93,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "journey": {
+          "current": 96,
+          "day30": 96,
+          "day60": 97,
+          "day90": 98,
+          "confidence": "high"
+        },
+        "commercial": {
+          "current": 85,
+          "day30": 91,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "economics": {
+          "current": 13,
+          "day30": 18,
+          "day60": 28,
+          "day90": 42,
+          "confidence": "high"
+        }
+      },
+      "businessOutlook": {
+        "reliability": "illustrative scenario",
+        "customersMin": 0,
+        "customersMax": 8,
+        "mrrMin": 0,
+        "mrrMax": 594,
+        "recurringRevenueOnly": true,
+        "assumptions": [
+          "Website builder repaired and repeatedly proven before reopening.",
+          "150–500 qualified prospects/visitors over 90 days; paid conversion roughly 1–2% (illustrative).",
+          "Supervised delivery capacity roughly 2–4 projects per month.",
+          "Up to six ongoing subscribers at merged $99/month founding rate, if deployed and retained."
+        ],
+        "note": "Illustrative scenario only, updated from $299 to $99 merged founding price; no reliable demand forecast, production price confirmation or measured margins. One-time revenue excluded."
+      },
+      "biggestChange": "ATSHack staging simulation drove fixes across employees (#1407/#1419); $99/month founding price merged (#1415), not yet confirmed deployed.",
+      "method": "Dec 2: checked canonical main commits, merged/open PRs, r80 reported production snapshot, PR-reported staging simulation, targeted tests and both main statuses. Full linked simulation/guard reports returned 404 on main; no live or paid tests initiated. Scores 84/88/69. Open PRs and unverified deployment not counted as live."
     }
   ]
 }

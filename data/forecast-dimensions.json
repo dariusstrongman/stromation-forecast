@@ -1,29 +1,29 @@
 {
   "schemaVersion": 3,
   "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
-  "date": "2026-12-01",
-  "asOf": "2026-12-01T06:03:49-06:00",
+  "date": "2026-12-02",
+  "asOf": "2026-12-02T06:00:00-06:00",
   "milestones": {
     "v1": {
       "name": "V1 readiness",
-      "current": 83,
+      "current": 84,
       "confidence": "medium",
-      "status": "Website still paused; customer journey and safety fixes, no complete release verification.",
-      "summary": "Dec 1: businessbuilder main 1ca923d3b4; reported production r78 web :534/worker :366 on 921e977 (#1381) enables employee lessons and owner MCP. #1366 MCP OAuth/business-scoped tools, #1376 SDK schema fix and #1378 Staff token lookup fix from staging proof; final production customer connector outcome not shown. #1363 staging lesson replay improved Maya's style; #1373 owner-enabled simple chat auto-answer with fact/practice/budget gates; #1356 Spanish reply repair. #1383 fixes a live stale-approval safety gap across channels (~900 local tests reported), merged after r78; deployment unverified. #1382 repairs duplicate dashboard reads but reports web write contract still failing; #1354–1362 and #1364–1380 owner audit fixes, no full gate. #1360 Avery research unavailable without provider pricing; Twilio not connected in prod (#1383), no evidence Composio rollback resolved. #1365 Richard image generation merged but off and IAM missing; free trial off. No new held-out workforce score beyond 7.90, no accepted site, paid fulfillment, complete SaaS/custom agent delivery or autonomy/economics measurement. Stromation main unchanged 8e10dfebf, combined CI success; businessbuilder main pending with zero checks. Open PRs receive no implemented credit."
+      "status": "Website paused; targeted write contract repaired, full release gate absent.",
+      "summary": "Dec 2: businessbuilder main 9233cb66d5; latest repo-reported production r80 web :536/worker :368 on e7abec9 (#1399), includes fact-approval and role isolation fixes. #1386 reports write contract 19 passed; #1391/#1392 fix seat permissions and chat outbox; #1411/#1412/#1416 improve role views and tenant-scoped activation. #1407/#1419 fix ATSHack staging simulated-week gaps (7 emails without drafts, inaccurate Avery totals, missing first checks); #1408 studio clock, #1414/#1417 post routing/provider outage handling. #1404/#1413 priced Exa research, production outcome unverified. #1418 bounded HTTP site-reader fallback stops repeated paid reads; outdated inspector image still needs rebuild in both environments. #1406 staging open signup and build-interest list, production signup/trial unverified. #1415 merges $99/month founding price (was $299) and $49 custom employee; margins unmeasured. #1400 Gemini MCP merged; #1396 smarter model flags off; Maya pre-fix exam about 6.2, no comparable post-fix held-out score. #1402 removes Langfuse, retains usage accounting. Website purchases paused; no accepted site, paid handoffs, full SaaS/custom-agent delivery, measured autonomy or founder hours. Stromation unchanged 8e10dfebf5, CodeBuild green; open designer #386 held on budget/cloud judges. Businessbuilder main pending zero checks. Full linked staging simulation and Maya exam reports returned 404 on main; use PR-reported evidence only."
     },
     "v2": {
       "name": "V2 readiness",
-      "current": 87,
+      "current": 88,
       "confidence": "medium",
-      "status": "Owner MCP and employee lessons enabled; provider gaps and paid outcomes remain.",
-      "summary": "Dec 1: businessbuilder main 1ca923d3b4; reported production r78 web :534/worker :366 on 921e977 (#1381) enables employee lessons and owner MCP. #1366 MCP OAuth/business-scoped tools, #1376 SDK schema fix and #1378 Staff token lookup fix from staging proof; final production customer connector outcome not shown. #1363 staging lesson replay improved Maya's style; #1373 owner-enabled simple chat auto-answer with fact/practice/budget gates; #1356 Spanish reply repair. #1383 fixes a live stale-approval safety gap across channels (~900 local tests reported), merged after r78; deployment unverified. #1382 repairs duplicate dashboard reads but reports web write contract still failing; #1354–1362 and #1364–1380 owner audit fixes, no full gate. #1360 Avery research unavailable without provider pricing; Twilio not connected in prod (#1383), no evidence Composio rollback resolved. #1365 Richard image generation merged but off and IAM missing; free trial off. No new held-out workforce score beyond 7.90, no accepted site, paid fulfillment, complete SaaS/custom agent delivery or autonomy/economics measurement. Stromation main unchanged 8e10dfebf, combined CI success; businessbuilder main pending with zero checks. Open PRs receive no implemented credit."
+      "status": "Worker defects repaired in code; repeat simulation and production outcomes needed.",
+      "summary": "Dec 2: businessbuilder main 9233cb66d5; latest repo-reported production r80 web :536/worker :368 on e7abec9 (#1399), includes fact-approval and role isolation fixes. #1386 reports write contract 19 passed; #1391/#1392 fix seat permissions and chat outbox; #1411/#1412/#1416 improve role views and tenant-scoped activation. #1407/#1419 fix ATSHack staging simulated-week gaps (7 emails without drafts, inaccurate Avery totals, missing first checks); #1408 studio clock, #1414/#1417 post routing/provider outage handling. #1404/#1413 priced Exa research, production outcome unverified. #1418 bounded HTTP site-reader fallback stops repeated paid reads; outdated inspector image still needs rebuild in both environments. #1406 staging open signup and build-interest list, production signup/trial unverified. #1415 merges $99/month founding price (was $299) and $49 custom employee; margins unmeasured. #1400 Gemini MCP merged; #1396 smarter model flags off; Maya pre-fix exam about 6.2, no comparable post-fix held-out score. #1402 removes Langfuse, retains usage accounting. Website purchases paused; no accepted site, paid handoffs, full SaaS/custom-agent delivery, measured autonomy or founder hours. Stromation unchanged 8e10dfebf5, CodeBuild green; open designer #386 held on budget/cloud judges. Businessbuilder main pending zero checks. Full linked staging simulation and Maya exam reports returned 404 on main; use PR-reported evidence only."
     },
     "v3": {
       "name": "V3 / Full 10/10 vision",
-      "current": 68,
+      "current": 69,
       "confidence": "medium",
-      "status": "Incremental workforce, owner journey and controlled autonomy improvement; large delivery and economic gaps remain.",
-      "summary": "Dec 1: businessbuilder main 1ca923d3b4; reported production r78 web :534/worker :366 on 921e977 (#1381) enables employee lessons and owner MCP. #1366 MCP OAuth/business-scoped tools, #1376 SDK schema fix and #1378 Staff token lookup fix from staging proof; final production customer connector outcome not shown. #1363 staging lesson replay improved Maya's style; #1373 owner-enabled simple chat auto-answer with fact/practice/budget gates; #1356 Spanish reply repair. #1383 fixes a live stale-approval safety gap across channels (~900 local tests reported), merged after r78; deployment unverified. #1382 repairs duplicate dashboard reads but reports web write contract still failing; #1354–1362 and #1364–1380 owner audit fixes, no full gate. #1360 Avery research unavailable without provider pricing; Twilio not connected in prod (#1383), no evidence Composio rollback resolved. #1365 Richard image generation merged but off and IAM missing; free trial off. No new held-out workforce score beyond 7.90, no accepted site, paid fulfillment, complete SaaS/custom agent delivery or autonomy/economics measurement. Stromation main unchanged 8e10dfebf, combined CI success; businessbuilder main pending with zero checks. Open PRs receive no implemented credit."
+      "status": "Improved coordination, permission controls and commercial preparation; major delivery and economic gaps remain.",
+      "summary": "Dec 2: businessbuilder main 9233cb66d5; latest repo-reported production r80 web :536/worker :368 on e7abec9 (#1399), includes fact-approval and role isolation fixes. #1386 reports write contract 19 passed; #1391/#1392 fix seat permissions and chat outbox; #1411/#1412/#1416 improve role views and tenant-scoped activation. #1407/#1419 fix ATSHack staging simulated-week gaps (7 emails without drafts, inaccurate Avery totals, missing first checks); #1408 studio clock, #1414/#1417 post routing/provider outage handling. #1404/#1413 priced Exa research, production outcome unverified. #1418 bounded HTTP site-reader fallback stops repeated paid reads; outdated inspector image still needs rebuild in both environments. #1406 staging open signup and build-interest list, production signup/trial unverified. #1415 merges $99/month founding price (was $299) and $49 custom employee; margins unmeasured. #1400 Gemini MCP merged; #1396 smarter model flags off; Maya pre-fix exam about 6.2, no comparable post-fix held-out score. #1402 removes Langfuse, retains usage accounting. Website purchases paused; no accepted site, paid handoffs, full SaaS/custom-agent delivery, measured autonomy or founder hours. Stromation unchanged 8e10dfebf5, CodeBuild green; open designer #386 held on budget/cloud judges. Businessbuilder main pending zero checks. Full linked staging simulation and Maya exam reports returned 404 on main; use PR-reported evidence only."
     }
   },
   "autonomyProof": {
@@ -51,8 +51,8 @@
       "day60": 95,
       "day90": 96,
       "confidence": "high",
-      "blocker": "Need repeated owner-validated cross-industry briefs.",
-      "nextMilestone": "Validate live owner briefs across industries."
+      "blocker": "Need owner-validated briefs and working browser site reader.",
+      "nextMilestone": "Refresh inspector image and validate owner briefs."
     },
     {
       "key": "website",
@@ -63,7 +63,7 @@
       "day60": 93,
       "day90": 97,
       "confidence": "medium",
-      "blocker": "Need reopen checkout after independent 8+/10 complete site, mobile, forms and revisions.",
+      "blocker": "Need accepted independent 8+/10 full website, forms/revisions and checkout.",
       "nextMilestone": "Prove repaired full website before reopening orders."
     },
     {
@@ -82,13 +82,13 @@
       "key": "workforce",
       "name": "Standard AI workforce capability",
       "group": "V3 capability",
-      "current": 88,
-      "day30": 88,
+      "current": 89,
+      "day30": 89,
       "day60": 91,
       "day90": 94,
       "confidence": "medium",
-      "blocker": "Need all five consistently 8.5+/10 and live provider-backed outcomes; Twilio, Composio, research and images gaps.",
-      "nextMilestone": "Improve held-out scores and verify production integrations."
+      "blocker": "Need all five consistently 8.5+/10, Maya retest and production integrations.",
+      "nextMilestone": "Repeat held-out exam and staging simulation; verify production integrations."
     },
     {
       "key": "customAgents",
@@ -99,56 +99,56 @@
       "day60": 30,
       "day90": 40,
       "confidence": "high",
-      "blocker": "Need creation, activation and monitoring of tailored agents.",
+      "blocker": "Need automated creation, activation and monitoring of tailored agents.",
       "nextMilestone": "Deploy and monitor one custom customer worker."
     },
     {
       "key": "coordination",
       "name": "Autonomous coordination & recovery",
       "group": "V3 capability",
-      "current": 93,
-      "day30": 93,
+      "current": 94,
+      "day30": 94,
       "day60": 94,
       "day90": 96,
       "confidence": "medium",
-      "blocker": "Need hands-free failure recovery and checkpoint resume in real delivery.",
-      "nextMilestone": "Demonstrate unattended recovery from a failed website build."
+      "blocker": "Need unattended recovery and checkpoint resume in real delivery.",
+      "nextMilestone": "Demonstrate hands-free failure recovery."
     },
     {
       "key": "reliability",
       "name": "Reliability, security & ongoing maintenance",
       "group": "V3 capability",
-      "current": 85,
+      "current": 86,
       "day30": 89,
       "day60": 93,
       "day90": 96,
       "confidence": "medium",
-      "blocker": "Need full release gates, web write contract repair, deployed fact guard, isolation and restore proof.",
-      "nextMilestone": "Restore release assurance and verify deployed controls."
+      "blocker": "Need full release gates, inspector update, isolation, spend and restore proof.",
+      "nextMilestone": "Restore release assurance and verify production controls."
     },
     {
       "key": "journey",
       "name": "Complete customer journey & ownership",
       "group": "V3 capability",
-      "current": 95,
-      "day30": 95,
+      "current": 96,
+      "day30": 96,
       "day60": 97,
       "day90": 98,
       "confidence": "high",
-      "blocker": "Need complete paid customer journeys and three handoffs; free trial remains off.",
-      "nextMilestone": "Prove purchase-to-live journeys."
+      "blocker": "Need production signup/trial and complete paid journeys with three handoffs.",
+      "nextMilestone": "Prove purchase-to-live customer journeys."
     },
     {
       "key": "commercial",
       "name": "Commercial delivery & acquisition readiness",
       "group": "V3 capability",
-      "current": 84,
+      "current": 85,
       "day30": 91,
       "day60": 94,
       "day90": 96,
       "confidence": "medium",
-      "blocker": "Need reopen offers, complete paid fulfillment and repeatable acquisition.",
-      "nextMilestone": "Prove premium delivery before opening offers."
+      "blocker": "Need reopen website offers, paid fulfillment and repeatable acquisition.",
+      "nextMilestone": "Prove premium delivery before opening website offers."
     },
     {
       "key": "economics",
@@ -159,76 +159,76 @@
       "day60": 28,
       "day90": 42,
       "confidence": "high",
-      "blocker": "Need paid-service margins, routine autonomy denominator and founder-only hours.",
-      "nextMilestone": "Measure actual delivery costs and autonomy."
+      "blocker": "Need measured margins at $99, autonomy denominator and founder-only hours.",
+      "nextMilestone": "Measure actual delivery costs and autonomy at new pricing."
     }
   ],
   "v1Remaining": [
     "Prove independent 8+/10 complete website, forms/revisions, reopen checkout and complete three owner handoffs.",
-    "Restore release assurance, verify deployed isolation and unattended recovery."
+    "Restore full release gates; verify production isolation and unattended recovery."
   ],
   "v2Remaining": [
-    "Prove all five employees consistently 8.5+/10, production integrations and learning outcomes.",
-    "Verify paid website/audit and ongoing-service fulfillment and recovery."
+    "Prove all five workers consistently 8.5+/10 and live provider-backed outcomes; rerun ATSHack simulation after fixes.",
+    "Verify production signup/trial and paid website/audit/ongoing-service fulfillment."
   ],
-  "biggestChange": "Employee learning and the owner ChatGPT/Claude MCP connector were enabled in production (#1381), with bounded Maya chat auto-answer implemented.",
+  "biggestChange": "ATSHack staging simulation drove fixes across employees (#1407/#1419); $99/month founding price merged (#1415), not yet confirmed deployed.",
   "improvements": [
-    "#1381 production flag capture web :534/worker :366 enables employee lessons and owner MCP; #1366 scoped OAuth and #1376/#1378 SDK staging fixes.",
-    "#1363 staging replay shows lesson affects Maya draft; #1373 opt-in simple fact chat auto-answer with approval and safety gates.",
-    "#1383 merged cross-channel stale approval safety repair, ~900 local tests reported; #1382 dashboard read repair.",
-    "#1354–1362 and #1364–1380 owner journey audit fixes including Spanish, team membership, counts, finances and queued status."
+    "#1399 r80 production web :536/worker :368; #1386 repaired web write contract (19 passed).",
+    "#1391/#1392/#1411/#1416 role restrictions, chat sending and tenant-scoped activation.",
+    "#1407/#1419 fix ATSHack simulation defects; #1408 independent studio clock; #1414/#1417 Richard routing and errors.",
+    "#1404/#1413 priced Exa; #1418 site-read fallback; #1400 Gemini MCP merged.",
+    "#1406 staging public signup and build-interest list; #1415 $99 founding price and price lock."
   ],
   "regressions": [
-    "Website checkout remains paused; no accepted new site.",
-    "Automatic release gates remain disabled; web write contract still fails on main per #1382.",
-    "#1383 identified live stale-approval issue; repair merged after latest recorded deployment, production proof pending.",
-    "Avery research unavailable; Twilio not connected, Composio rollback unresolved; trial and Richard images off."
+    "Website checkout paused; outdated inspector image needs rebuild.",
+    "Maya about 6.2/10 pre-fix exam; staging simulation found missing drafts; post-fix score unverified.",
+    "Bedrock outage in staging; production research, images, texting and Composio unproven.",
+    "Full release gates disabled; main pending zero checks."
   ],
   "mergedDeployedVerified": {
     "merged": [
-      "businessbuilder 1ca923d3b4 includes #1381–1384 and earlier audit fixes; Stromation unchanged 8e10dfebf; open PRs excluded."
+      "businessbuilder 9233cb66d5 includes #1406–1419; Stromation 8e10dfebf5 unchanged; open #386 excluded."
     ],
     "deployed": [
-      "#1381 reports r78 web :534 / worker :366 on 921e977 with lessons and owner MCP enabled; #1383 merged later, not confirmed deployed."
+      "#1399 reports r80 web :536/worker :368 on e7abec9. No newer production snapshot found; latest pricing/worker changes unverified."
     ],
     "verified": [
-      "#1363 staging prompt replay; #1376/#1378 staging SDK issues and targeted tests; #1373 targeted chat tests; #1383 ~900 local tests; no direct production end-to-end probe.",
-      "Stromation main CodeBuild success; businessbuilder main status pending with zero checks."
+      "PR-reported ATSHack staging defects; targeted post-fix tests; #1386 19 write-contract tests; #1418 198 reader tests, 2 skipped. Full linked sim/exam reports not available on main; no post-fix end-to-end proof.",
+      "Stromation CodeBuild success; businessbuilder pending zero checks."
     ]
   },
   "promisesOverreach": [
-    "MCP and lessons flags are not repeated production outcomes; latest workforce exam still 7.90/10.",
-    "Maya safety fix merged after latest recorded deployment; no full release verification.",
-    "No proof of connected Twilio, resolved Composio, available Avery research or live Richard image generation.",
-    "No accepted site, complete paid journeys, SaaS/custom-agent delivery, measured margins or autonomy."
+    "Merged $99 pricing and staging signup are not production paid conversion.",
+    "Maya guard tests and simulation fixes are not a new 8.5+/10 held-out exam.",
+    "Exa pricing and media routing are not production provider success.",
+    "No accepted site, complete SaaS/custom-agent delivery, measured margins or autonomy."
   ],
-  "founderWorkloadTrend": "Unmeasured; no founder-only hours or routine-workflow denominator.",
+  "founderWorkloadTrend": "Unmeasured; no representative workflow denominator or founder-only hours.",
   "nextActions": [
-    "Prove the website builder to the established quality floor before reopening offers.",
-    "Restore release assurance and verify deployment of safety fixes, isolation and recovery.",
-    "Then verify paid customer journeys and production workforce integrations."
+    "Prove premium website builder quality before reopening website checkout.",
+    "Restore full release assurance and verify production isolation and recovery.",
+    "Retest workforce simulation and verify production integrations and paid journeys."
   ],
   "businessOutlook": {
     "reliability": "illustrative scenario",
     "customersMin": 0,
     "customersMax": 8,
     "mrrMin": 0,
-    "mrrMax": 1800,
+    "mrrMax": 594,
     "recurringRevenueOnly": true,
     "assumptions": [
-      "The website-builder asset/recovery defect is fixed and the merged repair release is deployed and repeatedly proven within roughly 30 days.",
-      "SelfOperate receives about 150–500 qualified prospects/visitors over 90 days.",
-      "Paid conversion is roughly 1–2% while the product remains supervised.",
-      "Supervised delivery capacity remains roughly 2–4 projects per month.",
-      "Roughly half to three-quarters of eligible delivered customers retain the $299/month ongoing SelfOperate service after any included period."
+      "Website builder repaired and repeatedly proven before reopening.",
+      "150–500 qualified prospects/visitors over 90 days; paid conversion roughly 1–2% (illustrative).",
+      "Supervised delivery capacity roughly 2–4 projects per month.",
+      "Up to six ongoing subscribers at merged $99/month founding rate, if deployed and retained."
     ],
-    "note": "Illustrative scenario only; contingent on reopening website checkout after proving quality. No reliable demand forecast or measured margins. One-time build revenue excluded from MRR."
+    "note": "Illustrative scenario only, updated from $299 to $99 merged founding price; no reliable demand forecast, production price confirmation or measured margins. One-time revenue excluded."
   },
   "costReporting": {
-    "measuredSpend": "No forecast-initiated spend; no new representative operating cost measurement identified.",
+    "measuredSpend": "No forecast-initiated spend; no representative paid-service cost measurement found.",
     "reservedUnconfirmedSpend": "No paid tests, deployments, access changes or product edits initiated by forecast.",
-    "estimatedFutureCosts": "Paid-service margins and founder-only workload remain unmeasured.",
-    "note": "Dec 1 read-only product audit and forecast-only commit."
+    "estimatedFutureCosts": "Delivery margins at merged $99 monthly price and founder-only workload remain unmeasured.",
+    "note": "Dec 2 read-only audit and forecast-only commit."
   },
-  "method": "Dec 1: independently checked canonical main commits, recent merged/open PRs, reported deployed r78 flags, targeted staging/SDK and local safety tests, and both main combined statuses; no paid tests. Scores 83/87/68. Disabled features and open PRs not credited as live."
+  "method": "Dec 2: checked canonical main commits, merged/open PRs, r80 reported production snapshot, PR-reported staging simulation, targeted tests and both main statuses. Full linked simulation/guard reports returned 404 on main; no live or paid tests initiated. Scores 84/88/69. Open PRs and unverified deployment not counted as live."
 }
