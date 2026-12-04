@@ -1,29 +1,29 @@
 {
   "schemaVersion": 3,
   "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
-  "date": "2026-12-03",
-  "asOf": "2026-12-03T06:00:00-06:00",
+  "date": "2026-12-04",
+  "asOf": "2026-12-04T06:00:52-06:00",
   "milestones": {
     "v1": {
       "name": "V1 readiness",
       "current": 84,
       "confidence": "medium",
-      "status": "Website checkout and accepted quality remain blocked; no restored release gate.",
-      "summary": "Dec 3: businessbuilder main c6ba04cf9. #1427 records production r81 9e507a1 web :538/worker :370, early access off, free trial, Exa, Avery weekly background and Richard images enabled; successful live customer transactions/provider outcomes not independently verified. #1430/#1432/#1433/#1434 repair Vivian UGC, RMV-as-client and ATSHack simulated-week defects (project payment reconciliation, no-site onboarding, evidence-grounded findings, Maya factual replies). #1448 reports r83 fallback-answer improvements (968 passed, one pre-existing failure); #1450/#1451/#1453 fix remaining site status, hashtag and Spanish naming defects. #1446 reports controlled counting-fake test of 15 questions: model calls 18–20 to 15 and DB reads 346–350 to 188, not measured production spend. #1455 adds tenant-scoped own-mailbox SMTP send and safe SES fallback, flag off; #1457 fixes staging-only Stripe test reads, staging worker flag and scheduler still off. #1436 publishes honest ATSHack/Greenline examples in code, not a new accepted build; ATSHack screenshots only, Greenline demo. #1426 inspector rollout scripts merged but not applied. Full Maya report 404; no comparable new all-worker held-out score. Main has zero combined checks; latest changes not confirmed production. Stromation unchanged 8e10dfebf5, CodeBuild success; open designer runtime held on budget/cloud judges. No accepted full site, website checkout reopening, three paid handoffs, complete SaaS/custom agents, margins, autonomy denominator or founder hours proven."
+      "status": "Website acceptance and checkout reopening remain unproven; release assurance absent.",
+      "summary": "Dec 4: businessbuilder main d868dd2a42. Latest repo flag snapshot Dec 2 web :538/worker :370; free trial, Exa and Maya sending on, complete SaaS orders unset. #1458–1464 document actual ATSHack incorrect quote/start-link drafts and an SES From denial; #1464 reports Dec 3 production redraft still wrong at 5:09 PM CT. Merged repairs cover verified sender selection, bounded retry, stored-draft revalidation and self-serve versus quoting rules; targeted regressions, no post-fix successful live delivery receipt. #1460 reports founder-attached managed own-domain send policy, not independently verified. #1463 repairs r87 simulated-week record answers, customer counts, bank vendor labels, run-only metrics and stale-record reminders; three baseline failures remain and full r87 score/report not available on main. #1465/#1467/#1468 repair dashboard counts and stopped-build wording; #1467 defers wider state issues. #1469 blocks recognized test identities accepting production invitations outside exact tenant/company markers; 109 tests and 110 subtests pass, historical membership audit not run against production and wider test-write isolation deferred. Main combined status pending zero checks. Stromation main unchanged 8e10dfebf5, CodeBuild succeeded Dec 4; open #386 designer runtime held on budget and cloud judges. No accepted full site or checkout reopening, three paid handoffs, complete SaaS/custom-agent delivery, margins, autonomy denominator or founder-only hours proven. Actual customer-send/draft defects temper readiness despite merged fixes."
     },
     "v2": {
       "name": "V2 readiness",
-      "current": 89,
+      "current": 88,
       "confidence": "medium",
-      "status": "Production trial and worker feature flags reported enabled, further simulated-week fixes merged; repeat live proof needed.",
-      "summary": "Dec 3: businessbuilder main c6ba04cf9. #1427 records production r81 9e507a1 web :538/worker :370, early access off, free trial, Exa, Avery weekly background and Richard images enabled; successful live customer transactions/provider outcomes not independently verified. #1430/#1432/#1433/#1434 repair Vivian UGC, RMV-as-client and ATSHack simulated-week defects (project payment reconciliation, no-site onboarding, evidence-grounded findings, Maya factual replies). #1448 reports r83 fallback-answer improvements (968 passed, one pre-existing failure); #1450/#1451/#1453 fix remaining site status, hashtag and Spanish naming defects. #1446 reports controlled counting-fake test of 15 questions: model calls 18–20 to 15 and DB reads 346–350 to 188, not measured production spend. #1455 adds tenant-scoped own-mailbox SMTP send and safe SES fallback, flag off; #1457 fixes staging-only Stripe test reads, staging worker flag and scheduler still off. #1436 publishes honest ATSHack/Greenline examples in code, not a new accepted build; ATSHack screenshots only, Greenline demo. #1426 inspector rollout scripts merged but not applied. Full Maya report 404; no comparable new all-worker held-out score. Main has zero combined checks; latest changes not confirmed production. Stromation unchanged 8e10dfebf5, CodeBuild success; open designer runtime held on budget/cloud judges. No accepted full site, website checkout reopening, three paid handoffs, complete SaaS/custom agents, margins, autonomy denominator or founder hours proven."
+      "status": "Actual customer-mail defects temper readiness; merged fixes await successful live provider delivery.",
+      "summary": "Dec 4: businessbuilder main d868dd2a42. Latest repo flag snapshot Dec 2 web :538/worker :370; free trial, Exa and Maya sending on, complete SaaS orders unset. #1458–1464 document actual ATSHack incorrect quote/start-link drafts and an SES From denial; #1464 reports Dec 3 production redraft still wrong at 5:09 PM CT. Merged repairs cover verified sender selection, bounded retry, stored-draft revalidation and self-serve versus quoting rules; targeted regressions, no post-fix successful live delivery receipt. #1460 reports founder-attached managed own-domain send policy, not independently verified. #1463 repairs r87 simulated-week record answers, customer counts, bank vendor labels, run-only metrics and stale-record reminders; three baseline failures remain and full r87 score/report not available on main. #1465/#1467/#1468 repair dashboard counts and stopped-build wording; #1467 defers wider state issues. #1469 blocks recognized test identities accepting production invitations outside exact tenant/company markers; 109 tests and 110 subtests pass, historical membership audit not run against production and wider test-write isolation deferred. Main combined status pending zero checks. Stromation main unchanged 8e10dfebf5, CodeBuild succeeded Dec 4; open #386 designer runtime held on budget and cloud judges. No accepted full site or checkout reopening, three paid handoffs, complete SaaS/custom-agent delivery, margins, autonomy denominator or founder-only hours proven. Actual customer-send/draft defects temper readiness despite merged fixes."
     },
     "v3": {
       "name": "V3 / Full 10/10 vision",
-      "current": 69,
+      "current": 68,
       "confidence": "medium",
-      "status": "Incremental standard workforce and acquisition improvements, no major SaaS, custom-agent or economic milestone achieved.",
-      "summary": "Dec 3: businessbuilder main c6ba04cf9. #1427 records production r81 9e507a1 web :538/worker :370, early access off, free trial, Exa, Avery weekly background and Richard images enabled; successful live customer transactions/provider outcomes not independently verified. #1430/#1432/#1433/#1434 repair Vivian UGC, RMV-as-client and ATSHack simulated-week defects (project payment reconciliation, no-site onboarding, evidence-grounded findings, Maya factual replies). #1448 reports r83 fallback-answer improvements (968 passed, one pre-existing failure); #1450/#1451/#1453 fix remaining site status, hashtag and Spanish naming defects. #1446 reports controlled counting-fake test of 15 questions: model calls 18–20 to 15 and DB reads 346–350 to 188, not measured production spend. #1455 adds tenant-scoped own-mailbox SMTP send and safe SES fallback, flag off; #1457 fixes staging-only Stripe test reads, staging worker flag and scheduler still off. #1436 publishes honest ATSHack/Greenline examples in code, not a new accepted build; ATSHack screenshots only, Greenline demo. #1426 inspector rollout scripts merged but not applied. Full Maya report 404; no comparable new all-worker held-out score. Main has zero combined checks; latest changes not confirmed production. Stromation unchanged 8e10dfebf5, CodeBuild success; open designer runtime held on budget/cloud judges. No accepted full site, website checkout reopening, three paid handoffs, complete SaaS/custom agents, margins, autonomy denominator or founder hours proven."
+      "status": "Customer delivery regressions identified; major SaaS, custom-agent and economic gaps remain.",
+      "summary": "Dec 4: businessbuilder main d868dd2a42. Latest repo flag snapshot Dec 2 web :538/worker :370; free trial, Exa and Maya sending on, complete SaaS orders unset. #1458–1464 document actual ATSHack incorrect quote/start-link drafts and an SES From denial; #1464 reports Dec 3 production redraft still wrong at 5:09 PM CT. Merged repairs cover verified sender selection, bounded retry, stored-draft revalidation and self-serve versus quoting rules; targeted regressions, no post-fix successful live delivery receipt. #1460 reports founder-attached managed own-domain send policy, not independently verified. #1463 repairs r87 simulated-week record answers, customer counts, bank vendor labels, run-only metrics and stale-record reminders; three baseline failures remain and full r87 score/report not available on main. #1465/#1467/#1468 repair dashboard counts and stopped-build wording; #1467 defers wider state issues. #1469 blocks recognized test identities accepting production invitations outside exact tenant/company markers; 109 tests and 110 subtests pass, historical membership audit not run against production and wider test-write isolation deferred. Main combined status pending zero checks. Stromation main unchanged 8e10dfebf5, CodeBuild succeeded Dec 4; open #386 designer runtime held on budget and cloud judges. No accepted full site or checkout reopening, three paid handoffs, complete SaaS/custom-agent delivery, margins, autonomy denominator or founder-only hours proven. Actual customer-send/draft defects temper readiness despite merged fixes."
     }
   },
   "autonomyProof": {
@@ -82,13 +82,13 @@
       "key": "workforce",
       "name": "Standard AI workforce capability",
       "group": "V3 capability",
-      "current": 90,
+      "current": 89,
       "day30": 90,
       "day60": 91,
       "day90": 94,
       "confidence": "medium",
-      "blocker": "Need all five consistently 8.5+/10 and live provider-backed outcomes.",
-      "nextMilestone": "Retest all five on held-out tasks and real workflows."
+      "blocker": "Need all five consistently 8.5+/10, correct live replies and successful provider-backed sends.",
+      "nextMilestone": "Verify corrected Maya send/redraft path and held-out all-worker results."
     },
     {
       "key": "customAgents",
@@ -111,32 +111,32 @@
       "day60": 94,
       "day90": 96,
       "confidence": "medium",
-      "blocker": "Need unattended recovery and checkpoint resume in real delivery.",
-      "nextMilestone": "Demonstrate unattended recovery in delivery."
+      "blocker": "Need hands-free recovery and checkpoint resume in real delivery.",
+      "nextMilestone": "Prove unattended recovery with bounded retries and checkpoints."
     },
     {
       "key": "reliability",
       "name": "Reliability, security & ongoing maintenance",
       "group": "V3 capability",
-      "current": 86,
+      "current": 85,
       "day30": 89,
       "day60": 93,
       "day90": 96,
       "confidence": "medium",
-      "blocker": "Need full release gates, deployed inspector, isolation, spend and restore proof.",
-      "nextMilestone": "Restore full release assurance."
+      "blocker": "Need full release gates, deployed tenant isolation, membership audit, provider recovery and restore.",
+      "nextMilestone": "Verify production invitation guard and read-only audit; restore release assurance."
     },
     {
       "key": "journey",
       "name": "Complete customer journey & ownership",
       "group": "V3 capability",
-      "current": 97,
+      "current": 96,
       "day30": 97,
       "day60": 97,
       "day90": 98,
       "confidence": "high",
-      "blocker": "Need successful production trial-to-paid journey and three complete handoffs.",
-      "nextMilestone": "Verify live trial, payment and ownership journeys."
+      "blocker": "Need successful live customer communications, trial-to-paid and three paid handoffs.",
+      "nextMilestone": "Prove corrected send journey and end-to-end paid customer delivery."
     },
     {
       "key": "commercial",
@@ -164,52 +164,50 @@
     }
   ],
   "v1Remaining": [
-    "Prove independent 8+/10 complete website, forms/revisions, reopen checkout and complete three owner handoffs.",
+    "Prove independent 8+/10 complete website, functioning forms/revisions, reopen checkout and complete three owner handoffs.",
     "Restore full release gates; verify deployed isolation and unattended recovery."
   ],
   "v2Remaining": [
-    "Prove all five workers consistently 8.5+/10, repeat simulated journeys and verify real provider-backed outcomes.",
-    "Verify production trial-to-paid and complete paid fulfillment."
+    "Prove all five workers consistently 8.5+/10 and successful live customer replies/provider-backed workflows.",
+    "Verify trial-to-paid and complete paid fulfillment."
   ],
-  "biggestChange": "Production r81 records free trials, Exa and Richard images enabled (#1427); team chat reduced model calls to one per question in controlled tests (#1446).",
+  "biggestChange": "A real ATSHack email send was denied and a subsequent production redraft still gave the wrong buying instructions; merged #1459–1464 repairs now need successful live proof.",
   "improvements": [
-    "#1427 records r81 prod web :538/worker :370, free trial, early-access off, Exa, Avery background and Richard image flags.",
-    "#1430/#1432/#1433/#1434 simulated-week fixes for project payments, onboarding, site evidence and Maya factual answers.",
-    "#1446 controlled 15-question test: 18–20 to 15 model calls and 346–350 to 188 DB reads.",
-    "#1448/#1450/#1451/#1453 r83 worker defects addressed; #1448 reports 968 pass and one baseline failure.",
-    "#1455 own-mailbox SMTP merged off by default, #1457 staging-only Stripe read gate; #1436 honest examples."
+    "#1459/#1460 verified-domain sender selection; #1461/#1462 bounded retry and current-rule revalidation; #1464 correct self-serve path, targeted regressions.",
+    "#1463 r87 simulation repairs across Jordan, Maya, Avery, run-only metrics and stale-record reminders.",
+    "#1465/#1467/#1468 dashboard consistency and stopped-build copy fixes.",
+    "#1469 production invitation tenant/company guard and read-only removed-seat audit: 109 tests, 110 subtests passed."
   ],
   "regressions": [
-    "Website checkout remains paused; no accepted post-fix complete site.",
-    "Inspector rebuild scripts merged but not applied (#1426).",
-    "r83 daily Stripe read not proven; staging flags/scheduler off; own-mailbox send flag off.",
-    "Full release gates absent; businessbuilder main pending zero checks."
+    "Actual SES send denial and wrong production self-serve redraft (#1458/#1459/#1464); successful corrected live send not evidenced.",
+    "#1469 historical production membership audit not run; wider test-write isolation deferred.",
+    "Full main release gate absent; three pre-existing failures reported in #1463; wider dashboard state fixes deferred in #1467.",
+    "Website checkout reopening and accepted complete site still unverified; open designer #386 held on budget/cloud judges."
   ],
   "mergedDeployedVerified": {
     "merged": [
-      "businessbuilder c6ba04cf9 includes #1430–1457 changes; Stromation 8e10dfebf5 unchanged; open PRs excluded."
+      "businessbuilder d868dd2a42 includes #1458–1469 relevant merged fixes; Stromation 8e10dfebf5 unchanged; open PRs excluded."
     ],
     "deployed": [
-      "#1427 reports r81 prod 9e507a1, web :538/worker :370, trial/Exa/media enabled. Later merge deployment unverified."
+      "Last flag snapshot Dec 2 web :538/worker :370, trial/Exa/Maya sending enabled, SaaS orders unset. #1464 reports Dec 3 live redraft evidence, not deployment of its own fix. #1460 reports attached managed policy; no independent cloud read."
     ],
     "verified": [
-      "PR-reported staging simulated weeks and targeted regression tests, not repeated full production journeys; Maya report 404.",
-      "#1446 counting-fake benchmark; #1448 reports 968 tests passed and one pre-existing failure; #1455 reports 175 tests passed.",
-      "Stromation CodeBuild success; businessbuilder pending zero checks."
+      "PR-reported actual ATSHack defects and targeted replay tests, not successful post-fix live delivery.",
+      "#1463 r87 simulated-week fixes, three baseline failures; no full r87 score/report available. #1469 109 tests and 110 subtests, audit not run on prod.",
+      "businessbuilder main pending zero statuses; Stromation CodeBuild green Dec 4."
     ]
   },
   "promisesOverreach": [
-    "Enabled production trial/Exa/images are not evidence of paid conversion or provider success.",
-    "Controlled counting-fake benchmark is not actual spend or worker quality measurement.",
-    "Own mailbox send is off; staging Stripe daily read not yet proven.",
-    "Examples do not prove a new accepted complete website.",
-    "No full SaaS/custom-agent delivery, measured margins or autonomy."
+    "Merged send fixes are not successful live customer delivery.",
+    "Invitation guard tests do not prove existing production membership isolation; audit not run.",
+    "Feature flags and simulations do not establish paid conversion, repeated all-worker quality or accepted new site.",
+    "No complete SaaS/custom-agent delivery, actual margins, autonomy denominator or founder hours."
   ],
   "founderWorkloadTrend": "Unmeasured; no representative workflow denominator or founder-only hours.",
   "nextActions": [
     "Prove premium website builder quality before reopening website checkout.",
-    "Restore release assurance and verify production isolation and recovery.",
-    "Rerun workforce quality and trial-to-paid/provider journeys."
+    "Restore release assurance and verify live isolation, email delivery and recovery.",
+    "Repeat all-worker held-out quality and trial-to-paid/provider journeys."
   ],
   "businessOutlook": {
     "reliability": "illustrative scenario",
@@ -227,10 +225,10 @@
     "note": "Illustrative scenario only, based on $99 founding rate; production r81 trial flags reported enabled but actual paid conversion, price charged and margins unverified. One-time revenue excluded."
   },
   "costReporting": {
-    "measuredSpend": "No forecast-initiated spend. #1446 controlled model/DB call-count reduction, not a measured bill.",
+    "measuredSpend": "No forecast-initiated spend; no new actual production cost or margin data.",
     "reservedUnconfirmedSpend": "No paid tests, deployments, access changes or product edits initiated by forecast.",
     "estimatedFutureCosts": "Delivery margins at $99 monthly price and founder-only workload unmeasured.",
-    "note": "Dec 3 read-only audit and forecast-only commit."
+    "note": "Dec 4 read-only audit and forecast-only commit."
   },
-  "method": "Dec 3: checked canonical main heads, recent merged/open PRs, r81 reported deployed flags, r83 simulated-week gaps and targeted tests, both combined main statuses. Maya full report 404; later changes and live outcomes not independently confirmed. Scores 84/89/69. No paid tests."
+  "method": "Dec 4: independently checked canonical main heads, merged/open PRs, Dec 2 flag snapshot, PR-reported live ATSHack defects, r87 simulation fixes and targeted tests, both main combined statuses. No direct cloud or successful post-fix provider proof. Scores 84/88/68; reductions reflect observed customer delivery defects, not merely missing evidence. No paid tests."
 }
