@@ -7725,6 +7725,138 @@
       },
       "biggestChange": "A real ATSHack email send was denied and a subsequent production redraft still gave the wrong buying instructions; merged #1459–1464 repairs now need successful live proof.",
       "method": "Dec 4: independently checked canonical main heads, merged/open PRs, Dec 2 flag snapshot, PR-reported live ATSHack defects, r87 simulation fixes and targeted tests, both main combined statuses. No direct cloud or successful post-fix provider proof. Scores 84/88/68; reductions reflect observed customer delivery defects, not merely missing evidence. No paid tests."
+    },
+    {
+      "date": "2026-12-05",
+      "asOf": "2026-12-05T05:58:17-06:00",
+      "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
+      "milestones": {
+        "v1": {
+          "name": "V1 readiness",
+          "current": 84,
+          "confidence": "medium",
+          "status": "Website acceptance and checkout reopening unproven; release assurance absent.",
+          "summary": "Dec 5: businessbuilder main c5aac7e9d1, Stromation unchanged 8e10dfebf5. #1472–1473 implement owner-site fact autofill (prices, buying mode, links, policies, FAQ), provenance, owner-edit precedence and background change detection; targeted 131 Python passes, one pre-existing pricing failure, web checks; not deployed at merge. #1474 reports production r95: ATSHack site reads succeeded (10 pages each), but 8/9 background reads failed on reserved test domains, wasting browser runs and queue slots. Merged skip/backoff, preserve-good-read, field logging, deterministic extraction and cheaper model defaults; no post-fix production proof or measured savings. Latest captured flag snapshot Dec 2 :538/:370; r95 is separate PR-reported runtime evidence. No corrected live customer-send receipt or all-five 8.5+ held-out results. businessbuilder main pending zero checks; Stromation CodeBuild success Dec 5. Open #1306/#881 and Stromation #386 (budget and cloud judge blockers) receive no credit. No accepted full 8.5+ site, reopened checkout, three paid handoffs, full SaaS/custom agents, margins, autonomy denominator or founder hours. Understanding improves modestly on real site reading; milestones remain 84/88/68 due to missing builder, customer and commercial proof."
+        },
+        "v2": {
+          "name": "V2 readiness",
+          "current": 88,
+          "confidence": "medium",
+          "status": "Live site reading demonstrated for ATSHack; autofill and waste repairs merged, successful customer sends still unproven.",
+          "summary": "Dec 5: businessbuilder main c5aac7e9d1, Stromation unchanged 8e10dfebf5. #1472–1473 implement owner-site fact autofill (prices, buying mode, links, policies, FAQ), provenance, owner-edit precedence and background change detection; targeted 131 Python passes, one pre-existing pricing failure, web checks; not deployed at merge. #1474 reports production r95: ATSHack site reads succeeded (10 pages each), but 8/9 background reads failed on reserved test domains, wasting browser runs and queue slots. Merged skip/backoff, preserve-good-read, field logging, deterministic extraction and cheaper model defaults; no post-fix production proof or measured savings. Latest captured flag snapshot Dec 2 :538/:370; r95 is separate PR-reported runtime evidence. No corrected live customer-send receipt or all-five 8.5+ held-out results. businessbuilder main pending zero checks; Stromation CodeBuild success Dec 5. Open #1306/#881 and Stromation #386 (budget and cloud judge blockers) receive no credit. No accepted full 8.5+ site, reopened checkout, three paid handoffs, full SaaS/custom agents, margins, autonomy denominator or founder hours. Understanding improves modestly on real site reading; milestones remain 84/88/68 due to missing builder, customer and commercial proof."
+        },
+        "v3": {
+          "name": "V3 / Full 10/10 vision",
+          "current": 68,
+          "confidence": "medium",
+          "status": "Business understanding improves modestly; major SaaS, custom-agent and economic gaps remain.",
+          "summary": "Dec 5: businessbuilder main c5aac7e9d1, Stromation unchanged 8e10dfebf5. #1472–1473 implement owner-site fact autofill (prices, buying mode, links, policies, FAQ), provenance, owner-edit precedence and background change detection; targeted 131 Python passes, one pre-existing pricing failure, web checks; not deployed at merge. #1474 reports production r95: ATSHack site reads succeeded (10 pages each), but 8/9 background reads failed on reserved test domains, wasting browser runs and queue slots. Merged skip/backoff, preserve-good-read, field logging, deterministic extraction and cheaper model defaults; no post-fix production proof or measured savings. Latest captured flag snapshot Dec 2 :538/:370; r95 is separate PR-reported runtime evidence. No corrected live customer-send receipt or all-five 8.5+ held-out results. businessbuilder main pending zero checks; Stromation CodeBuild success Dec 5. Open #1306/#881 and Stromation #386 (budget and cloud judge blockers) receive no credit. No accepted full 8.5+ site, reopened checkout, three paid handoffs, full SaaS/custom agents, margins, autonomy denominator or founder hours. Understanding improves modestly on real site reading; milestones remain 84/88/68 due to missing builder, customer and commercial proof."
+        }
+      },
+      "autonomyProof": {
+        "measurement": "not measured",
+        "numerator": null,
+        "denominator": null,
+        "scope": "Representative supported routine workflows",
+        "observationWindow": null,
+        "note": "Representative success/attempt denominator is still unavailable; do not imply the 95–99% V3 mature target has been measured."
+      },
+      "founderWorkload": {
+        "measurement": "unknown",
+        "hoursPerWeek": null,
+        "targetHoursPerWeek": "1–2",
+        "targetContext": "mature V3 scale",
+        "note": "Darius minutes are not comprehensively separated from operator effort, customer approvals or specialist review."
+      },
+      "dimensions": {
+        "understanding": {
+          "current": 94,
+          "day30": 94,
+          "day60": 95,
+          "day90": 96,
+          "confidence": "high"
+        },
+        "website": {
+          "current": 80,
+          "day30": 87,
+          "day60": 93,
+          "day90": 97,
+          "confidence": "medium"
+        },
+        "saas": {
+          "current": 15,
+          "day30": 18,
+          "day60": 25,
+          "day90": 35,
+          "confidence": "medium"
+        },
+        "workforce": {
+          "current": 89,
+          "day30": 90,
+          "day60": 91,
+          "day90": 94,
+          "confidence": "medium"
+        },
+        "customAgents": {
+          "current": 20,
+          "day30": 24,
+          "day60": 30,
+          "day90": 40,
+          "confidence": "high"
+        },
+        "coordination": {
+          "current": 94,
+          "day30": 94,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "reliability": {
+          "current": 85,
+          "day30": 89,
+          "day60": 93,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "journey": {
+          "current": 96,
+          "day30": 97,
+          "day60": 97,
+          "day90": 98,
+          "confidence": "high"
+        },
+        "commercial": {
+          "current": 87,
+          "day30": 91,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "economics": {
+          "current": 13,
+          "day30": 18,
+          "day60": 28,
+          "day90": 42,
+          "confidence": "high"
+        }
+      },
+      "businessOutlook": {
+        "reliability": "illustrative scenario",
+        "customersMin": 0,
+        "customersMax": 8,
+        "mrrMin": 0,
+        "mrrMax": 594,
+        "recurringRevenueOnly": true,
+        "assumptions": [
+          "Website builder repaired and repeatedly proven before reopening.",
+          "150–500 qualified prospects/visitors over 90 days; paid conversion roughly 1–2% (illustrative).",
+          "Supervised delivery capacity roughly 2–4 projects per month.",
+          "Up to six ongoing subscribers at merged $99/month founding rate, if deployed and retained."
+        ],
+        "note": "Illustrative scenario only, based on $99 founding rate; production r81 trial flags reported enabled but actual paid conversion, price charged and margins unverified. One-time revenue excluded."
+      },
+      "biggestChange": "Maya's automatic owner-site fact filling was merged; production ATSHack reads succeeded, but eight of nine background reads wasted runs on test domains, and #1474 repairs that without yet proving post-fix production outcomes.",
+      "method": "Dec 5: independently checked main commits, merged #1472–1474, open PRs in both repos, captured flags, PR-reported production r95 outcomes, targeted tests and combined statuses. No direct cloud access or paid tests. Scores 84/88/68; understanding 94 on actual ATSHack reading, no milestone uplift without post-fix customer or builder proof."
     }
   ]
 }

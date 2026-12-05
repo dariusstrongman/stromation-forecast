@@ -1,29 +1,29 @@
 {
   "schemaVersion": 3,
   "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
-  "date": "2026-12-04",
-  "asOf": "2026-12-04T06:00:52-06:00",
+  "date": "2026-12-05",
+  "asOf": "2026-12-05T05:58:17-06:00",
   "milestones": {
     "v1": {
       "name": "V1 readiness",
       "current": 84,
       "confidence": "medium",
-      "status": "Website acceptance and checkout reopening remain unproven; release assurance absent.",
-      "summary": "Dec 4: businessbuilder main d868dd2a42. Latest repo flag snapshot Dec 2 web :538/worker :370; free trial, Exa and Maya sending on, complete SaaS orders unset. #1458–1464 document actual ATSHack incorrect quote/start-link drafts and an SES From denial; #1464 reports Dec 3 production redraft still wrong at 5:09 PM CT. Merged repairs cover verified sender selection, bounded retry, stored-draft revalidation and self-serve versus quoting rules; targeted regressions, no post-fix successful live delivery receipt. #1460 reports founder-attached managed own-domain send policy, not independently verified. #1463 repairs r87 simulated-week record answers, customer counts, bank vendor labels, run-only metrics and stale-record reminders; three baseline failures remain and full r87 score/report not available on main. #1465/#1467/#1468 repair dashboard counts and stopped-build wording; #1467 defers wider state issues. #1469 blocks recognized test identities accepting production invitations outside exact tenant/company markers; 109 tests and 110 subtests pass, historical membership audit not run against production and wider test-write isolation deferred. Main combined status pending zero checks. Stromation main unchanged 8e10dfebf5, CodeBuild succeeded Dec 4; open #386 designer runtime held on budget and cloud judges. No accepted full site or checkout reopening, three paid handoffs, complete SaaS/custom-agent delivery, margins, autonomy denominator or founder-only hours proven. Actual customer-send/draft defects temper readiness despite merged fixes."
+      "status": "Website acceptance and checkout reopening unproven; release assurance absent.",
+      "summary": "Dec 5: businessbuilder main c5aac7e9d1, Stromation unchanged 8e10dfebf5. #1472–1473 implement owner-site fact autofill (prices, buying mode, links, policies, FAQ), provenance, owner-edit precedence and background change detection; targeted 131 Python passes, one pre-existing pricing failure, web checks; not deployed at merge. #1474 reports production r95: ATSHack site reads succeeded (10 pages each), but 8/9 background reads failed on reserved test domains, wasting browser runs and queue slots. Merged skip/backoff, preserve-good-read, field logging, deterministic extraction and cheaper model defaults; no post-fix production proof or measured savings. Latest captured flag snapshot Dec 2 :538/:370; r95 is separate PR-reported runtime evidence. No corrected live customer-send receipt or all-five 8.5+ held-out results. businessbuilder main pending zero checks; Stromation CodeBuild success Dec 5. Open #1306/#881 and Stromation #386 (budget and cloud judge blockers) receive no credit. No accepted full 8.5+ site, reopened checkout, three paid handoffs, full SaaS/custom agents, margins, autonomy denominator or founder hours. Understanding improves modestly on real site reading; milestones remain 84/88/68 due to missing builder, customer and commercial proof."
     },
     "v2": {
       "name": "V2 readiness",
       "current": 88,
       "confidence": "medium",
-      "status": "Actual customer-mail defects temper readiness; merged fixes await successful live provider delivery.",
-      "summary": "Dec 4: businessbuilder main d868dd2a42. Latest repo flag snapshot Dec 2 web :538/worker :370; free trial, Exa and Maya sending on, complete SaaS orders unset. #1458–1464 document actual ATSHack incorrect quote/start-link drafts and an SES From denial; #1464 reports Dec 3 production redraft still wrong at 5:09 PM CT. Merged repairs cover verified sender selection, bounded retry, stored-draft revalidation and self-serve versus quoting rules; targeted regressions, no post-fix successful live delivery receipt. #1460 reports founder-attached managed own-domain send policy, not independently verified. #1463 repairs r87 simulated-week record answers, customer counts, bank vendor labels, run-only metrics and stale-record reminders; three baseline failures remain and full r87 score/report not available on main. #1465/#1467/#1468 repair dashboard counts and stopped-build wording; #1467 defers wider state issues. #1469 blocks recognized test identities accepting production invitations outside exact tenant/company markers; 109 tests and 110 subtests pass, historical membership audit not run against production and wider test-write isolation deferred. Main combined status pending zero checks. Stromation main unchanged 8e10dfebf5, CodeBuild succeeded Dec 4; open #386 designer runtime held on budget and cloud judges. No accepted full site or checkout reopening, three paid handoffs, complete SaaS/custom-agent delivery, margins, autonomy denominator or founder-only hours proven. Actual customer-send/draft defects temper readiness despite merged fixes."
+      "status": "Live site reading demonstrated for ATSHack; autofill and waste repairs merged, successful customer sends still unproven.",
+      "summary": "Dec 5: businessbuilder main c5aac7e9d1, Stromation unchanged 8e10dfebf5. #1472–1473 implement owner-site fact autofill (prices, buying mode, links, policies, FAQ), provenance, owner-edit precedence and background change detection; targeted 131 Python passes, one pre-existing pricing failure, web checks; not deployed at merge. #1474 reports production r95: ATSHack site reads succeeded (10 pages each), but 8/9 background reads failed on reserved test domains, wasting browser runs and queue slots. Merged skip/backoff, preserve-good-read, field logging, deterministic extraction and cheaper model defaults; no post-fix production proof or measured savings. Latest captured flag snapshot Dec 2 :538/:370; r95 is separate PR-reported runtime evidence. No corrected live customer-send receipt or all-five 8.5+ held-out results. businessbuilder main pending zero checks; Stromation CodeBuild success Dec 5. Open #1306/#881 and Stromation #386 (budget and cloud judge blockers) receive no credit. No accepted full 8.5+ site, reopened checkout, three paid handoffs, full SaaS/custom agents, margins, autonomy denominator or founder hours. Understanding improves modestly on real site reading; milestones remain 84/88/68 due to missing builder, customer and commercial proof."
     },
     "v3": {
       "name": "V3 / Full 10/10 vision",
       "current": 68,
       "confidence": "medium",
-      "status": "Customer delivery regressions identified; major SaaS, custom-agent and economic gaps remain.",
-      "summary": "Dec 4: businessbuilder main d868dd2a42. Latest repo flag snapshot Dec 2 web :538/worker :370; free trial, Exa and Maya sending on, complete SaaS orders unset. #1458–1464 document actual ATSHack incorrect quote/start-link drafts and an SES From denial; #1464 reports Dec 3 production redraft still wrong at 5:09 PM CT. Merged repairs cover verified sender selection, bounded retry, stored-draft revalidation and self-serve versus quoting rules; targeted regressions, no post-fix successful live delivery receipt. #1460 reports founder-attached managed own-domain send policy, not independently verified. #1463 repairs r87 simulated-week record answers, customer counts, bank vendor labels, run-only metrics and stale-record reminders; three baseline failures remain and full r87 score/report not available on main. #1465/#1467/#1468 repair dashboard counts and stopped-build wording; #1467 defers wider state issues. #1469 blocks recognized test identities accepting production invitations outside exact tenant/company markers; 109 tests and 110 subtests pass, historical membership audit not run against production and wider test-write isolation deferred. Main combined status pending zero checks. Stromation main unchanged 8e10dfebf5, CodeBuild succeeded Dec 4; open #386 designer runtime held on budget and cloud judges. No accepted full site or checkout reopening, three paid handoffs, complete SaaS/custom-agent delivery, margins, autonomy denominator or founder-only hours proven. Actual customer-send/draft defects temper readiness despite merged fixes."
+      "status": "Business understanding improves modestly; major SaaS, custom-agent and economic gaps remain.",
+      "summary": "Dec 5: businessbuilder main c5aac7e9d1, Stromation unchanged 8e10dfebf5. #1472–1473 implement owner-site fact autofill (prices, buying mode, links, policies, FAQ), provenance, owner-edit precedence and background change detection; targeted 131 Python passes, one pre-existing pricing failure, web checks; not deployed at merge. #1474 reports production r95: ATSHack site reads succeeded (10 pages each), but 8/9 background reads failed on reserved test domains, wasting browser runs and queue slots. Merged skip/backoff, preserve-good-read, field logging, deterministic extraction and cheaper model defaults; no post-fix production proof or measured savings. Latest captured flag snapshot Dec 2 :538/:370; r95 is separate PR-reported runtime evidence. No corrected live customer-send receipt or all-five 8.5+ held-out results. businessbuilder main pending zero checks; Stromation CodeBuild success Dec 5. Open #1306/#881 and Stromation #386 (budget and cloud judge blockers) receive no credit. No accepted full 8.5+ site, reopened checkout, three paid handoffs, full SaaS/custom agents, margins, autonomy denominator or founder hours. Understanding improves modestly on real site reading; milestones remain 84/88/68 due to missing builder, customer and commercial proof."
     }
   },
   "autonomyProof": {
@@ -46,13 +46,13 @@
       "key": "understanding",
       "name": "Business understanding & scope selection",
       "group": "V3 capability",
-      "current": 93,
-      "day30": 93,
+      "current": 94,
+      "day30": 94,
       "day60": 95,
       "day90": 96,
       "confidence": "high",
-      "blocker": "Need owner-validated cross-industry briefs and working browser site reader.",
-      "nextMilestone": "Validate owner briefs and deployed inspector."
+      "blocker": "Need validated cross-industry briefs and correct deployed site autofill.",
+      "nextMilestone": "Verify owner-site facts and cross-industry briefs."
     },
     {
       "key": "website",
@@ -63,7 +63,7 @@
       "day60": 93,
       "day90": 97,
       "confidence": "medium",
-      "blocker": "Need accepted independent 8+/10 complete site, forms/revisions and checkout.",
+      "blocker": "Need independently accepted 8.5+/10 full site, forms/revisions and reopened checkout.",
       "nextMilestone": "Prove repaired full website before reopening orders."
     },
     {
@@ -87,8 +87,8 @@
       "day60": 91,
       "day90": 94,
       "confidence": "medium",
-      "blocker": "Need all five consistently 8.5+/10, correct live replies and successful provider-backed sends.",
-      "nextMilestone": "Verify corrected Maya send/redraft path and held-out all-worker results."
+      "blocker": "Need all five consistently 8.5+/10, correct site-backed replies and successful live sends.",
+      "nextMilestone": "Verify corrected Maya autofill, redraft and provider delivery."
     },
     {
       "key": "customAgents",
@@ -123,7 +123,7 @@
       "day60": 93,
       "day90": 96,
       "confidence": "medium",
-      "blocker": "Need full release gates, deployed tenant isolation, membership audit, provider recovery and restore.",
+      "blocker": "Need release gates, verified isolation, post-fix reader recovery, membership audit and restore.",
       "nextMilestone": "Verify production invitation guard and read-only audit; restore release assurance."
     },
     {
@@ -159,55 +159,55 @@
       "day60": 28,
       "day90": 42,
       "confidence": "high",
-      "blocker": "Need measured margins at $99, autonomy denominator and founder-only hours.",
+      "blocker": "Need measured margins at $99, reader costs, autonomy denominator and founder-only hours.",
       "nextMilestone": "Measure service cost and founder workload."
     }
   ],
   "v1Remaining": [
-    "Prove independent 8+/10 complete website, functioning forms/revisions, reopen checkout and complete three owner handoffs.",
-    "Restore full release gates; verify deployed isolation and unattended recovery."
+    "Prove independent 8.5+/10 complete website, forms and revisions; reopen checkout and complete three paid owner handoffs.",
+    "Restore release assurance and verify deployed isolation and unattended recovery."
   ],
   "v2Remaining": [
-    "Prove all five workers consistently 8.5+/10 and successful live customer replies/provider-backed workflows.",
-    "Verify trial-to-paid and complete paid fulfillment."
+    "Prove five standard workers consistently 8.5+/10 and successful production integrations/customer sends.",
+    "Complete paid fulfillment and recovery."
   ],
-  "biggestChange": "A real ATSHack email send was denied and a subsequent production redraft still gave the wrong buying instructions; merged #1459–1464 repairs now need successful live proof.",
+  "biggestChange": "Maya's automatic owner-site fact filling was merged; production ATSHack reads succeeded, but eight of nine background reads wasted runs on test domains, and #1474 repairs that without yet proving post-fix production outcomes.",
   "improvements": [
-    "#1459/#1460 verified-domain sender selection; #1461/#1462 bounded retry and current-rule revalidation; #1464 correct self-serve path, targeted regressions.",
-    "#1463 r87 simulation repairs across Jordan, Maya, Avery, run-only metrics and stale-record reminders.",
-    "#1465/#1467/#1468 dashboard consistency and stopped-build copy fixes.",
-    "#1469 production invitation tenant/company guard and read-only removed-seat audit: 109 tests, 110 subtests passed."
+    "#1472–1473: source-tagged owner-site autofill, owner-edit precedence, background change detection; targeted tests.",
+    "#1474: actual ATSHack 10-page reads; merged skip/backoff, preserve-good-read, field logging, deterministic extraction and cheaper model defaults.",
+    "Stromation CodeBuild success Dec 5."
   ],
   "regressions": [
-    "Actual SES send denial and wrong production self-serve redraft (#1458/#1459/#1464); successful corrected live send not evidenced.",
-    "#1469 historical production membership audit not run; wider test-write isolation deferred.",
-    "Full main release gate absent; three pre-existing failures reported in #1463; wider dashboard state fixes deferred in #1467.",
-    "Website checkout reopening and accepted complete site still unverified; open designer #386 held on budget/cloud judges."
+    "#1474 reports 8/9 production background reads failed on test domains; merged repair not verified live.",
+    "#1473 retains pre-existing site-pricing test failure; no successful corrected live customer email receipt.",
+    "businessbuilder full release checks absent; checkout reopening not evidenced."
   ],
   "mergedDeployedVerified": {
     "merged": [
-      "businessbuilder d868dd2a42 includes #1458–1469 relevant merged fixes; Stromation 8e10dfebf5 unchanged; open PRs excluded."
+      "businessbuilder c5aac7e9d1 includes #1472–1474.",
+      "Stromation unchanged 8e10dfebf5; #386 and other open PRs no credit."
     ],
     "deployed": [
-      "Last flag snapshot Dec 2 web :538/worker :370, trial/Exa/Maya sending enabled, SaaS orders unset. #1464 reports Dec 3 live redraft evidence, not deployment of its own fix. #1460 reports attached managed policy; no independent cloud read."
+      "#1474 reports production r95 site-read results; exact post-fix task definition not verified.",
+      "Latest captured flag snapshot Dec 2 :538/:370."
     ],
     "verified": [
-      "PR-reported actual ATSHack defects and targeted replay tests, not successful post-fix live delivery.",
-      "#1463 r87 simulated-week fixes, three baseline failures; no full r87 score/report available. #1469 109 tests and 110 subtests, audit not run on prod.",
-      "businessbuilder main pending zero statuses; Stromation CodeBuild green Dec 4."
+      "ATSHack reads succeeded per #1474; 8/9 background attempts failed on test domains.",
+      "#1473 targeted 131 Python passes and web checks; one pre-existing pricing failure.",
+      "Stromation CodeBuild success; businessbuilder combined status pending zero checks."
     ]
   },
   "promisesOverreach": [
-    "Merged send fixes are not successful live customer delivery.",
-    "Invitation guard tests do not prove existing production membership isolation; audit not run.",
-    "Feature flags and simulations do not establish paid conversion, repeated all-worker quality or accepted new site.",
-    "No complete SaaS/custom-agent delivery, actual margins, autonomy denominator or founder hours."
+    "Successful site reading does not prove correct autofill across industries or successful email sends.",
+    "Cheaper extraction is not measured production savings.",
+    "Open #386 is not delivered builder improvement; no accepted full site or paid fulfillment.",
+    "No measured margins, autonomy denominator or founder-only hours."
   ],
-  "founderWorkloadTrend": "Unmeasured; no representative workflow denominator or founder-only hours.",
+  "founderWorkloadTrend": "No measured change; founder-only hours and representative routine workflow denominator remain unknown.",
   "nextActions": [
-    "Prove premium website builder quality before reopening website checkout.",
-    "Restore release assurance and verify live isolation, email delivery and recovery.",
-    "Repeat all-worker held-out quality and trial-to-paid/provider journeys."
+    "Prove repaired premium website builder at 8.5+/10 before reopening orders.",
+    "Verify deployed site autofill, actual customer sends and release/tenant isolation assurance.",
+    "Complete three paid handoffs before broader V3 expansion."
   ],
   "businessOutlook": {
     "reliability": "illustrative scenario",
@@ -225,10 +225,10 @@
     "note": "Illustrative scenario only, based on $99 founding rate; production r81 trial flags reported enabled but actual paid conversion, price charged and margins unverified. One-time revenue excluded."
   },
   "costReporting": {
-    "measuredSpend": "No forecast-initiated spend; no new actual production cost or margin data.",
-    "reservedUnconfirmedSpend": "No paid tests, deployments, access changes or product edits initiated by forecast.",
-    "estimatedFutureCosts": "Delivery margins at $99 monthly price and founder-only workload unmeasured.",
-    "note": "Dec 4 read-only audit and forecast-only commit."
+    "measuredSpend": "No forecast-initiated spend; #1474 reports wasted browser runs but no exact cost or measured savings.",
+    "reservedUnconfirmedSpend": "No paid tests, deployments, account creation, access expansion, product edits or cloud changes initiated.",
+    "estimatedFutureCosts": "Actual reader cost, accepted-site margin, autonomous success ratio and founder hours unmeasured.",
+    "note": "Dec 5 read-only evidence checks and forecast-only update."
   },
-  "method": "Dec 4: independently checked canonical main heads, merged/open PRs, Dec 2 flag snapshot, PR-reported live ATSHack defects, r87 simulation fixes and targeted tests, both main combined statuses. No direct cloud or successful post-fix provider proof. Scores 84/88/68; reductions reflect observed customer delivery defects, not merely missing evidence. No paid tests."
+  "method": "Dec 5: independently checked main commits, merged #1472–1474, open PRs in both repos, captured flags, PR-reported production r95 outcomes, targeted tests and combined statuses. No direct cloud access or paid tests. Scores 84/88/68; understanding 94 on actual ATSHack reading, no milestone uplift without post-fix customer or builder proof."
 }
