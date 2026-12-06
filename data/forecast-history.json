@@ -7857,6 +7857,138 @@
       },
       "biggestChange": "Maya's automatic owner-site fact filling was merged; production ATSHack reads succeeded, but eight of nine background reads wasted runs on test domains, and #1474 repairs that without yet proving post-fix production outcomes.",
       "method": "Dec 5: independently checked main commits, merged #1472–1474, open PRs in both repos, captured flags, PR-reported production r95 outcomes, targeted tests and combined statuses. No direct cloud access or paid tests. Scores 84/88/68; understanding 94 on actual ATSHack reading, no milestone uplift without post-fix customer or builder proof."
+    },
+    {
+      "date": "2026-12-06",
+      "asOf": "2026-12-06T06:00:49-06:00",
+      "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
+      "milestones": {
+        "v1": {
+          "name": "V1 readiness",
+          "current": 84,
+          "confidence": "medium",
+          "status": "Website acceptance and checkout reopening unproven; full release assurance absent.",
+          "summary": "Dec 6: businessbuilder main e1dcab0b0e includes #1475 research prompt-cache checkpoints on Bedrock and optional default-off direct Anthropic caching (22 changed tests pass; estimated few dollars/month, not measured), and #1476 separates paid audit report model from the planned r97 drafting switch to Sonnet, fixes silent fallback/staging overlays (targeted tests/review). No r97 deployment or paid report outcome verified. Pre-existing provider-call-policy test still fails; main combined status pending zero checks; recent Actions runs do not constitute release verification. Latest captured flags Dec 2 web :538/worker :370; complete SaaS orders unset; Maya sending and Composio execution enabled but no successful corrected customer send or provider-backed outcome newly evidenced. Stromation main unchanged 8e10dfebf5, CodeBuild success Dec 6; open #386 held on budget/cloud judges, businessbuilder #1306/#881 open. No accepted 8.5+ website, checkout reopening, three paid handoffs, all-five 8.5+ held-out results, full SaaS/custom-agent delivery, measured margins, autonomy denominator or founder hours. Cost-only/configuration changes preserve existing capabilities but do not establish improved readiness or economics; scores independently retained 84/88/68."
+        },
+        "v2": {
+          "name": "V2 readiness",
+          "current": 88,
+          "confidence": "medium",
+          "status": "Research and audit cost-control code merged; employee quality and real provider delivery remain unproven.",
+          "summary": "Dec 6: businessbuilder main e1dcab0b0e includes #1475 research prompt-cache checkpoints on Bedrock and optional default-off direct Anthropic caching (22 changed tests pass; estimated few dollars/month, not measured), and #1476 separates paid audit report model from the planned r97 drafting switch to Sonnet, fixes silent fallback/staging overlays (targeted tests/review). No r97 deployment or paid report outcome verified. Pre-existing provider-call-policy test still fails; main combined status pending zero checks; recent Actions runs do not constitute release verification. Latest captured flags Dec 2 web :538/worker :370; complete SaaS orders unset; Maya sending and Composio execution enabled but no successful corrected customer send or provider-backed outcome newly evidenced. Stromation main unchanged 8e10dfebf5, CodeBuild success Dec 6; open #386 held on budget/cloud judges, businessbuilder #1306/#881 open. No accepted 8.5+ website, checkout reopening, three paid handoffs, all-five 8.5+ held-out results, full SaaS/custom-agent delivery, measured margins, autonomy denominator or founder hours. Cost-only/configuration changes preserve existing capabilities but do not establish improved readiness or economics; scores independently retained 84/88/68."
+        },
+        "v3": {
+          "name": "V3 / Full 10/10 vision",
+          "current": 68,
+          "confidence": "medium",
+          "status": "No material new delivery or economic proof; major SaaS, custom-agent and autonomy gaps remain.",
+          "summary": "Dec 6: businessbuilder main e1dcab0b0e includes #1475 research prompt-cache checkpoints on Bedrock and optional default-off direct Anthropic caching (22 changed tests pass; estimated few dollars/month, not measured), and #1476 separates paid audit report model from the planned r97 drafting switch to Sonnet, fixes silent fallback/staging overlays (targeted tests/review). No r97 deployment or paid report outcome verified. Pre-existing provider-call-policy test still fails; main combined status pending zero checks; recent Actions runs do not constitute release verification. Latest captured flags Dec 2 web :538/worker :370; complete SaaS orders unset; Maya sending and Composio execution enabled but no successful corrected customer send or provider-backed outcome newly evidenced. Stromation main unchanged 8e10dfebf5, CodeBuild success Dec 6; open #386 held on budget/cloud judges, businessbuilder #1306/#881 open. No accepted 8.5+ website, checkout reopening, three paid handoffs, all-five 8.5+ held-out results, full SaaS/custom-agent delivery, measured margins, autonomy denominator or founder hours. Cost-only/configuration changes preserve existing capabilities but do not establish improved readiness or economics; scores independently retained 84/88/68."
+        }
+      },
+      "autonomyProof": {
+        "measurement": "not measured",
+        "numerator": null,
+        "denominator": null,
+        "scope": "Representative supported routine workflows",
+        "observationWindow": null,
+        "note": "Representative success/attempt denominator is still unavailable; do not imply the 95–99% V3 mature target has been measured."
+      },
+      "founderWorkload": {
+        "measurement": "unknown",
+        "hoursPerWeek": null,
+        "targetHoursPerWeek": "1–2",
+        "targetContext": "mature V3 scale",
+        "note": "Darius minutes are not comprehensively separated from operator effort, customer approvals or specialist review."
+      },
+      "dimensions": {
+        "understanding": {
+          "current": 94,
+          "day30": 94,
+          "day60": 95,
+          "day90": 96,
+          "confidence": "high"
+        },
+        "website": {
+          "current": 80,
+          "day30": 87,
+          "day60": 93,
+          "day90": 97,
+          "confidence": "medium"
+        },
+        "saas": {
+          "current": 15,
+          "day30": 18,
+          "day60": 25,
+          "day90": 35,
+          "confidence": "medium"
+        },
+        "workforce": {
+          "current": 89,
+          "day30": 90,
+          "day60": 91,
+          "day90": 94,
+          "confidence": "medium"
+        },
+        "customAgents": {
+          "current": 20,
+          "day30": 24,
+          "day60": 30,
+          "day90": 40,
+          "confidence": "high"
+        },
+        "coordination": {
+          "current": 94,
+          "day30": 94,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "reliability": {
+          "current": 85,
+          "day30": 89,
+          "day60": 93,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "journey": {
+          "current": 96,
+          "day30": 97,
+          "day60": 97,
+          "day90": 98,
+          "confidence": "high"
+        },
+        "commercial": {
+          "current": 87,
+          "day30": 91,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "economics": {
+          "current": 13,
+          "day30": 18,
+          "day60": 28,
+          "day90": 42,
+          "confidence": "high"
+        }
+      },
+      "businessOutlook": {
+        "reliability": "illustrative scenario",
+        "customersMin": 0,
+        "customersMax": 8,
+        "mrrMin": 0,
+        "mrrMax": 594,
+        "recurringRevenueOnly": true,
+        "assumptions": [
+          "Website builder repaired and repeatedly proven before reopening.",
+          "150–500 qualified prospects/visitors over 90 days; paid conversion roughly 1–2% (illustrative).",
+          "Supervised delivery capacity roughly 2–4 projects per month.",
+          "Up to six ongoing subscribers at merged $99/month founding rate, if deployed and retained."
+        ],
+        "note": "Illustrative scenario only, based on $99 founding rate; production r81 trial flags reported enabled but actual paid conversion, price charged and margins unverified. One-time revenue excluded."
+      },
+      "biggestChange": "Research prompt caching and independent paid-audit model routing merged (#1475/#1476); deployment, actual savings and paid report quality are not yet verified.",
+      "method": "Dec 6: independently checked main commits, merged #1475–1476 and captain reviews, open PRs in both repos, deployed flag snapshot, prior runtime evidence, targeted tests, combined statuses and recent Actions runs. No direct cloud access or paid tests. Cost-only/configuration work without live proof does not change 84/88/68 or the ten dimension scores."
     }
   ]
 }

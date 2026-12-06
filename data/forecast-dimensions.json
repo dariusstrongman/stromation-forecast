@@ -1,29 +1,29 @@
 {
   "schemaVersion": 3,
   "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
-  "date": "2026-12-05",
-  "asOf": "2026-12-05T05:58:17-06:00",
+  "date": "2026-12-06",
+  "asOf": "2026-12-06T06:00:49-06:00",
   "milestones": {
     "v1": {
       "name": "V1 readiness",
       "current": 84,
       "confidence": "medium",
-      "status": "Website acceptance and checkout reopening unproven; release assurance absent.",
-      "summary": "Dec 5: businessbuilder main c5aac7e9d1, Stromation unchanged 8e10dfebf5. #1472–1473 implement owner-site fact autofill (prices, buying mode, links, policies, FAQ), provenance, owner-edit precedence and background change detection; targeted 131 Python passes, one pre-existing pricing failure, web checks; not deployed at merge. #1474 reports production r95: ATSHack site reads succeeded (10 pages each), but 8/9 background reads failed on reserved test domains, wasting browser runs and queue slots. Merged skip/backoff, preserve-good-read, field logging, deterministic extraction and cheaper model defaults; no post-fix production proof or measured savings. Latest captured flag snapshot Dec 2 :538/:370; r95 is separate PR-reported runtime evidence. No corrected live customer-send receipt or all-five 8.5+ held-out results. businessbuilder main pending zero checks; Stromation CodeBuild success Dec 5. Open #1306/#881 and Stromation #386 (budget and cloud judge blockers) receive no credit. No accepted full 8.5+ site, reopened checkout, three paid handoffs, full SaaS/custom agents, margins, autonomy denominator or founder hours. Understanding improves modestly on real site reading; milestones remain 84/88/68 due to missing builder, customer and commercial proof."
+      "status": "Website acceptance and checkout reopening unproven; full release assurance absent.",
+      "summary": "Dec 6: businessbuilder main e1dcab0b0e includes #1475 research prompt-cache checkpoints on Bedrock and optional default-off direct Anthropic caching (22 changed tests pass; estimated few dollars/month, not measured), and #1476 separates paid audit report model from the planned r97 drafting switch to Sonnet, fixes silent fallback/staging overlays (targeted tests/review). No r97 deployment or paid report outcome verified. Pre-existing provider-call-policy test still fails; main combined status pending zero checks; recent Actions runs do not constitute release verification. Latest captured flags Dec 2 web :538/worker :370; complete SaaS orders unset; Maya sending and Composio execution enabled but no successful corrected customer send or provider-backed outcome newly evidenced. Stromation main unchanged 8e10dfebf5, CodeBuild success Dec 6; open #386 held on budget/cloud judges, businessbuilder #1306/#881 open. No accepted 8.5+ website, checkout reopening, three paid handoffs, all-five 8.5+ held-out results, full SaaS/custom-agent delivery, measured margins, autonomy denominator or founder hours. Cost-only/configuration changes preserve existing capabilities but do not establish improved readiness or economics; scores independently retained 84/88/68."
     },
     "v2": {
       "name": "V2 readiness",
       "current": 88,
       "confidence": "medium",
-      "status": "Live site reading demonstrated for ATSHack; autofill and waste repairs merged, successful customer sends still unproven.",
-      "summary": "Dec 5: businessbuilder main c5aac7e9d1, Stromation unchanged 8e10dfebf5. #1472–1473 implement owner-site fact autofill (prices, buying mode, links, policies, FAQ), provenance, owner-edit precedence and background change detection; targeted 131 Python passes, one pre-existing pricing failure, web checks; not deployed at merge. #1474 reports production r95: ATSHack site reads succeeded (10 pages each), but 8/9 background reads failed on reserved test domains, wasting browser runs and queue slots. Merged skip/backoff, preserve-good-read, field logging, deterministic extraction and cheaper model defaults; no post-fix production proof or measured savings. Latest captured flag snapshot Dec 2 :538/:370; r95 is separate PR-reported runtime evidence. No corrected live customer-send receipt or all-five 8.5+ held-out results. businessbuilder main pending zero checks; Stromation CodeBuild success Dec 5. Open #1306/#881 and Stromation #386 (budget and cloud judge blockers) receive no credit. No accepted full 8.5+ site, reopened checkout, three paid handoffs, full SaaS/custom agents, margins, autonomy denominator or founder hours. Understanding improves modestly on real site reading; milestones remain 84/88/68 due to missing builder, customer and commercial proof."
+      "status": "Research and audit cost-control code merged; employee quality and real provider delivery remain unproven.",
+      "summary": "Dec 6: businessbuilder main e1dcab0b0e includes #1475 research prompt-cache checkpoints on Bedrock and optional default-off direct Anthropic caching (22 changed tests pass; estimated few dollars/month, not measured), and #1476 separates paid audit report model from the planned r97 drafting switch to Sonnet, fixes silent fallback/staging overlays (targeted tests/review). No r97 deployment or paid report outcome verified. Pre-existing provider-call-policy test still fails; main combined status pending zero checks; recent Actions runs do not constitute release verification. Latest captured flags Dec 2 web :538/worker :370; complete SaaS orders unset; Maya sending and Composio execution enabled but no successful corrected customer send or provider-backed outcome newly evidenced. Stromation main unchanged 8e10dfebf5, CodeBuild success Dec 6; open #386 held on budget/cloud judges, businessbuilder #1306/#881 open. No accepted 8.5+ website, checkout reopening, three paid handoffs, all-five 8.5+ held-out results, full SaaS/custom-agent delivery, measured margins, autonomy denominator or founder hours. Cost-only/configuration changes preserve existing capabilities but do not establish improved readiness or economics; scores independently retained 84/88/68."
     },
     "v3": {
       "name": "V3 / Full 10/10 vision",
       "current": 68,
       "confidence": "medium",
-      "status": "Business understanding improves modestly; major SaaS, custom-agent and economic gaps remain.",
-      "summary": "Dec 5: businessbuilder main c5aac7e9d1, Stromation unchanged 8e10dfebf5. #1472–1473 implement owner-site fact autofill (prices, buying mode, links, policies, FAQ), provenance, owner-edit precedence and background change detection; targeted 131 Python passes, one pre-existing pricing failure, web checks; not deployed at merge. #1474 reports production r95: ATSHack site reads succeeded (10 pages each), but 8/9 background reads failed on reserved test domains, wasting browser runs and queue slots. Merged skip/backoff, preserve-good-read, field logging, deterministic extraction and cheaper model defaults; no post-fix production proof or measured savings. Latest captured flag snapshot Dec 2 :538/:370; r95 is separate PR-reported runtime evidence. No corrected live customer-send receipt or all-five 8.5+ held-out results. businessbuilder main pending zero checks; Stromation CodeBuild success Dec 5. Open #1306/#881 and Stromation #386 (budget and cloud judge blockers) receive no credit. No accepted full 8.5+ site, reopened checkout, three paid handoffs, full SaaS/custom agents, margins, autonomy denominator or founder hours. Understanding improves modestly on real site reading; milestones remain 84/88/68 due to missing builder, customer and commercial proof."
+      "status": "No material new delivery or economic proof; major SaaS, custom-agent and autonomy gaps remain.",
+      "summary": "Dec 6: businessbuilder main e1dcab0b0e includes #1475 research prompt-cache checkpoints on Bedrock and optional default-off direct Anthropic caching (22 changed tests pass; estimated few dollars/month, not measured), and #1476 separates paid audit report model from the planned r97 drafting switch to Sonnet, fixes silent fallback/staging overlays (targeted tests/review). No r97 deployment or paid report outcome verified. Pre-existing provider-call-policy test still fails; main combined status pending zero checks; recent Actions runs do not constitute release verification. Latest captured flags Dec 2 web :538/worker :370; complete SaaS orders unset; Maya sending and Composio execution enabled but no successful corrected customer send or provider-backed outcome newly evidenced. Stromation main unchanged 8e10dfebf5, CodeBuild success Dec 6; open #386 held on budget/cloud judges, businessbuilder #1306/#881 open. No accepted 8.5+ website, checkout reopening, three paid handoffs, all-five 8.5+ held-out results, full SaaS/custom-agent delivery, measured margins, autonomy denominator or founder hours. Cost-only/configuration changes preserve existing capabilities but do not establish improved readiness or economics; scores independently retained 84/88/68."
     }
   },
   "autonomyProof": {
@@ -171,36 +171,35 @@
     "Prove five standard workers consistently 8.5+/10 and successful production integrations/customer sends.",
     "Complete paid fulfillment and recovery."
   ],
-  "biggestChange": "Maya's automatic owner-site fact filling was merged; production ATSHack reads succeeded, but eight of nine background reads wasted runs on test domains, and #1474 repairs that without yet proving post-fix production outcomes.",
+  "biggestChange": "Research prompt caching and independent paid-audit model routing merged (#1475/#1476); deployment, actual savings and paid report quality are not yet verified.",
   "improvements": [
-    "#1472–1473: source-tagged owner-site autofill, owner-edit precedence, background change detection; targeted tests.",
-    "#1474: actual ATSHack 10-page reads; merged skip/backoff, preserve-good-read, field logging, deterministic extraction and cheaper model defaults.",
-    "Stromation CodeBuild success Dec 5."
+    "#1475: Bedrock research caching checkpoints; optional direct Anthropic caching default off; 22 changed tests pass.",
+    "#1476: separate audit-report model from planned Sonnet drafting switch; explicit fallback logging, staging overlay and targeted tests.",
+    "Stromation CodeBuild success Dec 6."
   ],
   "regressions": [
-    "#1474 reports 8/9 production background reads failed on test domains; merged repair not verified live.",
-    "#1473 retains pre-existing site-pricing test failure; no successful corrected live customer email receipt.",
-    "businessbuilder full release checks absent; checkout reopening not evidenced."
+    "Pre-existing provider-call-policy test failure still reported; businessbuilder main combined status pending zero checks.",
+    "No verified post-fix site reader/customer send or r97 deployment; no website checkout reopening evidenced."
   ],
   "mergedDeployedVerified": {
     "merged": [
-      "businessbuilder c5aac7e9d1 includes #1472–1474.",
-      "Stromation unchanged 8e10dfebf5; #386 and other open PRs no credit."
+      "businessbuilder e1dcab0b0e includes #1475 and #1476; open #1306/#881 get no credit.",
+      "Stromation unchanged 8e10dfebf5; open #386 and other PRs get no credit."
     ],
     "deployed": [
-      "#1474 reports production r95 site-read results; exact post-fix task definition not verified.",
-      "Latest captured flag snapshot Dec 2 :538/:370."
+      "Latest captured flags Dec 2 :538/:370; prior #1474 reports production r95 site reads.",
+      "r97 model settings described in PR #1476, not verified deployed."
     ],
     "verified": [
-      "ATSHack reads succeeded per #1474; 8/9 background attempts failed on test domains.",
-      "#1473 targeted 131 Python passes and web checks; one pre-existing pricing failure.",
-      "Stromation CodeBuild success; businessbuilder combined status pending zero checks."
+      "#1475 reports 22 changed tests passed; provider-call-policy failure pre-existing.",
+      "#1476 targeted tests and captain review, not a production paid report.",
+      "Stromation CodeBuild success Dec 6; businessbuilder main combined status pending zero checks."
     ]
   },
   "promisesOverreach": [
-    "Successful site reading does not prove correct autofill across industries or successful email sends.",
-    "Cheaper extraction is not measured production savings.",
-    "Open #386 is not delivered builder improvement; no accepted full site or paid fulfillment.",
+    "Estimated caching savings and planned Sonnet routing are not measured production economics.",
+    "Merged audit-model configuration is not proof of an accepted paid report or successful live customer sends.",
+    "No accepted full site or paid fulfillment; open #386 not implemented.",
     "No measured margins, autonomy denominator or founder-only hours."
   ],
   "founderWorkloadTrend": "No measured change; founder-only hours and representative routine workflow denominator remain unknown.",
@@ -225,10 +224,10 @@
     "note": "Illustrative scenario only, based on $99 founding rate; production r81 trial flags reported enabled but actual paid conversion, price charged and margins unverified. One-time revenue excluded."
   },
   "costReporting": {
-    "measuredSpend": "No forecast-initiated spend; #1474 reports wasted browser runs but no exact cost or measured savings.",
+    "measuredSpend": "No forecast-initiated spend. #1475 estimates a few dollars/month savings; no measured production savings.",
     "reservedUnconfirmedSpend": "No paid tests, deployments, account creation, access expansion, product edits or cloud changes initiated.",
-    "estimatedFutureCosts": "Actual reader cost, accepted-site margin, autonomous success ratio and founder hours unmeasured.",
-    "note": "Dec 5 read-only evidence checks and forecast-only update."
+    "estimatedFutureCosts": "Actual research/drafting/reader costs, accepted-site margins, autonomous success ratio and founder hours remain unmeasured.",
+    "note": "Dec 6 read-only evidence checks and forecast-only update."
   },
-  "method": "Dec 5: independently checked main commits, merged #1472–1474, open PRs in both repos, captured flags, PR-reported production r95 outcomes, targeted tests and combined statuses. No direct cloud access or paid tests. Scores 84/88/68; understanding 94 on actual ATSHack reading, no milestone uplift without post-fix customer or builder proof."
+  "method": "Dec 6: independently checked main commits, merged #1475–1476 and captain reviews, open PRs in both repos, deployed flag snapshot, prior runtime evidence, targeted tests, combined statuses and recent Actions runs. No direct cloud access or paid tests. Cost-only/configuration work without live proof does not change 84/88/68 or the ten dimension scores."
 }
