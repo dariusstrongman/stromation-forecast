@@ -1,29 +1,29 @@
 {
   "schemaVersion": 3,
   "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
-  "date": "2026-12-06",
-  "asOf": "2026-12-06T06:00:49-06:00",
+  "date": "2026-12-07",
+  "asOf": "2026-12-07T06:01:22-06:00",
   "milestones": {
     "v1": {
       "name": "V1 readiness",
       "current": 84,
       "confidence": "medium",
-      "status": "Website acceptance and checkout reopening unproven; full release assurance absent.",
-      "summary": "Dec 6: businessbuilder main e1dcab0b0e includes #1475 research prompt-cache checkpoints on Bedrock and optional default-off direct Anthropic caching (22 changed tests pass; estimated few dollars/month, not measured), and #1476 separates paid audit report model from the planned r97 drafting switch to Sonnet, fixes silent fallback/staging overlays (targeted tests/review). No r97 deployment or paid report outcome verified. Pre-existing provider-call-policy test still fails; main combined status pending zero checks; recent Actions runs do not constitute release verification. Latest captured flags Dec 2 web :538/worker :370; complete SaaS orders unset; Maya sending and Composio execution enabled but no successful corrected customer send or provider-backed outcome newly evidenced. Stromation main unchanged 8e10dfebf5, CodeBuild success Dec 6; open #386 held on budget/cloud judges, businessbuilder #1306/#881 open. No accepted 8.5+ website, checkout reopening, three paid handoffs, all-five 8.5+ held-out results, full SaaS/custom-agent delivery, measured margins, autonomy denominator or founder hours. Cost-only/configuration changes preserve existing capabilities but do not establish improved readiness or economics; scores independently retained 84/88/68."
+      "status": "Website acceptance and checkout reopening unproven; release gates absent.",
+      "summary": "Dec 7: independent recheck finds businessbuilder main still e1dcab0b0e (#1476) and Stromation main still 8e10dfebf5 (#385). No new merged PRs, open-PR updates or issue comments in either canonical repo since yesterday's check. Stromation CodeBuild green Dec 7 00:23 UTC on unchanged commit; businessbuilder main combined status pending zero checks, latest Actions runs not full release validation. Dec 2 captured deployment :538/:370 remains the latest accessible flag snapshot; complete SaaS orders unset, Composio execution and Maya sending enabled but live corrected send, integration outcome and r97 deployment unverified. #386 remains held on budget/cloud judges; #1306/#881 still open. Direct design-skill repository lookup returned 404, so no independent skill-branch evidence beyond integrated Stromation PR. No new accepted 8.5+ website, checkout reopening, three paid handoffs, five-worker 8.5+ exam, SaaS/custom-agent delivery, autonomous recovery, measured margins or founder workload evidence. Fresh evidence does not justify changing 84/88/68 or dimension scores."
     },
     "v2": {
       "name": "V2 readiness",
       "current": 88,
       "confidence": "medium",
-      "status": "Research and audit cost-control code merged; employee quality and real provider delivery remain unproven.",
-      "summary": "Dec 6: businessbuilder main e1dcab0b0e includes #1475 research prompt-cache checkpoints on Bedrock and optional default-off direct Anthropic caching (22 changed tests pass; estimated few dollars/month, not measured), and #1476 separates paid audit report model from the planned r97 drafting switch to Sonnet, fixes silent fallback/staging overlays (targeted tests/review). No r97 deployment or paid report outcome verified. Pre-existing provider-call-policy test still fails; main combined status pending zero checks; recent Actions runs do not constitute release verification. Latest captured flags Dec 2 web :538/worker :370; complete SaaS orders unset; Maya sending and Composio execution enabled but no successful corrected customer send or provider-backed outcome newly evidenced. Stromation main unchanged 8e10dfebf5, CodeBuild success Dec 6; open #386 held on budget/cloud judges, businessbuilder #1306/#881 open. No accepted 8.5+ website, checkout reopening, three paid handoffs, all-five 8.5+ held-out results, full SaaS/custom-agent delivery, measured margins, autonomy denominator or founder hours. Cost-only/configuration changes preserve existing capabilities but do not establish improved readiness or economics; scores independently retained 84/88/68."
+      "status": "No new worker or integration outcome proof; corrected customer delivery remains unverified.",
+      "summary": "Dec 7: independent recheck finds businessbuilder main still e1dcab0b0e (#1476) and Stromation main still 8e10dfebf5 (#385). No new merged PRs, open-PR updates or issue comments in either canonical repo since yesterday's check. Stromation CodeBuild green Dec 7 00:23 UTC on unchanged commit; businessbuilder main combined status pending zero checks, latest Actions runs not full release validation. Dec 2 captured deployment :538/:370 remains the latest accessible flag snapshot; complete SaaS orders unset, Composio execution and Maya sending enabled but live corrected send, integration outcome and r97 deployment unverified. #386 remains held on budget/cloud judges; #1306/#881 still open. Direct design-skill repository lookup returned 404, so no independent skill-branch evidence beyond integrated Stromation PR. No new accepted 8.5+ website, checkout reopening, three paid handoffs, five-worker 8.5+ exam, SaaS/custom-agent delivery, autonomous recovery, measured margins or founder workload evidence. Fresh evidence does not justify changing 84/88/68 or dimension scores."
     },
     "v3": {
       "name": "V3 / Full 10/10 vision",
       "current": 68,
       "confidence": "medium",
-      "status": "No material new delivery or economic proof; major SaaS, custom-agent and autonomy gaps remain.",
-      "summary": "Dec 6: businessbuilder main e1dcab0b0e includes #1475 research prompt-cache checkpoints on Bedrock and optional default-off direct Anthropic caching (22 changed tests pass; estimated few dollars/month, not measured), and #1476 separates paid audit report model from the planned r97 drafting switch to Sonnet, fixes silent fallback/staging overlays (targeted tests/review). No r97 deployment or paid report outcome verified. Pre-existing provider-call-policy test still fails; main combined status pending zero checks; recent Actions runs do not constitute release verification. Latest captured flags Dec 2 web :538/worker :370; complete SaaS orders unset; Maya sending and Composio execution enabled but no successful corrected customer send or provider-backed outcome newly evidenced. Stromation main unchanged 8e10dfebf5, CodeBuild success Dec 6; open #386 held on budget/cloud judges, businessbuilder #1306/#881 open. No accepted 8.5+ website, checkout reopening, three paid handoffs, all-five 8.5+ held-out results, full SaaS/custom-agent delivery, measured margins, autonomy denominator or founder hours. Cost-only/configuration changes preserve existing capabilities but do not establish improved readiness or economics; scores independently retained 84/88/68."
+      "status": "No new SaaS, custom-agent, autonomous recovery or economic proof.",
+      "summary": "Dec 7: independent recheck finds businessbuilder main still e1dcab0b0e (#1476) and Stromation main still 8e10dfebf5 (#385). No new merged PRs, open-PR updates or issue comments in either canonical repo since yesterday's check. Stromation CodeBuild green Dec 7 00:23 UTC on unchanged commit; businessbuilder main combined status pending zero checks, latest Actions runs not full release validation. Dec 2 captured deployment :538/:370 remains the latest accessible flag snapshot; complete SaaS orders unset, Composio execution and Maya sending enabled but live corrected send, integration outcome and r97 deployment unverified. #386 remains held on budget/cloud judges; #1306/#881 still open. Direct design-skill repository lookup returned 404, so no independent skill-branch evidence beyond integrated Stromation PR. No new accepted 8.5+ website, checkout reopening, three paid handoffs, five-worker 8.5+ exam, SaaS/custom-agent delivery, autonomous recovery, measured margins or founder workload evidence. Fresh evidence does not justify changing 84/88/68 or dimension scores."
     }
   },
   "autonomyProof": {
@@ -171,29 +171,24 @@
     "Prove five standard workers consistently 8.5+/10 and successful production integrations/customer sends.",
     "Complete paid fulfillment and recovery."
   ],
-  "biggestChange": "Research prompt caching and independent paid-audit model routing merged (#1475/#1476); deployment, actual savings and paid report quality are not yet verified.",
+  "biggestChange": "No material capability change: both canonical main branches unchanged; Stromation CodeBuild passed again, but the website release and production outcome evidence remain outstanding.",
   "improvements": [
-    "#1475: Bedrock research caching checkpoints; optional direct Anthropic caching default off; 22 changed tests pass.",
-    "#1476: separate audit-report model from planned Sonnet drafting switch; explicit fallback logging, staging overlay and targeted tests.",
-    "Stromation CodeBuild success Dec 6."
+    "Stromation CodeBuild status success Dec 7 on unchanged 8e10dfebf5; no new implemented capabilities."
   ],
   "regressions": [
-    "Pre-existing provider-call-policy test failure still reported; businessbuilder main combined status pending zero checks.",
-    "No verified post-fix site reader/customer send or r97 deployment; no website checkout reopening evidenced."
+    "No new regression evidenced; prior provider-call-policy failure and missing full businessbuilder release gate remain unresolved."
   ],
   "mergedDeployedVerified": {
     "merged": [
-      "businessbuilder e1dcab0b0e includes #1475 and #1476; open #1306/#881 get no credit.",
-      "Stromation unchanged 8e10dfebf5; open #386 and other PRs get no credit."
+      "businessbuilder main e1dcab0b0e and Stromation main 8e10dfebf5 unchanged; no new merged capability.",
+      "Open #386, #1306 and #881 get no implementation credit."
     ],
     "deployed": [
-      "Latest captured flags Dec 2 :538/:370; prior #1474 reports production r95 site reads.",
-      "r97 model settings described in PR #1476, not verified deployed."
+      "Dec 2 captured :538/:370 remains latest available deployment snapshot; no verified r97 rollout."
     ],
     "verified": [
-      "#1475 reports 22 changed tests passed; provider-call-policy failure pre-existing.",
-      "#1476 targeted tests and captain review, not a production paid report.",
-      "Stromation CodeBuild success Dec 6; businessbuilder main combined status pending zero checks."
+      "Stromation CodeBuild success Dec 7 00:23 UTC; businessbuilder main pending zero checks.",
+      "No new provider-backed customer outcome or accepted website proof found."
     ]
   },
   "promisesOverreach": [
@@ -224,10 +219,10 @@
     "note": "Illustrative scenario only, based on $99 founding rate; production r81 trial flags reported enabled but actual paid conversion, price charged and margins unverified. One-time revenue excluded."
   },
   "costReporting": {
-    "measuredSpend": "No forecast-initiated spend. #1475 estimates a few dollars/month savings; no measured production savings.",
+    "measuredSpend": "No forecast-initiated spend; no new measured operating savings.",
     "reservedUnconfirmedSpend": "No paid tests, deployments, account creation, access expansion, product edits or cloud changes initiated.",
     "estimatedFutureCosts": "Actual research/drafting/reader costs, accepted-site margins, autonomous success ratio and founder hours remain unmeasured.",
-    "note": "Dec 6 read-only evidence checks and forecast-only update."
+    "note": "Dec 7 read-only evidence checks and forecast-only update."
   },
-  "method": "Dec 6: independently checked main commits, merged #1475–1476 and captain reviews, open PRs in both repos, deployed flag snapshot, prior runtime evidence, targeted tests, combined statuses and recent Actions runs. No direct cloud access or paid tests. Cost-only/configuration work without live proof does not change 84/88/68 or the ten dimension scores."
+  "method": "Dec 7: checked both canonical main histories, recent merged/open PRs, recent issue comments, combined statuses, businessbuilder Actions, deployed flag snapshot and historical customer evidence. Design-skill repo lookup unavailable (404); no direct cloud access or paid tests. Scores independently retained because no material new evidence."
 }
