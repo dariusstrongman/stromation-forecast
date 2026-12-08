@@ -8121,6 +8121,138 @@
       },
       "biggestChange": "No material capability change: both canonical main branches unchanged; Stromation CodeBuild passed again, but the website release and production outcome evidence remain outstanding.",
       "method": "Dec 7: checked both canonical main histories, recent merged/open PRs, recent issue comments, combined statuses, businessbuilder Actions, deployed flag snapshot and historical customer evidence. Design-skill repo lookup unavailable (404); no direct cloud access or paid tests. Scores independently retained because no material new evidence."
+    },
+    {
+      "date": "2026-12-08",
+      "asOf": "2026-12-08T05:55:28-06:00",
+      "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
+      "milestones": {
+        "v1": {
+          "name": "V1 readiness",
+          "current": 84,
+          "confidence": "medium",
+          "status": "Standalone design checks improved; integrated judge/budget, website acceptance, checkout and release verification still unproven.",
+          "summary": "Dec 8: independently checked businessbuilder main e1dcab0b0e (#1476) and Stromation main 8e10dfebf5 (#385), both unchanged, with no recently updated PRs/issues in either. Stromation CodeBuild success Dec 8 04:29 UTC; businessbuilder main pending zero checks, latest dashboard workflow failed Dec 4 on another commit. The previously inaccessible selfoperate-front-end-skill repo is now readable: #168 reports mechanical and functional layout checks improved across six recipes, with two owner-blocked findings; #169 added a tested one-command build/check/serve/fixloop/install chain. #165 Hydrogen-high judge calibration failed; Dec 8 5:50 CT cloud log reports no unblocked work, NEED 22/23 open and laptop/paid judge dependencies, tests not rerun since code unchanged. None of this establishes integrated production website acceptance. Stromation #386 remains open, requiring a cloud-capable calibrated judge and resolving the $11.71 minimum vs $10 default. No fresh production deployment or customer outcome evidence; Dec 2 flag snapshot remains last previously captured. No accepted 8.5+ full site, checkout reopening, three paid handoffs, five-worker 8.5+ exam, full SaaS/custom-agent delivery, autonomous recovery or measured economic/founder evidence. No readiness score increase warranted."
+        },
+        "v2": {
+          "name": "V2 readiness",
+          "current": 88,
+          "confidence": "medium",
+          "status": "No new worker or integration outcome evidence; corrected customer delivery remains unverified.",
+          "summary": "Dec 8: independently checked businessbuilder main e1dcab0b0e (#1476) and Stromation main 8e10dfebf5 (#385), both unchanged, with no recently updated PRs/issues in either. Stromation CodeBuild success Dec 8 04:29 UTC; businessbuilder main pending zero checks, latest dashboard workflow failed Dec 4 on another commit. The previously inaccessible selfoperate-front-end-skill repo is now readable: #168 reports mechanical and functional layout checks improved across six recipes, with two owner-blocked findings; #169 added a tested one-command build/check/serve/fixloop/install chain. #165 Hydrogen-high judge calibration failed; Dec 8 5:50 CT cloud log reports no unblocked work, NEED 22/23 open and laptop/paid judge dependencies, tests not rerun since code unchanged. None of this establishes integrated production website acceptance. Stromation #386 remains open, requiring a cloud-capable calibrated judge and resolving the $11.71 minimum vs $10 default. No fresh production deployment or customer outcome evidence; Dec 2 flag snapshot remains last previously captured. No accepted 8.5+ full site, checkout reopening, three paid handoffs, five-worker 8.5+ exam, full SaaS/custom-agent delivery, autonomous recovery or measured economic/founder evidence. No readiness score increase warranted."
+        },
+        "v3": {
+          "name": "V3 / Full 10/10 vision",
+          "current": 68,
+          "confidence": "medium",
+          "status": "No new complete SaaS, custom-agent, autonomy or economic proof.",
+          "summary": "Dec 8: independently checked businessbuilder main e1dcab0b0e (#1476) and Stromation main 8e10dfebf5 (#385), both unchanged, with no recently updated PRs/issues in either. Stromation CodeBuild success Dec 8 04:29 UTC; businessbuilder main pending zero checks, latest dashboard workflow failed Dec 4 on another commit. The previously inaccessible selfoperate-front-end-skill repo is now readable: #168 reports mechanical and functional layout checks improved across six recipes, with two owner-blocked findings; #169 added a tested one-command build/check/serve/fixloop/install chain. #165 Hydrogen-high judge calibration failed; Dec 8 5:50 CT cloud log reports no unblocked work, NEED 22/23 open and laptop/paid judge dependencies, tests not rerun since code unchanged. None of this establishes integrated production website acceptance. Stromation #386 remains open, requiring a cloud-capable calibrated judge and resolving the $11.71 minimum vs $10 default. No fresh production deployment or customer outcome evidence; Dec 2 flag snapshot remains last previously captured. No accepted 8.5+ full site, checkout reopening, three paid handoffs, five-worker 8.5+ exam, full SaaS/custom-agent delivery, autonomous recovery or measured economic/founder evidence. No readiness score increase warranted."
+        }
+      },
+      "autonomyProof": {
+        "measurement": "not measured",
+        "numerator": null,
+        "denominator": null,
+        "scope": "Representative supported routine workflows",
+        "observationWindow": null,
+        "note": "Representative success/attempt denominator is still unavailable; do not imply the 95–99% V3 mature target has been measured."
+      },
+      "founderWorkload": {
+        "measurement": "unknown",
+        "hoursPerWeek": null,
+        "targetHoursPerWeek": "1–2",
+        "targetContext": "mature V3 scale",
+        "note": "Darius minutes are not comprehensively separated from operator effort, customer approvals or specialist review."
+      },
+      "dimensions": {
+        "understanding": {
+          "current": 94,
+          "day30": 94,
+          "day60": 95,
+          "day90": 96,
+          "confidence": "high"
+        },
+        "website": {
+          "current": 80,
+          "day30": 87,
+          "day60": 93,
+          "day90": 97,
+          "confidence": "medium"
+        },
+        "saas": {
+          "current": 15,
+          "day30": 18,
+          "day60": 25,
+          "day90": 35,
+          "confidence": "medium"
+        },
+        "workforce": {
+          "current": 89,
+          "day30": 90,
+          "day60": 91,
+          "day90": 94,
+          "confidence": "medium"
+        },
+        "customAgents": {
+          "current": 20,
+          "day30": 24,
+          "day60": 30,
+          "day90": 40,
+          "confidence": "high"
+        },
+        "coordination": {
+          "current": 94,
+          "day30": 94,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "reliability": {
+          "current": 85,
+          "day30": 89,
+          "day60": 93,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "journey": {
+          "current": 96,
+          "day30": 97,
+          "day60": 97,
+          "day90": 98,
+          "confidence": "high"
+        },
+        "commercial": {
+          "current": 87,
+          "day30": 91,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "economics": {
+          "current": 13,
+          "day30": 18,
+          "day60": 28,
+          "day90": 42,
+          "confidence": "high"
+        }
+      },
+      "businessOutlook": {
+        "reliability": "illustrative scenario",
+        "customersMin": 0,
+        "customersMax": 8,
+        "mrrMin": 0,
+        "mrrMax": 594,
+        "recurringRevenueOnly": true,
+        "assumptions": [
+          "Website builder repaired and repeatedly proven before reopening.",
+          "150–500 qualified prospects/visitors over 90 days; paid conversion roughly 1–2% (illustrative).",
+          "Supervised delivery capacity roughly 2–4 projects per month.",
+          "Up to six ongoing subscribers at merged $99/month founding rate, if deployed and retained."
+        ],
+        "note": "Illustrative scenario only, based on $99 founding rate; production r81 trial flags reported enabled but actual paid conversion, price charged and margins unverified. One-time revenue excluded."
+      },
+      "biggestChange": "Design-skill evidence is accessible and reveals improved standalone checks, but its cloud loop remains blocked; both product main branches unchanged and production acceptance unproven.",
+      "method": "Dec 8: checked canonical main refs/commit histories, recent PRs/issues, combined statuses and recent Actions; newly accessible skill repo commits, PRs, cloud log and owner-blocker docs; no direct cloud access or fresh deployed/customer evidence. Scores independently retained on capability/proof rubric; standalone work not credited as integrated product capability."
     }
   ]
 }

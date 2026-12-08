@@ -1,29 +1,29 @@
 {
   "schemaVersion": 3,
   "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
-  "date": "2026-12-07",
-  "asOf": "2026-12-07T06:01:22-06:00",
+  "date": "2026-12-08",
+  "asOf": "2026-12-08T05:55:28-06:00",
   "milestones": {
     "v1": {
       "name": "V1 readiness",
       "current": 84,
       "confidence": "medium",
-      "status": "Website acceptance and checkout reopening unproven; release gates absent.",
-      "summary": "Dec 7: independent recheck finds businessbuilder main still e1dcab0b0e (#1476) and Stromation main still 8e10dfebf5 (#385). No new merged PRs, open-PR updates or issue comments in either canonical repo since yesterday's check. Stromation CodeBuild green Dec 7 00:23 UTC on unchanged commit; businessbuilder main combined status pending zero checks, latest Actions runs not full release validation. Dec 2 captured deployment :538/:370 remains the latest accessible flag snapshot; complete SaaS orders unset, Composio execution and Maya sending enabled but live corrected send, integration outcome and r97 deployment unverified. #386 remains held on budget/cloud judges; #1306/#881 still open. Direct design-skill repository lookup returned 404, so no independent skill-branch evidence beyond integrated Stromation PR. No new accepted 8.5+ website, checkout reopening, three paid handoffs, five-worker 8.5+ exam, SaaS/custom-agent delivery, autonomous recovery, measured margins or founder workload evidence. Fresh evidence does not justify changing 84/88/68 or dimension scores."
+      "status": "Standalone design checks improved; integrated judge/budget, website acceptance, checkout and release verification still unproven.",
+      "summary": "Dec 8: independently checked businessbuilder main e1dcab0b0e (#1476) and Stromation main 8e10dfebf5 (#385), both unchanged, with no recently updated PRs/issues in either. Stromation CodeBuild success Dec 8 04:29 UTC; businessbuilder main pending zero checks, latest dashboard workflow failed Dec 4 on another commit. The previously inaccessible selfoperate-front-end-skill repo is now readable: #168 reports mechanical and functional layout checks improved across six recipes, with two owner-blocked findings; #169 added a tested one-command build/check/serve/fixloop/install chain. #165 Hydrogen-high judge calibration failed; Dec 8 5:50 CT cloud log reports no unblocked work, NEED 22/23 open and laptop/paid judge dependencies, tests not rerun since code unchanged. None of this establishes integrated production website acceptance. Stromation #386 remains open, requiring a cloud-capable calibrated judge and resolving the $11.71 minimum vs $10 default. No fresh production deployment or customer outcome evidence; Dec 2 flag snapshot remains last previously captured. No accepted 8.5+ full site, checkout reopening, three paid handoffs, five-worker 8.5+ exam, full SaaS/custom-agent delivery, autonomous recovery or measured economic/founder evidence. No readiness score increase warranted."
     },
     "v2": {
       "name": "V2 readiness",
       "current": 88,
       "confidence": "medium",
-      "status": "No new worker or integration outcome proof; corrected customer delivery remains unverified.",
-      "summary": "Dec 7: independent recheck finds businessbuilder main still e1dcab0b0e (#1476) and Stromation main still 8e10dfebf5 (#385). No new merged PRs, open-PR updates or issue comments in either canonical repo since yesterday's check. Stromation CodeBuild green Dec 7 00:23 UTC on unchanged commit; businessbuilder main combined status pending zero checks, latest Actions runs not full release validation. Dec 2 captured deployment :538/:370 remains the latest accessible flag snapshot; complete SaaS orders unset, Composio execution and Maya sending enabled but live corrected send, integration outcome and r97 deployment unverified. #386 remains held on budget/cloud judges; #1306/#881 still open. Direct design-skill repository lookup returned 404, so no independent skill-branch evidence beyond integrated Stromation PR. No new accepted 8.5+ website, checkout reopening, three paid handoffs, five-worker 8.5+ exam, SaaS/custom-agent delivery, autonomous recovery, measured margins or founder workload evidence. Fresh evidence does not justify changing 84/88/68 or dimension scores."
+      "status": "No new worker or integration outcome evidence; corrected customer delivery remains unverified.",
+      "summary": "Dec 8: independently checked businessbuilder main e1dcab0b0e (#1476) and Stromation main 8e10dfebf5 (#385), both unchanged, with no recently updated PRs/issues in either. Stromation CodeBuild success Dec 8 04:29 UTC; businessbuilder main pending zero checks, latest dashboard workflow failed Dec 4 on another commit. The previously inaccessible selfoperate-front-end-skill repo is now readable: #168 reports mechanical and functional layout checks improved across six recipes, with two owner-blocked findings; #169 added a tested one-command build/check/serve/fixloop/install chain. #165 Hydrogen-high judge calibration failed; Dec 8 5:50 CT cloud log reports no unblocked work, NEED 22/23 open and laptop/paid judge dependencies, tests not rerun since code unchanged. None of this establishes integrated production website acceptance. Stromation #386 remains open, requiring a cloud-capable calibrated judge and resolving the $11.71 minimum vs $10 default. No fresh production deployment or customer outcome evidence; Dec 2 flag snapshot remains last previously captured. No accepted 8.5+ full site, checkout reopening, three paid handoffs, five-worker 8.5+ exam, full SaaS/custom-agent delivery, autonomous recovery or measured economic/founder evidence. No readiness score increase warranted."
     },
     "v3": {
       "name": "V3 / Full 10/10 vision",
       "current": 68,
       "confidence": "medium",
-      "status": "No new SaaS, custom-agent, autonomous recovery or economic proof.",
-      "summary": "Dec 7: independent recheck finds businessbuilder main still e1dcab0b0e (#1476) and Stromation main still 8e10dfebf5 (#385). No new merged PRs, open-PR updates or issue comments in either canonical repo since yesterday's check. Stromation CodeBuild green Dec 7 00:23 UTC on unchanged commit; businessbuilder main combined status pending zero checks, latest Actions runs not full release validation. Dec 2 captured deployment :538/:370 remains the latest accessible flag snapshot; complete SaaS orders unset, Composio execution and Maya sending enabled but live corrected send, integration outcome and r97 deployment unverified. #386 remains held on budget/cloud judges; #1306/#881 still open. Direct design-skill repository lookup returned 404, so no independent skill-branch evidence beyond integrated Stromation PR. No new accepted 8.5+ website, checkout reopening, three paid handoffs, five-worker 8.5+ exam, SaaS/custom-agent delivery, autonomous recovery, measured margins or founder workload evidence. Fresh evidence does not justify changing 84/88/68 or dimension scores."
+      "status": "No new complete SaaS, custom-agent, autonomy or economic proof.",
+      "summary": "Dec 8: independently checked businessbuilder main e1dcab0b0e (#1476) and Stromation main 8e10dfebf5 (#385), both unchanged, with no recently updated PRs/issues in either. Stromation CodeBuild success Dec 8 04:29 UTC; businessbuilder main pending zero checks, latest dashboard workflow failed Dec 4 on another commit. The previously inaccessible selfoperate-front-end-skill repo is now readable: #168 reports mechanical and functional layout checks improved across six recipes, with two owner-blocked findings; #169 added a tested one-command build/check/serve/fixloop/install chain. #165 Hydrogen-high judge calibration failed; Dec 8 5:50 CT cloud log reports no unblocked work, NEED 22/23 open and laptop/paid judge dependencies, tests not rerun since code unchanged. None of this establishes integrated production website acceptance. Stromation #386 remains open, requiring a cloud-capable calibrated judge and resolving the $11.71 minimum vs $10 default. No fresh production deployment or customer outcome evidence; Dec 2 flag snapshot remains last previously captured. No accepted 8.5+ full site, checkout reopening, three paid handoffs, five-worker 8.5+ exam, full SaaS/custom-agent delivery, autonomous recovery or measured economic/founder evidence. No readiness score increase warranted."
     }
   },
   "autonomyProof": {
@@ -63,8 +63,8 @@
       "day60": 93,
       "day90": 97,
       "confidence": "medium",
-      "blocker": "Need independently accepted 8.5+/10 full site, forms/revisions and reopened checkout.",
-      "nextMilestone": "Prove repaired full website before reopening orders."
+      "blocker": "Need integrated calibrated cloud judge, resolve #386 budget conflict, independent 8.5+/10 full-site acceptance, forms/revisions and reopened checkout.",
+      "nextMilestone": "Unblock cloud judge and budget; integrate and prove full website."
     },
     {
       "key": "saas",
@@ -171,35 +171,36 @@
     "Prove five standard workers consistently 8.5+/10 and successful production integrations/customer sends.",
     "Complete paid fulfillment and recovery."
   ],
-  "biggestChange": "No material capability change: both canonical main branches unchanged; Stromation CodeBuild passed again, but the website release and production outcome evidence remain outstanding.",
+  "biggestChange": "Design-skill evidence is accessible and reveals improved standalone checks, but its cloud loop remains blocked; both product main branches unchanged and production acceptance unproven.",
   "improvements": [
-    "Stromation CodeBuild status success Dec 7 on unchanged 8e10dfebf5; no new implemented capabilities."
+    "Design skill #168: improved six recipe checks, with two owner-blocked findings; #169: one-command wrapper passed 11/11 selftests; standalone work, not product rollout.",
+    "Stromation CodeBuild success Dec 8 04:29 UTC on unchanged 8e10dfebf5."
   ],
   "regressions": [
-    "No new regression evidenced; prior provider-call-policy failure and missing full businessbuilder release gate remain unresolved."
+    "No newly established product regression. Standalone Hydrogen-high judge calibration failed (#165); this is not evidence of a newly degraded production capability. Businessbuilder release gate remains unverified."
   ],
   "mergedDeployedVerified": {
     "merged": [
-      "businessbuilder main e1dcab0b0e and Stromation main 8e10dfebf5 unchanged; no new merged capability.",
-      "Open #386, #1306 and #881 get no implementation credit."
+      "Both canonical main branches unchanged; no recent updated PRs/issues found.",
+      "Design skill #168/#169 merged separately, not proven integrated; Stromation #386 remains open."
     ],
     "deployed": [
-      "Dec 2 captured :538/:370 remains latest available deployment snapshot; no verified r97 rollout."
+      "No new direct production evidence; Dec 2 :538/:370 is last previously captured deployment flag snapshot."
     ],
     "verified": [
-      "Stromation CodeBuild success Dec 7 00:23 UTC; businessbuilder main pending zero checks.",
-      "No new provider-backed customer outcome or accepted website proof found."
+      "Stromation CodeBuild success Dec 8 04:29 UTC; businessbuilder main pending with zero combined checks.",
+      "Design skill reports mechanical/functional checks and prior green npm 770/770 and browser 20/20; Dec 8 log confirms no new rerun. Failed Hydrogen-high calibration and unblocked work absent.",
+      "No new accepted customer site or successful provider-backed customer journey evidenced."
     ]
   },
   "promisesOverreach": [
-    "Estimated caching savings and planned Sonnet routing are not measured production economics.",
-    "Merged audit-model configuration is not proof of an accepted paid report or successful live customer sends.",
-    "No accepted full site or paid fulfillment; open #386 not implemented.",
-    "No measured margins, autonomy denominator or founder-only hours."
+    "Standalone kit tests are not an independent 8.5+/10 site acceptance or an integrated production rollout.",
+    "Open Stromation #386 has no implementation credit; cloud judges and minimum budget unresolved.",
+    "Estimated research caching or model routing savings are not measured margins; no autonomy denominator or founder-only hours."
   ],
   "founderWorkloadTrend": "No measured change; founder-only hours and representative routine workflow denominator remain unknown.",
   "nextActions": [
-    "Prove repaired premium website builder at 8.5+/10 before reopening orders.",
+    "Resolve #386 cloud judge and budget mismatch; finish and independently prove premium website at 8.5+/10 before reopening orders.",
     "Verify deployed site autofill, actual customer sends and release/tenant isolation assurance.",
     "Complete three paid handoffs before broader V3 expansion."
   ],
@@ -222,7 +223,7 @@
     "measuredSpend": "No forecast-initiated spend; no new measured operating savings.",
     "reservedUnconfirmedSpend": "No paid tests, deployments, account creation, access expansion, product edits or cloud changes initiated.",
     "estimatedFutureCosts": "Actual research/drafting/reader costs, accepted-site margins, autonomous success ratio and founder hours remain unmeasured.",
-    "note": "Dec 7 read-only evidence checks and forecast-only update."
+    "note": "Dec 8 read-only evidence checks and forecast-only update; no paid tests or deployments initiated."
   },
-  "method": "Dec 7: checked both canonical main histories, recent merged/open PRs, recent issue comments, combined statuses, businessbuilder Actions, deployed flag snapshot and historical customer evidence. Design-skill repo lookup unavailable (404); no direct cloud access or paid tests. Scores independently retained because no material new evidence."
+  "method": "Dec 8: checked canonical main refs/commit histories, recent PRs/issues, combined statuses and recent Actions; newly accessible skill repo commits, PRs, cloud log and owner-blocker docs; no direct cloud access or fresh deployed/customer evidence. Scores independently retained on capability/proof rubric; standalone work not credited as integrated product capability."
 }
