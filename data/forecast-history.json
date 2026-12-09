@@ -8253,6 +8253,138 @@
       },
       "biggestChange": "Design-skill evidence is accessible and reveals improved standalone checks, but its cloud loop remains blocked; both product main branches unchanged and production acceptance unproven.",
       "method": "Dec 8: checked canonical main refs/commit histories, recent PRs/issues, combined statuses and recent Actions; newly accessible skill repo commits, PRs, cloud log and owner-blocker docs; no direct cloud access or fresh deployed/customer evidence. Scores independently retained on capability/proof rubric; standalone work not credited as integrated product capability."
+    },
+    {
+      "date": "2026-12-09",
+      "asOf": "2026-12-09T05:59:45-06:00",
+      "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
+      "milestones": {
+        "v1": {
+          "name": "V1 readiness",
+          "current": 84,
+          "confidence": "medium",
+          "status": "Dashboard improvements offset by release/reliability gaps; website acceptance still unproven.",
+          "summary": "Dec 9: businessbuilder main 4e03a326 (#1513), Stromation main 8e10dfeb unchanged with green CodeBuild, design skill skill-main 4d4c385 (05:50 CT log: no unblocked work). New evidence: RDS credential rotation Dec 6 caused two days of silent failures (2,248 Maya failures, Alex/Jordan affected; #1477/#1483). Restart-on-rejection fix merged and reported deployed Dec 8; #1517 reports read-only production Jordan Stripe sync recovered at 20:05:59 UTC Dec 8 (one new record), not proof of fleet-wide recovery or next rotation. Heartbeat alarms merged, application and ongoing coverage unverified. #1478 worker site autofill binding, #1482 grounded opt-in auto-replies, #1487 delivery evidence, #1490 bills inbox, #1491 opt-in auto-post and #1494 waiting-person counts merged with targeted tests; new worker outcomes and flags not independently verified. #1496 reports three connector flags flipped on production, exact deployed revision/full journeys not independently verified. Dashboard fixes through #1513 merged, #1512 reports 157 targeted tests; #1511 reports first-load budget failure. Release status empty on main, latest Actions dashboard run failed Dec 4 on other SHA; #1496/#1499/#1506 fix staging/rollout/image failures but no latest complete release proof. Skill #170–175 adds guarded batch judging and capture settling, standalone only; Stromation #386 still open ($11.71 minimum vs $10, cloud judge unavailable). No accepted complete premium site, three paid handoffs, full SaaS/custom-agent delivery or measured margins/founder workload. Score limited by actual outage despite merged fixes."
+        },
+        "v2": {
+          "name": "V2 readiness",
+          "current": 87,
+          "confidence": "medium",
+          "status": "Worker capability improved in code, but two-day multi-worker outage and incomplete production recovery reduce confidence.",
+          "summary": "Dec 9: businessbuilder main 4e03a326 (#1513), Stromation main 8e10dfeb unchanged with green CodeBuild, design skill skill-main 4d4c385 (05:50 CT log: no unblocked work). New evidence: RDS credential rotation Dec 6 caused two days of silent failures (2,248 Maya failures, Alex/Jordan affected; #1477/#1483). Restart-on-rejection fix merged and reported deployed Dec 8; #1517 reports read-only production Jordan Stripe sync recovered at 20:05:59 UTC Dec 8 (one new record), not proof of fleet-wide recovery or next rotation. Heartbeat alarms merged, application and ongoing coverage unverified. #1478 worker site autofill binding, #1482 grounded opt-in auto-replies, #1487 delivery evidence, #1490 bills inbox, #1491 opt-in auto-post and #1494 waiting-person counts merged with targeted tests; new worker outcomes and flags not independently verified. #1496 reports three connector flags flipped on production, exact deployed revision/full journeys not independently verified. Dashboard fixes through #1513 merged, #1512 reports 157 targeted tests; #1511 reports first-load budget failure. Release status empty on main, latest Actions dashboard run failed Dec 4 on other SHA; #1496/#1499/#1506 fix staging/rollout/image failures but no latest complete release proof. Skill #170–175 adds guarded batch judging and capture settling, standalone only; Stromation #386 still open ($11.71 minimum vs $10, cloud judge unavailable). No accepted complete premium site, three paid handoffs, full SaaS/custom-agent delivery or measured margins/founder workload. Score limited by actual outage despite merged fixes."
+        },
+        "v3": {
+          "name": "V3 / Full 10/10 vision",
+          "current": 68,
+          "confidence": "medium",
+          "status": "New standard-worker code, offset by reliability regression; SaaS, custom-agent and economics unproven.",
+          "summary": "Dec 9: businessbuilder main 4e03a326 (#1513), Stromation main 8e10dfeb unchanged with green CodeBuild, design skill skill-main 4d4c385 (05:50 CT log: no unblocked work). New evidence: RDS credential rotation Dec 6 caused two days of silent failures (2,248 Maya failures, Alex/Jordan affected; #1477/#1483). Restart-on-rejection fix merged and reported deployed Dec 8; #1517 reports read-only production Jordan Stripe sync recovered at 20:05:59 UTC Dec 8 (one new record), not proof of fleet-wide recovery or next rotation. Heartbeat alarms merged, application and ongoing coverage unverified. #1478 worker site autofill binding, #1482 grounded opt-in auto-replies, #1487 delivery evidence, #1490 bills inbox, #1491 opt-in auto-post and #1494 waiting-person counts merged with targeted tests; new worker outcomes and flags not independently verified. #1496 reports three connector flags flipped on production, exact deployed revision/full journeys not independently verified. Dashboard fixes through #1513 merged, #1512 reports 157 targeted tests; #1511 reports first-load budget failure. Release status empty on main, latest Actions dashboard run failed Dec 4 on other SHA; #1496/#1499/#1506 fix staging/rollout/image failures but no latest complete release proof. Skill #170–175 adds guarded batch judging and capture settling, standalone only; Stromation #386 still open ($11.71 minimum vs $10, cloud judge unavailable). No accepted complete premium site, three paid handoffs, full SaaS/custom-agent delivery or measured margins/founder workload. Score limited by actual outage despite merged fixes."
+        }
+      },
+      "autonomyProof": {
+        "measurement": "not measured",
+        "numerator": null,
+        "denominator": null,
+        "scope": "Representative supported routine workflows",
+        "observationWindow": null,
+        "note": "Representative success/attempt denominator is still unavailable; do not imply the 95–99% V3 mature target has been measured."
+      },
+      "founderWorkload": {
+        "measurement": "unknown",
+        "hoursPerWeek": null,
+        "targetHoursPerWeek": "1–2",
+        "targetContext": "mature V3 scale",
+        "note": "Darius minutes are not comprehensively separated from operator effort, customer approvals or specialist review."
+      },
+      "dimensions": {
+        "understanding": {
+          "current": 95,
+          "day30": 94,
+          "day60": 95,
+          "day90": 96,
+          "confidence": "high"
+        },
+        "website": {
+          "current": 80,
+          "day30": 87,
+          "day60": 93,
+          "day90": 97,
+          "confidence": "medium"
+        },
+        "saas": {
+          "current": 15,
+          "day30": 18,
+          "day60": 25,
+          "day90": 35,
+          "confidence": "medium"
+        },
+        "workforce": {
+          "current": 90,
+          "day30": 90,
+          "day60": 91,
+          "day90": 94,
+          "confidence": "medium"
+        },
+        "customAgents": {
+          "current": 20,
+          "day30": 24,
+          "day60": 30,
+          "day90": 40,
+          "confidence": "high"
+        },
+        "coordination": {
+          "current": 92,
+          "day30": 94,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "reliability": {
+          "current": 82,
+          "day30": 89,
+          "day60": 93,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "journey": {
+          "current": 96,
+          "day30": 97,
+          "day60": 97,
+          "day90": 98,
+          "confidence": "high"
+        },
+        "commercial": {
+          "current": 87,
+          "day30": 91,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "economics": {
+          "current": 13,
+          "day30": 18,
+          "day60": 28,
+          "day90": 42,
+          "confidence": "high"
+        }
+      },
+      "businessOutlook": {
+        "reliability": "illustrative scenario",
+        "customersMin": 0,
+        "customersMax": 8,
+        "mrrMin": 0,
+        "mrrMax": 594,
+        "recurringRevenueOnly": true,
+        "assumptions": [
+          "Website builder repaired and repeatedly proven before reopening.",
+          "150–500 qualified prospects/visitors over 90 days; paid conversion roughly 1–2% (illustrative).",
+          "Supervised delivery capacity roughly 2–4 projects per month.",
+          "Up to six ongoing subscribers at merged $99/month founding rate, if deployed and retained."
+        ],
+        "note": "Illustrative scenario only, based on $99 founding rate; #1498 reports no paying customers yet. Actual paid conversion and margins unverified."
+      },
+      "biggestChange": "A previously silent two-day database outage (2,248 Maya failures) was fixed, with one production Stripe sync observed after the fix; new worker/dashboard improvements are merged but broad recovery and release verification remain outstanding.",
+      "method": "Dec 9: checked canonical main refs, merged/open PRs, raw recent Actions, combined statuses, Stromation state, design skill default branch and cloud log commit, and PR-reported production Stripe receipt. No direct cloud or signed-in customer access. Rescored on demonstrated capability and outcomes, not PR volume; open PR code excluded."
     }
   ]
 }

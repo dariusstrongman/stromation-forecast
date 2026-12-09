@@ -1,29 +1,29 @@
 {
   "schemaVersion": 3,
   "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
-  "date": "2026-12-08",
-  "asOf": "2026-12-08T05:55:28-06:00",
+  "date": "2026-12-09",
+  "asOf": "2026-12-09T05:59:45-06:00",
   "milestones": {
     "v1": {
       "name": "V1 readiness",
       "current": 84,
       "confidence": "medium",
-      "status": "Standalone design checks improved; integrated judge/budget, website acceptance, checkout and release verification still unproven.",
-      "summary": "Dec 8: independently checked businessbuilder main e1dcab0b0e (#1476) and Stromation main 8e10dfebf5 (#385), both unchanged, with no recently updated PRs/issues in either. Stromation CodeBuild success Dec 8 04:29 UTC; businessbuilder main pending zero checks, latest dashboard workflow failed Dec 4 on another commit. The previously inaccessible selfoperate-front-end-skill repo is now readable: #168 reports mechanical and functional layout checks improved across six recipes, with two owner-blocked findings; #169 added a tested one-command build/check/serve/fixloop/install chain. #165 Hydrogen-high judge calibration failed; Dec 8 5:50 CT cloud log reports no unblocked work, NEED 22/23 open and laptop/paid judge dependencies, tests not rerun since code unchanged. None of this establishes integrated production website acceptance. Stromation #386 remains open, requiring a cloud-capable calibrated judge and resolving the $11.71 minimum vs $10 default. No fresh production deployment or customer outcome evidence; Dec 2 flag snapshot remains last previously captured. No accepted 8.5+ full site, checkout reopening, three paid handoffs, five-worker 8.5+ exam, full SaaS/custom-agent delivery, autonomous recovery or measured economic/founder evidence. No readiness score increase warranted."
+      "status": "Dashboard improvements offset by release/reliability gaps; website acceptance still unproven.",
+      "summary": "Dec 9: businessbuilder main 4e03a326 (#1513), Stromation main 8e10dfeb unchanged with green CodeBuild, design skill skill-main 4d4c385 (05:50 CT log: no unblocked work). New evidence: RDS credential rotation Dec 6 caused two days of silent failures (2,248 Maya failures, Alex/Jordan affected; #1477/#1483). Restart-on-rejection fix merged and reported deployed Dec 8; #1517 reports read-only production Jordan Stripe sync recovered at 20:05:59 UTC Dec 8 (one new record), not proof of fleet-wide recovery or next rotation. Heartbeat alarms merged, application and ongoing coverage unverified. #1478 worker site autofill binding, #1482 grounded opt-in auto-replies, #1487 delivery evidence, #1490 bills inbox, #1491 opt-in auto-post and #1494 waiting-person counts merged with targeted tests; new worker outcomes and flags not independently verified. #1496 reports three connector flags flipped on production, exact deployed revision/full journeys not independently verified. Dashboard fixes through #1513 merged, #1512 reports 157 targeted tests; #1511 reports first-load budget failure. Release status empty on main, latest Actions dashboard run failed Dec 4 on other SHA; #1496/#1499/#1506 fix staging/rollout/image failures but no latest complete release proof. Skill #170–175 adds guarded batch judging and capture settling, standalone only; Stromation #386 still open ($11.71 minimum vs $10, cloud judge unavailable). No accepted complete premium site, three paid handoffs, full SaaS/custom-agent delivery or measured margins/founder workload. Score limited by actual outage despite merged fixes."
     },
     "v2": {
       "name": "V2 readiness",
-      "current": 88,
+      "current": 87,
       "confidence": "medium",
-      "status": "No new worker or integration outcome evidence; corrected customer delivery remains unverified.",
-      "summary": "Dec 8: independently checked businessbuilder main e1dcab0b0e (#1476) and Stromation main 8e10dfebf5 (#385), both unchanged, with no recently updated PRs/issues in either. Stromation CodeBuild success Dec 8 04:29 UTC; businessbuilder main pending zero checks, latest dashboard workflow failed Dec 4 on another commit. The previously inaccessible selfoperate-front-end-skill repo is now readable: #168 reports mechanical and functional layout checks improved across six recipes, with two owner-blocked findings; #169 added a tested one-command build/check/serve/fixloop/install chain. #165 Hydrogen-high judge calibration failed; Dec 8 5:50 CT cloud log reports no unblocked work, NEED 22/23 open and laptop/paid judge dependencies, tests not rerun since code unchanged. None of this establishes integrated production website acceptance. Stromation #386 remains open, requiring a cloud-capable calibrated judge and resolving the $11.71 minimum vs $10 default. No fresh production deployment or customer outcome evidence; Dec 2 flag snapshot remains last previously captured. No accepted 8.5+ full site, checkout reopening, three paid handoffs, five-worker 8.5+ exam, full SaaS/custom-agent delivery, autonomous recovery or measured economic/founder evidence. No readiness score increase warranted."
+      "status": "Worker capability improved in code, but two-day multi-worker outage and incomplete production recovery reduce confidence.",
+      "summary": "Dec 9: businessbuilder main 4e03a326 (#1513), Stromation main 8e10dfeb unchanged with green CodeBuild, design skill skill-main 4d4c385 (05:50 CT log: no unblocked work). New evidence: RDS credential rotation Dec 6 caused two days of silent failures (2,248 Maya failures, Alex/Jordan affected; #1477/#1483). Restart-on-rejection fix merged and reported deployed Dec 8; #1517 reports read-only production Jordan Stripe sync recovered at 20:05:59 UTC Dec 8 (one new record), not proof of fleet-wide recovery or next rotation. Heartbeat alarms merged, application and ongoing coverage unverified. #1478 worker site autofill binding, #1482 grounded opt-in auto-replies, #1487 delivery evidence, #1490 bills inbox, #1491 opt-in auto-post and #1494 waiting-person counts merged with targeted tests; new worker outcomes and flags not independently verified. #1496 reports three connector flags flipped on production, exact deployed revision/full journeys not independently verified. Dashboard fixes through #1513 merged, #1512 reports 157 targeted tests; #1511 reports first-load budget failure. Release status empty on main, latest Actions dashboard run failed Dec 4 on other SHA; #1496/#1499/#1506 fix staging/rollout/image failures but no latest complete release proof. Skill #170–175 adds guarded batch judging and capture settling, standalone only; Stromation #386 still open ($11.71 minimum vs $10, cloud judge unavailable). No accepted complete premium site, three paid handoffs, full SaaS/custom-agent delivery or measured margins/founder workload. Score limited by actual outage despite merged fixes."
     },
     "v3": {
       "name": "V3 / Full 10/10 vision",
       "current": 68,
       "confidence": "medium",
-      "status": "No new complete SaaS, custom-agent, autonomy or economic proof.",
-      "summary": "Dec 8: independently checked businessbuilder main e1dcab0b0e (#1476) and Stromation main 8e10dfebf5 (#385), both unchanged, with no recently updated PRs/issues in either. Stromation CodeBuild success Dec 8 04:29 UTC; businessbuilder main pending zero checks, latest dashboard workflow failed Dec 4 on another commit. The previously inaccessible selfoperate-front-end-skill repo is now readable: #168 reports mechanical and functional layout checks improved across six recipes, with two owner-blocked findings; #169 added a tested one-command build/check/serve/fixloop/install chain. #165 Hydrogen-high judge calibration failed; Dec 8 5:50 CT cloud log reports no unblocked work, NEED 22/23 open and laptop/paid judge dependencies, tests not rerun since code unchanged. None of this establishes integrated production website acceptance. Stromation #386 remains open, requiring a cloud-capable calibrated judge and resolving the $11.71 minimum vs $10 default. No fresh production deployment or customer outcome evidence; Dec 2 flag snapshot remains last previously captured. No accepted 8.5+ full site, checkout reopening, three paid handoffs, five-worker 8.5+ exam, full SaaS/custom-agent delivery, autonomous recovery or measured economic/founder evidence. No readiness score increase warranted."
+      "status": "New standard-worker code, offset by reliability regression; SaaS, custom-agent and economics unproven.",
+      "summary": "Dec 9: businessbuilder main 4e03a326 (#1513), Stromation main 8e10dfeb unchanged with green CodeBuild, design skill skill-main 4d4c385 (05:50 CT log: no unblocked work). New evidence: RDS credential rotation Dec 6 caused two days of silent failures (2,248 Maya failures, Alex/Jordan affected; #1477/#1483). Restart-on-rejection fix merged and reported deployed Dec 8; #1517 reports read-only production Jordan Stripe sync recovered at 20:05:59 UTC Dec 8 (one new record), not proof of fleet-wide recovery or next rotation. Heartbeat alarms merged, application and ongoing coverage unverified. #1478 worker site autofill binding, #1482 grounded opt-in auto-replies, #1487 delivery evidence, #1490 bills inbox, #1491 opt-in auto-post and #1494 waiting-person counts merged with targeted tests; new worker outcomes and flags not independently verified. #1496 reports three connector flags flipped on production, exact deployed revision/full journeys not independently verified. Dashboard fixes through #1513 merged, #1512 reports 157 targeted tests; #1511 reports first-load budget failure. Release status empty on main, latest Actions dashboard run failed Dec 4 on other SHA; #1496/#1499/#1506 fix staging/rollout/image failures but no latest complete release proof. Skill #170–175 adds guarded batch judging and capture settling, standalone only; Stromation #386 still open ($11.71 minimum vs $10, cloud judge unavailable). No accepted complete premium site, three paid handoffs, full SaaS/custom-agent delivery or measured margins/founder workload. Score limited by actual outage despite merged fixes."
     }
   },
   "autonomyProof": {
@@ -46,13 +46,13 @@
       "key": "understanding",
       "name": "Business understanding & scope selection",
       "group": "V3 capability",
-      "current": 94,
+      "current": 95,
       "day30": 94,
       "day60": 95,
       "day90": 96,
       "confidence": "high",
-      "blocker": "Need validated cross-industry briefs and correct deployed site autofill.",
-      "nextMilestone": "Verify owner-site facts and cross-industry briefs."
+      "blocker": "Need verified live business fact autofill and accurate briefs.",
+      "nextMilestone": "Verify worker autofill against actual business records."
     },
     {
       "key": "website",
@@ -63,8 +63,8 @@
       "day60": 93,
       "day90": 97,
       "confidence": "medium",
-      "blocker": "Need integrated calibrated cloud judge, resolve #386 budget conflict, independent 8.5+/10 full-site acceptance, forms/revisions and reopened checkout.",
-      "nextMilestone": "Unblock cloud judge and budget; integrate and prove full website."
+      "blocker": "Need cloud-compatible calibrated judges, build budget resolution and accepted 8.5+ full site.",
+      "nextMilestone": "Resolve Stromation #386 and prove full site."
     },
     {
       "key": "saas",
@@ -82,13 +82,13 @@
       "key": "workforce",
       "name": "Standard AI workforce capability",
       "group": "V3 capability",
-      "current": 89,
+      "current": 90,
       "day30": 90,
       "day60": 91,
       "day90": 94,
       "confidence": "medium",
-      "blocker": "Need all five consistently 8.5+/10, correct site-backed replies and successful live sends.",
-      "nextMilestone": "Verify corrected Maya autofill, redraft and provider delivery."
+      "blocker": "Need all five consistently 8.5+/10 and provider-backed outcomes for new features.",
+      "nextMilestone": "Verify live opt-in replies, delivery checks and posting."
     },
     {
       "key": "customAgents",
@@ -106,25 +106,25 @@
       "key": "coordination",
       "name": "Autonomous coordination & recovery",
       "group": "V3 capability",
-      "current": 94,
+      "current": 92,
       "day30": 94,
       "day60": 94,
       "day90": 96,
       "confidence": "medium",
-      "blocker": "Need hands-free recovery and checkpoint resume in real delivery.",
-      "nextMilestone": "Prove unattended recovery with bounded retries and checkpoints."
+      "blocker": "Need unattended recovery across affected workers and subsequent credential rotation.",
+      "nextMilestone": "Prove autonomous fleet recovery after rotation."
     },
     {
       "key": "reliability",
       "name": "Reliability, security & ongoing maintenance",
       "group": "V3 capability",
-      "current": 85,
+      "current": 82,
       "day30": 89,
       "day60": 93,
       "day90": 96,
       "confidence": "medium",
-      "blocker": "Need release gates, verified isolation, post-fix reader recovery, membership audit and restore.",
-      "nextMilestone": "Verify production invitation guard and read-only audit; restore release assurance."
+      "blocker": "Need release gates, deployed alarms, repeated credential rotation recovery, isolation and restore.",
+      "nextMilestone": "Verify alarm deployment and complete release/rotation recovery."
     },
     {
       "key": "journey",
@@ -135,8 +135,8 @@
       "day60": 97,
       "day90": 98,
       "confidence": "high",
-      "blocker": "Need successful live customer communications, trial-to-paid and three paid handoffs.",
-      "nextMilestone": "Prove corrected send journey and end-to-end paid customer delivery."
+      "blocker": "Need successful live communications, paid journeys and three owner handoffs.",
+      "nextMilestone": "Prove corrected customer send and paid journey."
     },
     {
       "key": "commercial",
@@ -165,44 +165,47 @@
   ],
   "v1Remaining": [
     "Prove independent 8.5+/10 complete website, forms and revisions; reopen checkout and complete three paid owner handoffs.",
-    "Restore release assurance and verify deployed isolation and unattended recovery."
+    "Restore release assurance; verify deployed isolation and recovery."
   ],
   "v2Remaining": [
-    "Prove five standard workers consistently 8.5+/10 and successful production integrations/customer sends.",
-    "Complete paid fulfillment and recovery."
+    "Prove five standard workers consistently 8.5+/10, successful live integrations and customer sends.",
+    "Verify fleet recovery and complete paid fulfillment."
   ],
-  "biggestChange": "Design-skill evidence is accessible and reveals improved standalone checks, but its cloud loop remains blocked; both product main branches unchanged and production acceptance unproven.",
+  "biggestChange": "A previously silent two-day database outage (2,248 Maya failures) was fixed, with one production Stripe sync observed after the fix; new worker/dashboard improvements are merged but broad recovery and release verification remain outstanding.",
   "improvements": [
-    "Design skill #168: improved six recipe checks, with two owner-blocked findings; #169: one-command wrapper passed 11/11 selftests; standalone work, not product rollout.",
-    "Stromation CodeBuild success Dec 8 04:29 UTC on unchanged 8e10dfebf5."
+    "#1477 credential rejection restart; #1517 reports one successful live Jordan Stripe sync Dec 8.",
+    "#1482/#1487/#1490/#1491 new guarded worker capabilities; #1478 site autofill fix; targeted tests, production outcomes unverified.",
+    "#1512 reports 157 targeted tests passing; dashboard changes merged through #1513.",
+    "Standalone design skill #170–175 guarded judging/capture improvements, no integrated acceptance."
   ],
   "regressions": [
-    "No newly established product regression. Standalone Hydrogen-high judge calibration failed (#165); this is not evidence of a newly degraded production capability. Businessbuilder release gate remains unverified."
+    "Confirmed Dec 6–8 silent multi-worker outage, 2,248 Maya failures (#1483); reliability and coordination scores reduced despite partial observed recovery.",
+    "Main dashboard first-load test exceeds budget (998 KB vs 900 KB, #1511); latest complete release remains unverified."
   ],
   "mergedDeployedVerified": {
     "merged": [
-      "Both canonical main branches unchanged; no recent updated PRs/issues found.",
-      "Design skill #168/#169 merged separately, not proven integrated; Stromation #386 remains open."
+      "businessbuilder main 4e03a326, worker and dashboard fixes; Stromation unchanged 8e10dfeb, #386 open.",
+      "Design skill 4d4c385 skill-main, separate from product integration."
     ],
     "deployed": [
-      "No new direct production evidence; Dec 2 :538/:370 is last previously captured deployment flag snapshot."
+      "#1477 reported deployed Dec 8 13:31 CT in #1517; #1496 reports three connector flags flipped Dec 8. No independent current ECS revision or full flag snapshot."
     ],
     "verified": [
-      "Stromation CodeBuild success Dec 8 04:29 UTC; businessbuilder main pending with zero combined checks.",
-      "Design skill reports mechanical/functional checks and prior green npm 770/770 and browser 20/20; Dec 8 log confirms no new rerun. Failed Hydrogen-high calibration and unblocked work absent.",
-      "No new accepted customer site or successful provider-backed customer journey evidenced."
+      "#1517 reports read-only production Stripe sync success Dec 8 20:05:59 UTC; one result, not complete fleet recovery.",
+      "Stromation CodeBuild green; businessbuilder main zero combined checks/no push Actions runs; #1512 targeted tests only."
     ]
   },
   "promisesOverreach": [
-    "Standalone kit tests are not an independent 8.5+/10 site acceptance or an integrated production rollout.",
-    "Open Stromation #386 has no implementation credit; cloud judges and minimum budget unresolved.",
-    "Estimated research caching or model routing savings are not measured margins; no autonomy denominator or founder-only hours."
+    "New gated worker code is not proof of live workflows or all-five intelligence target.",
+    "Standalone skill fixes do not establish integrated premium website acceptance; #386 open.",
+    "One Stripe recovery does not prove automatic recovery across workers or future credential rotations.",
+    "No measured margins or representative founder autonomy denominator."
   ],
-  "founderWorkloadTrend": "No measured change; founder-only hours and representative routine workflow denominator remain unknown.",
+  "founderWorkloadTrend": "No measured change; founder-only hours and representative workflow denominator remain unknown.",
   "nextActions": [
-    "Resolve #386 cloud judge and budget mismatch; finish and independently prove premium website at 8.5+/10 before reopening orders.",
-    "Verify deployed site autofill, actual customer sends and release/tenant isolation assurance.",
-    "Complete three paid handoffs before broader V3 expansion."
+    "Resolve Stromation #386 cloud judge and budget mismatch; prove full premium website at 8.5+/10 before reopening orders.",
+    "Verify deployed alarms and recovery, latest release gates, live worker integrations and customer sends.",
+    "Complete three paid handoffs before wider V3 expansion."
   ],
   "businessOutlook": {
     "reliability": "illustrative scenario",
@@ -217,13 +220,13 @@
       "Supervised delivery capacity roughly 2–4 projects per month.",
       "Up to six ongoing subscribers at merged $99/month founding rate, if deployed and retained."
     ],
-    "note": "Illustrative scenario only, based on $99 founding rate; production r81 trial flags reported enabled but actual paid conversion, price charged and margins unverified. One-time revenue excluded."
+    "note": "Illustrative scenario only, based on $99 founding rate; #1498 reports no paying customers yet. Actual paid conversion and margins unverified."
   },
   "costReporting": {
     "measuredSpend": "No forecast-initiated spend; no new measured operating savings.",
     "reservedUnconfirmedSpend": "No paid tests, deployments, account creation, access expansion, product edits or cloud changes initiated.",
-    "estimatedFutureCosts": "Actual research/drafting/reader costs, accepted-site margins, autonomous success ratio and founder hours remain unmeasured.",
-    "note": "Dec 8 read-only evidence checks and forecast-only update; no paid tests or deployments initiated."
+    "estimatedFutureCosts": "Integrated website minimum $11.71 versus $10 default remains unresolved; actual margins and founder hours unmeasured.",
+    "note": "Dec 9 read-only evidence checks and forecast-only update."
   },
-  "method": "Dec 8: checked canonical main refs/commit histories, recent PRs/issues, combined statuses and recent Actions; newly accessible skill repo commits, PRs, cloud log and owner-blocker docs; no direct cloud access or fresh deployed/customer evidence. Scores independently retained on capability/proof rubric; standalone work not credited as integrated product capability."
+  "method": "Dec 9: checked canonical main refs, merged/open PRs, raw recent Actions, combined statuses, Stromation state, design skill default branch and cloud log commit, and PR-reported production Stripe receipt. No direct cloud or signed-in customer access. Rescored on demonstrated capability and outcomes, not PR volume; open PR code excluded."
 }
