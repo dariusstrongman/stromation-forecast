@@ -1,29 +1,29 @@
 {
   "schemaVersion": 3,
   "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
-  "date": "2026-12-09",
-  "asOf": "2026-12-09T05:59:45-06:00",
+  "date": "2026-12-10",
+  "asOf": "2026-12-10T06:01:42-06:00",
   "milestones": {
     "v1": {
       "name": "V1 readiness",
-      "current": 84,
+      "current": 83,
       "confidence": "medium",
-      "status": "Dashboard improvements offset by release/reliability gaps; website acceptance still unproven.",
-      "summary": "Dec 9: businessbuilder main 4e03a326 (#1513), Stromation main 8e10dfeb unchanged with green CodeBuild, design skill skill-main 4d4c385 (05:50 CT log: no unblocked work). New evidence: RDS credential rotation Dec 6 caused two days of silent failures (2,248 Maya failures, Alex/Jordan affected; #1477/#1483). Restart-on-rejection fix merged and reported deployed Dec 8; #1517 reports read-only production Jordan Stripe sync recovered at 20:05:59 UTC Dec 8 (one new record), not proof of fleet-wide recovery or next rotation. Heartbeat alarms merged, application and ongoing coverage unverified. #1478 worker site autofill binding, #1482 grounded opt-in auto-replies, #1487 delivery evidence, #1490 bills inbox, #1491 opt-in auto-post and #1494 waiting-person counts merged with targeted tests; new worker outcomes and flags not independently verified. #1496 reports three connector flags flipped on production, exact deployed revision/full journeys not independently verified. Dashboard fixes through #1513 merged, #1512 reports 157 targeted tests; #1511 reports first-load budget failure. Release status empty on main, latest Actions dashboard run failed Dec 4 on other SHA; #1496/#1499/#1506 fix staging/rollout/image failures but no latest complete release proof. Skill #170–175 adds guarded batch judging and capture settling, standalone only; Stromation #386 still open ($11.71 minimum vs $10, cloud judge unavailable). No accepted complete premium site, three paid handoffs, full SaaS/custom-agent delivery or measured margins/founder workload. Score limited by actual outage despite merged fixes."
+      "status": "Approved redesign lost live functionality; carryover guards merged but integrated acceptance and release proof absent.",
+      "summary": "Dec 10: businessbuilder main 646e4106 (#1537), Stromation main 8e10dfeb unchanged with green CodeBuild, design skill skill-main 14e7d692 (05:50 CT cloud log, no unblocked work; earlier standalone 770 unit/20 browser tests green, not rerun). New regression: skill #178 documents approved ATSHack v3 design omitted sign-in, Go Pro, 10-pack checkout and six existing pages; carryover checks #178–180 merged in standalone skill, integrated corrected site unproven. Businessbuilder #1528–1533/#1537–1538 merged owner GitHub replacement/export, safe checkout interception, retained assets, no-charge house build, undo and scoped key path; #1536 reports env-only prod flag flips Dec 9 and staging overlay parity, not independent deployment or successful customer journey proof. #1533 real Chromium fixture intercepted all POSTs but 13 preexisting gate-harness failures remain. #1534–1535 address live r112 pricing omissions/duplicate offers and repeat-draft defects; targeted tests, corrected live sends unverified. No new complete fleet recovery or alarm proof after Dec 6–8 outage; #1517 one prior Jordan sync only. Businessbuilder main no combined status/push runs; last dashboard bug-catcher failed Dec 4, Dec 9 dependency graph run not release proof. #386 still open, $11.71 minimum vs $10 and incompatible cloud judges. No accepted complete premium delivery, paid handoffs, complete SaaS/custom agent delivery or measured economics/founder workload."
     },
     "v2": {
       "name": "V2 readiness",
       "current": 87,
       "confidence": "medium",
-      "status": "Worker capability improved in code, but two-day multi-worker outage and incomplete production recovery reduce confidence.",
-      "summary": "Dec 9: businessbuilder main 4e03a326 (#1513), Stromation main 8e10dfeb unchanged with green CodeBuild, design skill skill-main 4d4c385 (05:50 CT log: no unblocked work). New evidence: RDS credential rotation Dec 6 caused two days of silent failures (2,248 Maya failures, Alex/Jordan affected; #1477/#1483). Restart-on-rejection fix merged and reported deployed Dec 8; #1517 reports read-only production Jordan Stripe sync recovered at 20:05:59 UTC Dec 8 (one new record), not proof of fleet-wide recovery or next rotation. Heartbeat alarms merged, application and ongoing coverage unverified. #1478 worker site autofill binding, #1482 grounded opt-in auto-replies, #1487 delivery evidence, #1490 bills inbox, #1491 opt-in auto-post and #1494 waiting-person counts merged with targeted tests; new worker outcomes and flags not independently verified. #1496 reports three connector flags flipped on production, exact deployed revision/full journeys not independently verified. Dashboard fixes through #1513 merged, #1512 reports 157 targeted tests; #1511 reports first-load budget failure. Release status empty on main, latest Actions dashboard run failed Dec 4 on other SHA; #1496/#1499/#1506 fix staging/rollout/image failures but no latest complete release proof. Skill #170–175 adds guarded batch judging and capture settling, standalone only; Stromation #386 still open ($11.71 minimum vs $10, cloud judge unavailable). No accepted complete premium site, three paid handoffs, full SaaS/custom-agent delivery or measured margins/founder workload. Score limited by actual outage despite merged fixes."
+      "status": "Owner replacement and safe flow checks improve code; live Maya defects and unproven full recovery offset progress.",
+      "summary": "Dec 10: businessbuilder main 646e4106 (#1537), Stromation main 8e10dfeb unchanged with green CodeBuild, design skill skill-main 14e7d692 (05:50 CT cloud log, no unblocked work; earlier standalone 770 unit/20 browser tests green, not rerun). New regression: skill #178 documents approved ATSHack v3 design omitted sign-in, Go Pro, 10-pack checkout and six existing pages; carryover checks #178–180 merged in standalone skill, integrated corrected site unproven. Businessbuilder #1528–1533/#1537–1538 merged owner GitHub replacement/export, safe checkout interception, retained assets, no-charge house build, undo and scoped key path; #1536 reports env-only prod flag flips Dec 9 and staging overlay parity, not independent deployment or successful customer journey proof. #1533 real Chromium fixture intercepted all POSTs but 13 preexisting gate-harness failures remain. #1534–1535 address live r112 pricing omissions/duplicate offers and repeat-draft defects; targeted tests, corrected live sends unverified. No new complete fleet recovery or alarm proof after Dec 6–8 outage; #1517 one prior Jordan sync only. Businessbuilder main no combined status/push runs; last dashboard bug-catcher failed Dec 4, Dec 9 dependency graph run not release proof. #386 still open, $11.71 minimum vs $10 and incompatible cloud judges. No accepted complete premium delivery, paid handoffs, complete SaaS/custom agent delivery or measured economics/founder workload."
     },
     "v3": {
       "name": "V3 / Full 10/10 vision",
       "current": 68,
       "confidence": "medium",
-      "status": "New standard-worker code, offset by reliability regression; SaaS, custom-agent and economics unproven.",
-      "summary": "Dec 9: businessbuilder main 4e03a326 (#1513), Stromation main 8e10dfeb unchanged with green CodeBuild, design skill skill-main 4d4c385 (05:50 CT log: no unblocked work). New evidence: RDS credential rotation Dec 6 caused two days of silent failures (2,248 Maya failures, Alex/Jordan affected; #1477/#1483). Restart-on-rejection fix merged and reported deployed Dec 8; #1517 reports read-only production Jordan Stripe sync recovered at 20:05:59 UTC Dec 8 (one new record), not proof of fleet-wide recovery or next rotation. Heartbeat alarms merged, application and ongoing coverage unverified. #1478 worker site autofill binding, #1482 grounded opt-in auto-replies, #1487 delivery evidence, #1490 bills inbox, #1491 opt-in auto-post and #1494 waiting-person counts merged with targeted tests; new worker outcomes and flags not independently verified. #1496 reports three connector flags flipped on production, exact deployed revision/full journeys not independently verified. Dashboard fixes through #1513 merged, #1512 reports 157 targeted tests; #1511 reports first-load budget failure. Release status empty on main, latest Actions dashboard run failed Dec 4 on other SHA; #1496/#1499/#1506 fix staging/rollout/image failures but no latest complete release proof. Skill #170–175 adds guarded batch judging and capture settling, standalone only; Stromation #386 still open ($11.71 minimum vs $10, cloud judge unavailable). No accepted complete premium site, three paid handoffs, full SaaS/custom-agent delivery or measured margins/founder workload. Score limited by actual outage despite merged fixes."
+      "status": "Ownership capability improved, offset by confirmed site carryover and workforce gaps; broader SaaS and economics still unproven.",
+      "summary": "Dec 10: businessbuilder main 646e4106 (#1537), Stromation main 8e10dfeb unchanged with green CodeBuild, design skill skill-main 14e7d692 (05:50 CT cloud log, no unblocked work; earlier standalone 770 unit/20 browser tests green, not rerun). New regression: skill #178 documents approved ATSHack v3 design omitted sign-in, Go Pro, 10-pack checkout and six existing pages; carryover checks #178–180 merged in standalone skill, integrated corrected site unproven. Businessbuilder #1528–1533/#1537–1538 merged owner GitHub replacement/export, safe checkout interception, retained assets, no-charge house build, undo and scoped key path; #1536 reports env-only prod flag flips Dec 9 and staging overlay parity, not independent deployment or successful customer journey proof. #1533 real Chromium fixture intercepted all POSTs but 13 preexisting gate-harness failures remain. #1534–1535 address live r112 pricing omissions/duplicate offers and repeat-draft defects; targeted tests, corrected live sends unverified. No new complete fleet recovery or alarm proof after Dec 6–8 outage; #1517 one prior Jordan sync only. Businessbuilder main no combined status/push runs; last dashboard bug-catcher failed Dec 4, Dec 9 dependency graph run not release proof. #386 still open, $11.71 minimum vs $10 and incompatible cloud judges. No accepted complete premium delivery, paid handoffs, complete SaaS/custom agent delivery or measured economics/founder workload."
     }
   },
   "autonomyProof": {
@@ -47,7 +47,7 @@
       "name": "Business understanding & scope selection",
       "group": "V3 capability",
       "current": 95,
-      "day30": 94,
+      "day30": 95,
       "day60": 95,
       "day90": 96,
       "confidence": "high",
@@ -58,13 +58,13 @@
       "key": "website",
       "name": "Premium website delivery",
       "group": "V3 capability",
-      "current": 80,
+      "current": 79,
       "day30": 87,
       "day60": 93,
       "day90": 97,
       "confidence": "medium",
-      "blocker": "Need cloud-compatible calibrated judges, build budget resolution and accepted 8.5+ full site.",
-      "nextMilestone": "Resolve Stromation #386 and prove full site."
+      "blocker": "Need integrated cloud judges, budget resolution and a complete 8.5+ rebuild preserving every live flow.",
+      "nextMilestone": "Prove corrected full-site carryover and quality after resolving #386."
     },
     {
       "key": "saas",
@@ -82,13 +82,13 @@
       "key": "workforce",
       "name": "Standard AI workforce capability",
       "group": "V3 capability",
-      "current": 90,
+      "current": 89,
       "day30": 90,
       "day60": 91,
       "day90": 94,
       "confidence": "medium",
-      "blocker": "Need all five consistently 8.5+/10 and provider-backed outcomes for new features.",
-      "nextMilestone": "Verify live opt-in replies, delivery checks and posting."
+      "blocker": "Need all five consistently 8.5+/10, accurate pricing and successful provider-backed outcomes.",
+      "nextMilestone": "Verify corrected Maya price replies and live sends."
     },
     {
       "key": "customAgents",
@@ -123,8 +123,8 @@
       "day60": 93,
       "day90": 96,
       "confidence": "medium",
-      "blocker": "Need release gates, deployed alarms, repeated credential rotation recovery, isolation and restore.",
-      "nextMilestone": "Verify alarm deployment and complete release/rotation recovery."
+      "blocker": "Need full release gates, recovery/alarms and safe GitHub replacement in production.",
+      "nextMilestone": "Verify deployed alarms, fleet recovery and release gates."
     },
     {
       "key": "journey",
@@ -135,8 +135,8 @@
       "day60": 97,
       "day90": 98,
       "confidence": "high",
-      "blocker": "Need successful live communications, paid journeys and three owner handoffs.",
-      "nextMilestone": "Prove corrected customer send and paid journey."
+      "blocker": "Need end-to-end owner replacement, successful paid journeys and three handoffs.",
+      "nextMilestone": "Prove GitHub replacement, undo and checkout retention on an accepted site."
     },
     {
       "key": "commercial",
@@ -164,48 +164,50 @@
     }
   ],
   "v1Remaining": [
-    "Prove independent 8.5+/10 complete website, forms and revisions; reopen checkout and complete three paid owner handoffs.",
+    "Prove complete independent 8.5+/10 website delivery, retained live flows and revisions; reopen checkout and complete three paid owner handoffs.",
     "Restore release assurance; verify deployed isolation and recovery."
   ],
   "v2Remaining": [
-    "Prove five standard workers consistently 8.5+/10, successful live integrations and customer sends.",
+    "Prove five standard workers consistently 8.5+/10, accurate live communications and integrations.",
     "Verify fleet recovery and complete paid fulfillment."
   ],
-  "biggestChange": "A previously silent two-day database outage (2,248 Maya failures) was fixed, with one production Stripe sync observed after the fix; new worker/dashboard improvements are merged but broad recovery and release verification remain outstanding.",
+  "biggestChange": "An approved ATSHack redesign lost sign-in, checkout controls and six live pages (#178); carryover checks and owner GitHub replacement safeguards merged, but corrected integrated delivery is unproven.",
   "improvements": [
-    "#1477 credential rejection restart; #1517 reports one successful live Jordan Stripe sync Dec 8.",
-    "#1482/#1487/#1490/#1491 new guarded worker capabilities; #1478 site autofill fix; targeted tests, production outcomes unverified.",
-    "#1512 reports 157 targeted tests passing; dashboard changes merged through #1513.",
-    "Standalone design skill #170–175 guarded judging/capture improvements, no integrated acceptance."
+    "#1528–1533/#1537–1538 merged owner replacement, scoped GitHub access, undo, no-charge house builds and safe flow walks; #1536 reports production flag flips, no verified full journey.",
+    "#1534–1535 merged targeted fixes for live Maya pricing and fresh drafts.",
+    "Standalone skill #178–180 adds carryover and launch checks; cloud loop reports 770 unit and 20 browser tests passed previously."
   ],
   "regressions": [
-    "Confirmed Dec 6–8 silent multi-worker outage, 2,248 Maya failures (#1483); reliability and coordination scores reduced despite partial observed recovery.",
-    "Main dashboard first-load test exceeds budget (998 KB vs 900 KB, #1511); latest complete release remains unverified."
+    "Approved ATSHack v3 design omitted sign-in, Go Pro, 10-pack and six live pages (#178); website score reduced.",
+    "Live r112 pricing omitted Pro and duplicated offers (#1534), and stale drafts recurred (#1535); workforce score reduced until live outcomes proven.",
+    "No fleet-wide recovery or latest full release proof; #1533 reports 13 preexisting gate-harness failures."
   ],
   "mergedDeployedVerified": {
     "merged": [
-      "businessbuilder main 4e03a326, worker and dashboard fixes; Stromation unchanged 8e10dfeb, #386 open.",
-      "Design skill 4d4c385 skill-main, separate from product integration."
+      "businessbuilder main 646e4106, owner replacement and Maya fixes; Stromation main 8e10dfeb unchanged, #386 open.",
+      "Standalone design skill main 14e7d692, carryover checks #178–180; not integrated proof."
     ],
     "deployed": [
-      "#1477 reported deployed Dec 8 13:31 CT in #1517; #1496 reports three connector flags flipped Dec 8. No independent current ECS revision or full flag snapshot."
+      "#1536 reports Dec 9 env-only production flag flip for replacement and flow walks; no independent current revision or flag snapshot.",
+      "Live r112 defects reported in #1534; corrected build/send not verified."
     ],
     "verified": [
-      "#1517 reports read-only production Stripe sync success Dec 8 20:05:59 UTC; one result, not complete fleet recovery.",
-      "Stromation CodeBuild green; businessbuilder main zero combined checks/no push Actions runs; #1512 targeted tests only."
+      "#1533 reports real Chromium stop-before-send fixture with zero POSTs, targeted tests only.",
+      "Stromation CodeBuild green; businessbuilder main no combined status or push runs, Dec 4 dashboard workflow failure remains latest relevant run.",
+      "Skill cloud log reports prior 770/770 and 20/20 tests, no new run."
     ]
   },
   "promisesOverreach": [
-    "New gated worker code is not proof of live workflows or all-five intelligence target.",
-    "Standalone skill fixes do not establish integrated premium website acceptance; #386 open.",
-    "One Stripe recovery does not prove automatic recovery across workers or future credential rotations.",
-    "No measured margins or representative founder autonomy denominator."
+    "Merged owner replacement path and reported flag flips are not proof of successful replacement or payment journey.",
+    "Standalone carryover guards do not prove integrated premium delivery; #386 open.",
+    "Targeted Maya fixes are not verified live replies or complete fleet recovery.",
+    "No measured margins or founder workload denominator."
   ],
   "founderWorkloadTrend": "No measured change; founder-only hours and representative workflow denominator remain unknown.",
   "nextActions": [
-    "Resolve Stromation #386 cloud judge and budget mismatch; prove full premium website at 8.5+/10 before reopening orders.",
-    "Verify deployed alarms and recovery, latest release gates, live worker integrations and customer sends.",
-    "Complete three paid handoffs before wider V3 expansion."
+    "Resolve #386 cloud judge and budget blockers; prove a complete 8.5+/10 website preserving live flows before reopening offers.",
+    "Verify corrected Maya sends, deployed alarms, fleet recovery and release gates.",
+    "Prove owner replacement and three paid handoffs before wider V3 expansion."
   ],
   "businessOutlook": {
     "reliability": "illustrative scenario",
@@ -220,13 +222,13 @@
       "Supervised delivery capacity roughly 2–4 projects per month.",
       "Up to six ongoing subscribers at merged $99/month founding rate, if deployed and retained."
     ],
-    "note": "Illustrative scenario only, based on $99 founding rate; #1498 reports no paying customers yet. Actual paid conversion and margins unverified."
+    "note": "Illustrative scenario only, based on $99 founding rate; no new verified paying-customer or margin evidence."
   },
   "costReporting": {
     "measuredSpend": "No forecast-initiated spend; no new measured operating savings.",
     "reservedUnconfirmedSpend": "No paid tests, deployments, account creation, access expansion, product edits or cloud changes initiated.",
-    "estimatedFutureCosts": "Integrated website minimum $11.71 versus $10 default remains unresolved; actual margins and founder hours unmeasured.",
-    "note": "Dec 9 read-only evidence checks and forecast-only update."
+    "estimatedFutureCosts": "Integrated website minimum $11.71 versus $10 default unresolved; actual margins and founder hours unmeasured.",
+    "note": "Dec 10 read-only evidence checks and forecast-only update."
   },
-  "method": "Dec 9: checked canonical main refs, merged/open PRs, raw recent Actions, combined statuses, Stromation state, design skill default branch and cloud log commit, and PR-reported production Stripe receipt. No direct cloud or signed-in customer access. Rescored on demonstrated capability and outcomes, not PR volume; open PR code excluded."
+  "method": "Dec 10: checked canonical main refs, merged/open PR metadata, raw recent Actions, combined statuses and design skill cloud log; production evidence is PR-reported, no direct signed-in/cloud access. Rescored demonstrated capabilities and live defects rather than PR volume; open PR code excluded. Forecast horizon remains illustrative."
 }

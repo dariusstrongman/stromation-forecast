@@ -8385,6 +8385,138 @@
       },
       "biggestChange": "A previously silent two-day database outage (2,248 Maya failures) was fixed, with one production Stripe sync observed after the fix; new worker/dashboard improvements are merged but broad recovery and release verification remain outstanding.",
       "method": "Dec 9: checked canonical main refs, merged/open PRs, raw recent Actions, combined statuses, Stromation state, design skill default branch and cloud log commit, and PR-reported production Stripe receipt. No direct cloud or signed-in customer access. Rescored on demonstrated capability and outcomes, not PR volume; open PR code excluded."
+    },
+    {
+      "date": "2026-12-10",
+      "asOf": "2026-12-10T06:01:42-06:00",
+      "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
+      "milestones": {
+        "v1": {
+          "name": "V1 readiness",
+          "current": 83,
+          "confidence": "medium",
+          "status": "Approved redesign lost live functionality; carryover guards merged but integrated acceptance and release proof absent.",
+          "summary": "Dec 10: businessbuilder main 646e4106 (#1537), Stromation main 8e10dfeb unchanged with green CodeBuild, design skill skill-main 14e7d692 (05:50 CT cloud log, no unblocked work; earlier standalone 770 unit/20 browser tests green, not rerun). New regression: skill #178 documents approved ATSHack v3 design omitted sign-in, Go Pro, 10-pack checkout and six existing pages; carryover checks #178–180 merged in standalone skill, integrated corrected site unproven. Businessbuilder #1528–1533/#1537–1538 merged owner GitHub replacement/export, safe checkout interception, retained assets, no-charge house build, undo and scoped key path; #1536 reports env-only prod flag flips Dec 9 and staging overlay parity, not independent deployment or successful customer journey proof. #1533 real Chromium fixture intercepted all POSTs but 13 preexisting gate-harness failures remain. #1534–1535 address live r112 pricing omissions/duplicate offers and repeat-draft defects; targeted tests, corrected live sends unverified. No new complete fleet recovery or alarm proof after Dec 6–8 outage; #1517 one prior Jordan sync only. Businessbuilder main no combined status/push runs; last dashboard bug-catcher failed Dec 4, Dec 9 dependency graph run not release proof. #386 still open, $11.71 minimum vs $10 and incompatible cloud judges. No accepted complete premium delivery, paid handoffs, complete SaaS/custom agent delivery or measured economics/founder workload."
+        },
+        "v2": {
+          "name": "V2 readiness",
+          "current": 87,
+          "confidence": "medium",
+          "status": "Owner replacement and safe flow checks improve code; live Maya defects and unproven full recovery offset progress.",
+          "summary": "Dec 10: businessbuilder main 646e4106 (#1537), Stromation main 8e10dfeb unchanged with green CodeBuild, design skill skill-main 14e7d692 (05:50 CT cloud log, no unblocked work; earlier standalone 770 unit/20 browser tests green, not rerun). New regression: skill #178 documents approved ATSHack v3 design omitted sign-in, Go Pro, 10-pack checkout and six existing pages; carryover checks #178–180 merged in standalone skill, integrated corrected site unproven. Businessbuilder #1528–1533/#1537–1538 merged owner GitHub replacement/export, safe checkout interception, retained assets, no-charge house build, undo and scoped key path; #1536 reports env-only prod flag flips Dec 9 and staging overlay parity, not independent deployment or successful customer journey proof. #1533 real Chromium fixture intercepted all POSTs but 13 preexisting gate-harness failures remain. #1534–1535 address live r112 pricing omissions/duplicate offers and repeat-draft defects; targeted tests, corrected live sends unverified. No new complete fleet recovery or alarm proof after Dec 6–8 outage; #1517 one prior Jordan sync only. Businessbuilder main no combined status/push runs; last dashboard bug-catcher failed Dec 4, Dec 9 dependency graph run not release proof. #386 still open, $11.71 minimum vs $10 and incompatible cloud judges. No accepted complete premium delivery, paid handoffs, complete SaaS/custom agent delivery or measured economics/founder workload."
+        },
+        "v3": {
+          "name": "V3 / Full 10/10 vision",
+          "current": 68,
+          "confidence": "medium",
+          "status": "Ownership capability improved, offset by confirmed site carryover and workforce gaps; broader SaaS and economics still unproven.",
+          "summary": "Dec 10: businessbuilder main 646e4106 (#1537), Stromation main 8e10dfeb unchanged with green CodeBuild, design skill skill-main 14e7d692 (05:50 CT cloud log, no unblocked work; earlier standalone 770 unit/20 browser tests green, not rerun). New regression: skill #178 documents approved ATSHack v3 design omitted sign-in, Go Pro, 10-pack checkout and six existing pages; carryover checks #178–180 merged in standalone skill, integrated corrected site unproven. Businessbuilder #1528–1533/#1537–1538 merged owner GitHub replacement/export, safe checkout interception, retained assets, no-charge house build, undo and scoped key path; #1536 reports env-only prod flag flips Dec 9 and staging overlay parity, not independent deployment or successful customer journey proof. #1533 real Chromium fixture intercepted all POSTs but 13 preexisting gate-harness failures remain. #1534–1535 address live r112 pricing omissions/duplicate offers and repeat-draft defects; targeted tests, corrected live sends unverified. No new complete fleet recovery or alarm proof after Dec 6–8 outage; #1517 one prior Jordan sync only. Businessbuilder main no combined status/push runs; last dashboard bug-catcher failed Dec 4, Dec 9 dependency graph run not release proof. #386 still open, $11.71 minimum vs $10 and incompatible cloud judges. No accepted complete premium delivery, paid handoffs, complete SaaS/custom agent delivery or measured economics/founder workload."
+        }
+      },
+      "autonomyProof": {
+        "measurement": "not measured",
+        "numerator": null,
+        "denominator": null,
+        "scope": "Representative supported routine workflows",
+        "observationWindow": null,
+        "note": "Representative success/attempt denominator is still unavailable; do not imply the 95–99% V3 mature target has been measured."
+      },
+      "founderWorkload": {
+        "measurement": "unknown",
+        "hoursPerWeek": null,
+        "targetHoursPerWeek": "1–2",
+        "targetContext": "mature V3 scale",
+        "note": "Darius minutes are not comprehensively separated from operator effort, customer approvals or specialist review."
+      },
+      "dimensions": {
+        "understanding": {
+          "current": 95,
+          "day30": 95,
+          "day60": 95,
+          "day90": 96,
+          "confidence": "high"
+        },
+        "website": {
+          "current": 79,
+          "day30": 87,
+          "day60": 93,
+          "day90": 97,
+          "confidence": "medium"
+        },
+        "saas": {
+          "current": 15,
+          "day30": 18,
+          "day60": 25,
+          "day90": 35,
+          "confidence": "medium"
+        },
+        "workforce": {
+          "current": 89,
+          "day30": 90,
+          "day60": 91,
+          "day90": 94,
+          "confidence": "medium"
+        },
+        "customAgents": {
+          "current": 20,
+          "day30": 24,
+          "day60": 30,
+          "day90": 40,
+          "confidence": "high"
+        },
+        "coordination": {
+          "current": 92,
+          "day30": 94,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "reliability": {
+          "current": 82,
+          "day30": 89,
+          "day60": 93,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "journey": {
+          "current": 96,
+          "day30": 97,
+          "day60": 97,
+          "day90": 98,
+          "confidence": "high"
+        },
+        "commercial": {
+          "current": 87,
+          "day30": 91,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "economics": {
+          "current": 13,
+          "day30": 18,
+          "day60": 28,
+          "day90": 42,
+          "confidence": "high"
+        }
+      },
+      "businessOutlook": {
+        "reliability": "illustrative scenario",
+        "customersMin": 0,
+        "customersMax": 8,
+        "mrrMin": 0,
+        "mrrMax": 594,
+        "recurringRevenueOnly": true,
+        "assumptions": [
+          "Website builder repaired and repeatedly proven before reopening.",
+          "150–500 qualified prospects/visitors over 90 days; paid conversion roughly 1–2% (illustrative).",
+          "Supervised delivery capacity roughly 2–4 projects per month.",
+          "Up to six ongoing subscribers at merged $99/month founding rate, if deployed and retained."
+        ],
+        "note": "Illustrative scenario only, based on $99 founding rate; no new verified paying-customer or margin evidence."
+      },
+      "biggestChange": "An approved ATSHack redesign lost sign-in, checkout controls and six live pages (#178); carryover checks and owner GitHub replacement safeguards merged, but corrected integrated delivery is unproven.",
+      "method": "Dec 10: checked canonical main refs, merged/open PR metadata, raw recent Actions, combined statuses and design skill cloud log; production evidence is PR-reported, no direct signed-in/cloud access. Rescored demonstrated capabilities and live defects rather than PR volume; open PR code excluded. Forecast horizon remains illustrative."
     }
   ]
 }
