@@ -8517,6 +8517,138 @@
       },
       "biggestChange": "An approved ATSHack redesign lost sign-in, checkout controls and six live pages (#178); carryover checks and owner GitHub replacement safeguards merged, but corrected integrated delivery is unproven.",
       "method": "Dec 10: checked canonical main refs, merged/open PR metadata, raw recent Actions, combined statuses and design skill cloud log; production evidence is PR-reported, no direct signed-in/cloud access. Rescored demonstrated capabilities and live defects rather than PR volume; open PR code excluded. Forecast horizon remains illustrative."
+    },
+    {
+      "date": "2026-12-11",
+      "asOf": "2026-12-11T06:04:14-06:00",
+      "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
+      "milestones": {
+        "v1": {
+          "name": "V1 readiness",
+          "current": 82,
+          "confidence": "medium",
+          "status": "Unresolved owner-site/payment safety gate defects; complete premium delivery not proven.",
+          "summary": "Dec 11: canonical businessbuilder main 646e4106 and Stromation main 8e10dfeb unchanged. Businessbuilder main combined status pending/no checks; latest relevant dashboard workflow failed Dec 4. Stromation Dec 11 merge train and CodeBuild green on unchanged main. Standalone design skill #181 merged three gate fixes (served script, real crawl required, control tag matching); skill-main 55a7d23c cloud log 05:50 CT says no unblocked work; prior 770 unit/20 browser tests not rerun. New independent gate findings on already merged owner-site paths: #1547 replaces #1540, reports payment egress and exact kept-flow comparison fixes in Chromium fixtures, but remains open; #1541 house replacement and #1549/#1550/#1552 app carryover are open/flags off, only first four of seven parts represented. #1539 stale-draft duplicate-send safeguards and #1553 deterministic Maya price rows still open after earlier gate attempts failed. These findings narrow confidence in release, owner handoff and worker reliability; no actual new payment or duplicate-send incident established. No independent live revision, fleet recovery, paid handoff, SaaS/custom agent or measured economics evidence. #386 remains open ($11.71 minimum vs $10 budget; cloud judges unavailable). No credit for open fixes or standalone tests as integrated delivery."
+        },
+        "v2": {
+          "name": "V2 readiness",
+          "current": 86,
+          "confidence": "medium",
+          "status": "Additional Maya and owner-flow gate failures remain unresolved; no complete production recovery proof.",
+          "summary": "Dec 11: canonical businessbuilder main 646e4106 and Stromation main 8e10dfeb unchanged. Businessbuilder main combined status pending/no checks; latest relevant dashboard workflow failed Dec 4. Stromation Dec 11 merge train and CodeBuild green on unchanged main. Standalone design skill #181 merged three gate fixes (served script, real crawl required, control tag matching); skill-main 55a7d23c cloud log 05:50 CT says no unblocked work; prior 770 unit/20 browser tests not rerun. New independent gate findings on already merged owner-site paths: #1547 replaces #1540, reports payment egress and exact kept-flow comparison fixes in Chromium fixtures, but remains open; #1541 house replacement and #1549/#1550/#1552 app carryover are open/flags off, only first four of seven parts represented. #1539 stale-draft duplicate-send safeguards and #1553 deterministic Maya price rows still open after earlier gate attempts failed. These findings narrow confidence in release, owner handoff and worker reliability; no actual new payment or duplicate-send incident established. No independent live revision, fleet recovery, paid handoff, SaaS/custom agent or measured economics evidence. #386 remains open ($11.71 minimum vs $10 budget; cloud judges unavailable). No credit for open fixes or standalone tests as integrated delivery."
+        },
+        "v3": {
+          "name": "V3 / Full 10/10 vision",
+          "current": 68,
+          "confidence": "medium",
+          "status": "No demonstrated full-stack capability gain; release, worker and ownership gaps persist.",
+          "summary": "Dec 11: canonical businessbuilder main 646e4106 and Stromation main 8e10dfeb unchanged. Businessbuilder main combined status pending/no checks; latest relevant dashboard workflow failed Dec 4. Stromation Dec 11 merge train and CodeBuild green on unchanged main. Standalone design skill #181 merged three gate fixes (served script, real crawl required, control tag matching); skill-main 55a7d23c cloud log 05:50 CT says no unblocked work; prior 770 unit/20 browser tests not rerun. New independent gate findings on already merged owner-site paths: #1547 replaces #1540, reports payment egress and exact kept-flow comparison fixes in Chromium fixtures, but remains open; #1541 house replacement and #1549/#1550/#1552 app carryover are open/flags off, only first four of seven parts represented. #1539 stale-draft duplicate-send safeguards and #1553 deterministic Maya price rows still open after earlier gate attempts failed. These findings narrow confidence in release, owner handoff and worker reliability; no actual new payment or duplicate-send incident established. No independent live revision, fleet recovery, paid handoff, SaaS/custom agent or measured economics evidence. #386 remains open ($11.71 minimum vs $10 budget; cloud judges unavailable). No credit for open fixes or standalone tests as integrated delivery."
+        }
+      },
+      "autonomyProof": {
+        "measurement": "not measured",
+        "numerator": null,
+        "denominator": null,
+        "scope": "Representative supported routine workflows",
+        "observationWindow": null,
+        "note": "Representative success/attempt denominator is still unavailable; do not imply the 95–99% V3 mature target has been measured."
+      },
+      "founderWorkload": {
+        "measurement": "unknown",
+        "hoursPerWeek": null,
+        "targetHoursPerWeek": "1–2",
+        "targetContext": "mature V3 scale",
+        "note": "Darius minutes are not comprehensively separated from operator effort, customer approvals or specialist review."
+      },
+      "dimensions": {
+        "understanding": {
+          "current": 95,
+          "day30": 95,
+          "day60": 95,
+          "day90": 96,
+          "confidence": "high"
+        },
+        "website": {
+          "current": 79,
+          "day30": 87,
+          "day60": 93,
+          "day90": 97,
+          "confidence": "medium"
+        },
+        "saas": {
+          "current": 15,
+          "day30": 18,
+          "day60": 25,
+          "day90": 35,
+          "confidence": "medium"
+        },
+        "workforce": {
+          "current": 88,
+          "day30": 90,
+          "day60": 91,
+          "day90": 94,
+          "confidence": "medium"
+        },
+        "customAgents": {
+          "current": 20,
+          "day30": 24,
+          "day60": 30,
+          "day90": 40,
+          "confidence": "high"
+        },
+        "coordination": {
+          "current": 92,
+          "day30": 94,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "reliability": {
+          "current": 81,
+          "day30": 89,
+          "day60": 93,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "journey": {
+          "current": 95,
+          "day30": 97,
+          "day60": 97,
+          "day90": 98,
+          "confidence": "high"
+        },
+        "commercial": {
+          "current": 87,
+          "day30": 91,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "economics": {
+          "current": 13,
+          "day30": 18,
+          "day60": 28,
+          "day90": 42,
+          "confidence": "high"
+        }
+      },
+      "businessOutlook": {
+        "reliability": "illustrative scenario",
+        "customersMin": 0,
+        "customersMax": 8,
+        "mrrMin": 0,
+        "mrrMax": 594,
+        "recurringRevenueOnly": true,
+        "assumptions": [
+          "Website builder repaired and repeatedly proven before reopening.",
+          "150–500 qualified prospects/visitors over 90 days; paid conversion roughly 1–2% (illustrative).",
+          "Supervised delivery capacity roughly 2–4 projects per month.",
+          "Up to six ongoing subscribers at merged $99/month founding rate, if deployed and retained."
+        ],
+        "note": "Illustrative scenario only, based on $99 founding rate; no new verified paying-customer or margin evidence."
+      },
+      "biggestChange": "Independent gates exposed additional payment-isolation, retained-functionality and Maya reply defects; proposed product fixes are still open, and both canonical main branches are unchanged.",
+      "method": "Dec 11: independently checked canonical main refs, recent PR metadata, Actions, combined statuses, skill cloud log and #386. New gate findings on merged paths reduce scores; open fixes excluded. Direct cloud/signed-in production evidence unavailable. Forecast horizons retained as illustrative because no new delivery timing evidence."
     }
   ]
 }
