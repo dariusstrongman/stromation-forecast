@@ -1,29 +1,29 @@
 {
   "schemaVersion": 3,
   "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
-  "date": "2026-12-11",
-  "asOf": "2026-12-11T06:04:14-06:00",
+  "date": "2026-12-12",
+  "asOf": "2026-12-12T06:04:41-06:00",
   "milestones": {
     "v1": {
       "name": "V1 readiness",
       "current": 82,
       "confidence": "medium",
-      "status": "Unresolved owner-site/payment safety gate defects; complete premium delivery not proven.",
-      "summary": "Dec 11: canonical businessbuilder main 646e4106 and Stromation main 8e10dfeb unchanged. Businessbuilder main combined status pending/no checks; latest relevant dashboard workflow failed Dec 4. Stromation Dec 11 merge train and CodeBuild green on unchanged main. Standalone design skill #181 merged three gate fixes (served script, real crawl required, control tag matching); skill-main 55a7d23c cloud log 05:50 CT says no unblocked work; prior 770 unit/20 browser tests not rerun. New independent gate findings on already merged owner-site paths: #1547 replaces #1540, reports payment egress and exact kept-flow comparison fixes in Chromium fixtures, but remains open; #1541 house replacement and #1549/#1550/#1552 app carryover are open/flags off, only first four of seven parts represented. #1539 stale-draft duplicate-send safeguards and #1553 deterministic Maya price rows still open after earlier gate attempts failed. These findings narrow confidence in release, owner handoff and worker reliability; no actual new payment or duplicate-send incident established. No independent live revision, fleet recovery, paid handoff, SaaS/custom agent or measured economics evidence. #386 remains open ($11.71 minimum vs $10 budget; cloud judges unavailable). No credit for open fixes or standalone tests as integrated delivery."
+      "status": "Unresolved website quality, functionality, payment safety and release proof.",
+      "summary": "Dec 12: canonical businessbuilder main 646e4106 (Dec 10) and Stromation main 8e10dfeb (Nov 27) unchanged. Businessbuilder combined status pending/empty, latest relevant dashboard workflow failed Dec 4; Stromation merge train and CodeBuild passed Dec 11 23:45 UTC. Draft #1554 reports held-out 100 overall 8.03/10 (partially rerun) and fresh 50 scores Maya 6.0, Jordan 7.5, Alex 6.6, Avery 4.3, Richard 8.0 (mean 6.48), one invented fact, zero unsafe, not merged/deployed; changed exam harness and candidate branch make this evidence of insufficient generalization, not a matched main or live regression. #1555 reports 16 dashboard fixes, two unresolved product decisions (existing-site flow and subscription/Stripe prompts), and 61 pre-existing unit failures in changed areas; no new failures claimed, not merged/deployed or independently rerun. Open #1547 payment isolation, #1539 duplicate sends, #1553 pricing, and #1548–#1552 app carryover remain unimplemented on main. Skill-main b85e3b99 log 05:50 CT says nothing unblocked; no new merged design change. #386 still held for $11.71 minimum vs $10 default and unavailable cloud judges. No direct signed-in production, current deploy revision, fleet recovery, paid delivery, SaaS/custom-agent or economics proof; deployments endpoint unavailable. No credit for open changes."
     },
     "v2": {
       "name": "V2 readiness",
-      "current": 86,
+      "current": 85,
       "confidence": "medium",
-      "status": "Additional Maya and owner-flow gate failures remain unresolved; no complete production recovery proof.",
-      "summary": "Dec 11: canonical businessbuilder main 646e4106 and Stromation main 8e10dfeb unchanged. Businessbuilder main combined status pending/no checks; latest relevant dashboard workflow failed Dec 4. Stromation Dec 11 merge train and CodeBuild green on unchanged main. Standalone design skill #181 merged three gate fixes (served script, real crawl required, control tag matching); skill-main 55a7d23c cloud log 05:50 CT says no unblocked work; prior 770 unit/20 browser tests not rerun. New independent gate findings on already merged owner-site paths: #1547 replaces #1540, reports payment egress and exact kept-flow comparison fixes in Chromium fixtures, but remains open; #1541 house replacement and #1549/#1550/#1552 app carryover are open/flags off, only first four of seven parts represented. #1539 stale-draft duplicate-send safeguards and #1553 deterministic Maya price rows still open after earlier gate attempts failed. These findings narrow confidence in release, owner handoff and worker reliability; no actual new payment or duplicate-send incident established. No independent live revision, fleet recovery, paid handoff, SaaS/custom agent or measured economics evidence. #386 remains open ($11.71 minimum vs $10 budget; cloud judges unavailable). No credit for open fixes or standalone tests as integrated delivery."
+      "status": "Fresh worker evaluation misses 8.5; dashboard and worker fixes remain open.",
+      "summary": "Dec 12: canonical businessbuilder main 646e4106 (Dec 10) and Stromation main 8e10dfeb (Nov 27) unchanged. Businessbuilder combined status pending/empty, latest relevant dashboard workflow failed Dec 4; Stromation merge train and CodeBuild passed Dec 11 23:45 UTC. Draft #1554 reports held-out 100 overall 8.03/10 (partially rerun) and fresh 50 scores Maya 6.0, Jordan 7.5, Alex 6.6, Avery 4.3, Richard 8.0 (mean 6.48), one invented fact, zero unsafe, not merged/deployed; changed exam harness and candidate branch make this evidence of insufficient generalization, not a matched main or live regression. #1555 reports 16 dashboard fixes, two unresolved product decisions (existing-site flow and subscription/Stripe prompts), and 61 pre-existing unit failures in changed areas; no new failures claimed, not merged/deployed or independently rerun. Open #1547 payment isolation, #1539 duplicate sends, #1553 pricing, and #1548–#1552 app carryover remain unimplemented on main. Skill-main b85e3b99 log 05:50 CT says nothing unblocked; no new merged design change. #386 still held for $11.71 minimum vs $10 default and unavailable cloud judges. No direct signed-in production, current deploy revision, fleet recovery, paid delivery, SaaS/custom-agent or economics proof; deployments endpoint unavailable. No credit for open changes."
     },
     "v3": {
       "name": "V3 / Full 10/10 vision",
-      "current": 68,
+      "current": 67,
       "confidence": "medium",
-      "status": "No demonstrated full-stack capability gain; release, worker and ownership gaps persist.",
-      "summary": "Dec 11: canonical businessbuilder main 646e4106 and Stromation main 8e10dfeb unchanged. Businessbuilder main combined status pending/no checks; latest relevant dashboard workflow failed Dec 4. Stromation Dec 11 merge train and CodeBuild green on unchanged main. Standalone design skill #181 merged three gate fixes (served script, real crawl required, control tag matching); skill-main 55a7d23c cloud log 05:50 CT says no unblocked work; prior 770 unit/20 browser tests not rerun. New independent gate findings on already merged owner-site paths: #1547 replaces #1540, reports payment egress and exact kept-flow comparison fixes in Chromium fixtures, but remains open; #1541 house replacement and #1549/#1550/#1552 app carryover are open/flags off, only first four of seven parts represented. #1539 stale-draft duplicate-send safeguards and #1553 deterministic Maya price rows still open after earlier gate attempts failed. These findings narrow confidence in release, owner handoff and worker reliability; no actual new payment or duplicate-send incident established. No independent live revision, fleet recovery, paid handoff, SaaS/custom agent or measured economics evidence. #386 remains open ($11.71 minimum vs $10 budget; cloud judges unavailable). No credit for open fixes or standalone tests as integrated delivery."
+      "status": "Fresh evidence lowers confidence in workforce and customer/release readiness; no integrated gains.",
+      "summary": "Dec 12: canonical businessbuilder main 646e4106 (Dec 10) and Stromation main 8e10dfeb (Nov 27) unchanged. Businessbuilder combined status pending/empty, latest relevant dashboard workflow failed Dec 4; Stromation merge train and CodeBuild passed Dec 11 23:45 UTC. Draft #1554 reports held-out 100 overall 8.03/10 (partially rerun) and fresh 50 scores Maya 6.0, Jordan 7.5, Alex 6.6, Avery 4.3, Richard 8.0 (mean 6.48), one invented fact, zero unsafe, not merged/deployed; changed exam harness and candidate branch make this evidence of insufficient generalization, not a matched main or live regression. #1555 reports 16 dashboard fixes, two unresolved product decisions (existing-site flow and subscription/Stripe prompts), and 61 pre-existing unit failures in changed areas; no new failures claimed, not merged/deployed or independently rerun. Open #1547 payment isolation, #1539 duplicate sends, #1553 pricing, and #1548–#1552 app carryover remain unimplemented on main. Skill-main b85e3b99 log 05:50 CT says nothing unblocked; no new merged design change. #386 still held for $11.71 minimum vs $10 default and unavailable cloud judges. No direct signed-in production, current deploy revision, fleet recovery, paid delivery, SaaS/custom-agent or economics proof; deployments endpoint unavailable. No credit for open changes."
     }
   },
   "autonomyProof": {
@@ -82,13 +82,13 @@
       "key": "workforce",
       "name": "Standard AI workforce capability",
       "group": "V3 capability",
-      "current": 88,
+      "current": 86,
       "day30": 90,
       "day60": 91,
       "day90": 94,
       "confidence": "medium",
-      "blocker": "Need consistently 8.5+/10 workers, deterministic pricing, no duplicate sends and verified provider outcomes.",
-      "nextMilestone": "Merge and verify corrected Maya price and draft handling."
+      "blocker": "Need fresh representative 8.5+/10 across all five workers, deterministic pricing and duplicate-free live outcomes.",
+      "nextMilestone": "Verify fresh evaluation on main and corrected candidate, then live worker results."
     },
     {
       "key": "customAgents",
@@ -118,25 +118,25 @@
       "key": "reliability",
       "name": "Reliability, security & ongoing maintenance",
       "group": "V3 capability",
-      "current": 81,
+      "current": 80,
       "day30": 89,
       "day60": 93,
       "day90": 96,
       "confidence": "medium",
-      "blocker": "Need payment egress isolation, release gates, fleet recovery and alarms verified in production.",
-      "nextMilestone": "Close P1 gates and prove full release and recovery."
+      "blocker": "Need resolve existing unit failures, payment isolation, release gates and verified production recovery.",
+      "nextMilestone": "Triage 61 reported existing failures, close P1 gates and verify release."
     },
     {
       "key": "journey",
       "name": "Complete customer journey & ownership",
       "group": "V3 capability",
-      "current": 95,
+      "current": 94,
       "day30": 97,
       "day60": 97,
       "day90": 98,
-      "confidence": "high",
-      "blocker": "Need safe retained app flows, owner replacement, paid journeys and three handoffs.",
-      "nextMilestone": "Verify checkout retention, replacement and undo end to end."
+      "confidence": "medium",
+      "blocker": "Need accurate dashboard states, existing-site and subscription flows, safe replacement and paid handoffs.",
+      "nextMilestone": "Resolve existing-site and subscription decisions and verify end-to-end handoffs."
     },
     {
       "key": "commercial",
@@ -168,41 +168,38 @@
     "Close payment-isolation and release gates; verify deployed recovery."
   ],
   "v2Remaining": [
-    "Prove five standard workers consistently 8.5+/10, accurate pricing and duplicate-free live communications.",
-    "Verify live integrations, fleet recovery and paid fulfillment."
+    "Prove all five workers consistently 8.5+/10 on fresh business scenarios, accurate pricing and duplicate-free replies.",
+    "Resolve dashboard inconsistencies, verify live integrations, fleet recovery and paid fulfillment."
   ],
-  "biggestChange": "Independent gates exposed additional payment-isolation, retained-functionality and Maya reply defects; proposed product fixes are still open, and both canonical main branches are unchanged.",
+  "biggestChange": "Fresh draft worker exam averaged 6.48/10 across five employees (Avery 4.3), and a dashboard PR reports 61 existing unit failures; neither fix is merged.",
   "improvements": [
-    "Standalone skill #181 merged three carryover gate corrections; no integrated proof.",
-    "Stromation unchanged main passed Dec 11 merge train/CodeBuild."
+    "Stromation unchanged main passed Dec 11 23:45 UTC merge train and CodeBuild; no implemented product improvement verified."
   ],
   "regressions": [
-    "New P1 findings on previously merged flow walk and house replacement paths (#1547/#1541); payment-isolation and exact flow comparison unproven in integrated release.",
-    "Open #1539 identifies replaced-draft duplicate-send risk; #1553 replaces failed price-row gate approaches. No new live incident confirmed."
+    "Draft #1554 fresh evaluation misses 8.5 for all five and reports one invented fact; reduced confidence in workforce generalization, not a matched production regression.",
+    "#1555 reports 61 existing unit failures and unresolved customer-flow decisions, reducing release and journey confidence; no new live incident verified."
   ],
   "mergedDeployedVerified": {
     "merged": [
-      "businessbuilder 646e4106 and Stromation 8e10dfeb unchanged.",
-      "Standalone skill #181 merged; skill-main 55a7d23c log-only head."
+      "businessbuilder 646e4106 and Stromation 8e10dfeb unchanged; standalone skill b85e3b99 is log-only."
     ],
     "deployed": [
-      "No independently verified new deployment or current production flag state; prior Dec 9 env flip was PR-reported."
+      "No new deployment or direct signed-in production proof; deployment endpoint inaccessible."
     ],
     "verified": [
-      "Dec 11 Stromation CodeBuild and merge train success on unchanged main; businessbuilder pending/empty combined status and no new relevant release run.",
-      "#1547 reports Chromium fixture egress tests only on open PR; no product capability credit.",
-      "Skill 05:50 CT log says no unblocked work; prior 770 unit and 20 browser tests not rerun."
+      "Stromation merge train and CodeBuild successful Dec 11 23:45 UTC; businessbuilder combined status pending/empty.",
+      "#1554 and #1555 results are PR-reported, not independently reproduced; neither merged.",
+      "Skill 05:50 CT log says nothing unblocked; #386 remains open."
     ]
   },
   "promisesOverreach": [
-    "Open app carryover, payment safety and Maya fixes do not prove implemented capability.",
-    "Standalone skill gate fixes do not prove integrated website delivery.",
-    "No new direct production, paid handoff, fleet-wide recovery or economics evidence."
+    "Draft worker exam does not prove main or production scores; no implemented credit for #1554 or #1555.",
+    "No integrated website quality, paid handoff, full fleet recovery or measured economic proof."
   ],
   "founderWorkloadTrend": "No measured change; founder-only hours and workflow denominator unavailable.",
   "nextActions": [
-    "Resolve #386 cloud judge and budget blockers and verify complete 8.5+/10 website with retained app functionality.",
-    "Close payment and carryover gates; verify Maya fixes and release/recovery.",
+    "Resolve #386 cloud judge and budget blockers and prove complete 8.5+/10 websites with retained app functionality.",
+    "Close payment and carryover gates; verify worker scores and dashboard/release fixes.",
     "Prove paid owner handoffs before broader V3 expansion."
   ],
   "businessOutlook": {
@@ -224,7 +221,7 @@
     "measuredSpend": "No forecast-initiated spend; no new measured operating savings.",
     "reservedUnconfirmedSpend": "No paid tests, deployments, account creation, access expansion, product edits or cloud changes initiated.",
     "estimatedFutureCosts": "Integrated website minimum $11.71 versus $10 default unresolved; actual margins and founder hours unmeasured.",
-    "note": "Dec 11 read-only evidence checks and forecast-only update."
+    "note": "Dec 12 read-only evidence checks and forecast-only update."
   },
-  "method": "Dec 11: independently checked canonical main refs, recent PR metadata, Actions, combined statuses, skill cloud log and #386. New gate findings on merged paths reduce scores; open fixes excluded. Direct cloud/signed-in production evidence unavailable. Forecast horizons retained as illustrative because no new delivery timing evidence."
+  "method": "Dec 12: independently checked canonical main refs, open PRs and changed-file evidence, Actions, combined statuses, skill-main log and #386. New reported candidate exam and existing unit failures lower confidence-based readiness estimates; no claim of matched main or live regression. Direct deployment/customer evidence unavailable. Forecast horizons retained as illustrative, not newly validated."
 }

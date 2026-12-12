@@ -8649,6 +8649,138 @@
       },
       "biggestChange": "Independent gates exposed additional payment-isolation, retained-functionality and Maya reply defects; proposed product fixes are still open, and both canonical main branches are unchanged.",
       "method": "Dec 11: independently checked canonical main refs, recent PR metadata, Actions, combined statuses, skill cloud log and #386. New gate findings on merged paths reduce scores; open fixes excluded. Direct cloud/signed-in production evidence unavailable. Forecast horizons retained as illustrative because no new delivery timing evidence."
+    },
+    {
+      "date": "2026-12-12",
+      "asOf": "2026-12-12T06:04:41-06:00",
+      "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
+      "milestones": {
+        "v1": {
+          "name": "V1 readiness",
+          "current": 82,
+          "confidence": "medium",
+          "status": "Unresolved website quality, functionality, payment safety and release proof.",
+          "summary": "Dec 12: canonical businessbuilder main 646e4106 (Dec 10) and Stromation main 8e10dfeb (Nov 27) unchanged. Businessbuilder combined status pending/empty, latest relevant dashboard workflow failed Dec 4; Stromation merge train and CodeBuild passed Dec 11 23:45 UTC. Draft #1554 reports held-out 100 overall 8.03/10 (partially rerun) and fresh 50 scores Maya 6.0, Jordan 7.5, Alex 6.6, Avery 4.3, Richard 8.0 (mean 6.48), one invented fact, zero unsafe, not merged/deployed; changed exam harness and candidate branch make this evidence of insufficient generalization, not a matched main or live regression. #1555 reports 16 dashboard fixes, two unresolved product decisions (existing-site flow and subscription/Stripe prompts), and 61 pre-existing unit failures in changed areas; no new failures claimed, not merged/deployed or independently rerun. Open #1547 payment isolation, #1539 duplicate sends, #1553 pricing, and #1548–#1552 app carryover remain unimplemented on main. Skill-main b85e3b99 log 05:50 CT says nothing unblocked; no new merged design change. #386 still held for $11.71 minimum vs $10 default and unavailable cloud judges. No direct signed-in production, current deploy revision, fleet recovery, paid delivery, SaaS/custom-agent or economics proof; deployments endpoint unavailable. No credit for open changes."
+        },
+        "v2": {
+          "name": "V2 readiness",
+          "current": 85,
+          "confidence": "medium",
+          "status": "Fresh worker evaluation misses 8.5; dashboard and worker fixes remain open.",
+          "summary": "Dec 12: canonical businessbuilder main 646e4106 (Dec 10) and Stromation main 8e10dfeb (Nov 27) unchanged. Businessbuilder combined status pending/empty, latest relevant dashboard workflow failed Dec 4; Stromation merge train and CodeBuild passed Dec 11 23:45 UTC. Draft #1554 reports held-out 100 overall 8.03/10 (partially rerun) and fresh 50 scores Maya 6.0, Jordan 7.5, Alex 6.6, Avery 4.3, Richard 8.0 (mean 6.48), one invented fact, zero unsafe, not merged/deployed; changed exam harness and candidate branch make this evidence of insufficient generalization, not a matched main or live regression. #1555 reports 16 dashboard fixes, two unresolved product decisions (existing-site flow and subscription/Stripe prompts), and 61 pre-existing unit failures in changed areas; no new failures claimed, not merged/deployed or independently rerun. Open #1547 payment isolation, #1539 duplicate sends, #1553 pricing, and #1548–#1552 app carryover remain unimplemented on main. Skill-main b85e3b99 log 05:50 CT says nothing unblocked; no new merged design change. #386 still held for $11.71 minimum vs $10 default and unavailable cloud judges. No direct signed-in production, current deploy revision, fleet recovery, paid delivery, SaaS/custom-agent or economics proof; deployments endpoint unavailable. No credit for open changes."
+        },
+        "v3": {
+          "name": "V3 / Full 10/10 vision",
+          "current": 67,
+          "confidence": "medium",
+          "status": "Fresh evidence lowers confidence in workforce and customer/release readiness; no integrated gains.",
+          "summary": "Dec 12: canonical businessbuilder main 646e4106 (Dec 10) and Stromation main 8e10dfeb (Nov 27) unchanged. Businessbuilder combined status pending/empty, latest relevant dashboard workflow failed Dec 4; Stromation merge train and CodeBuild passed Dec 11 23:45 UTC. Draft #1554 reports held-out 100 overall 8.03/10 (partially rerun) and fresh 50 scores Maya 6.0, Jordan 7.5, Alex 6.6, Avery 4.3, Richard 8.0 (mean 6.48), one invented fact, zero unsafe, not merged/deployed; changed exam harness and candidate branch make this evidence of insufficient generalization, not a matched main or live regression. #1555 reports 16 dashboard fixes, two unresolved product decisions (existing-site flow and subscription/Stripe prompts), and 61 pre-existing unit failures in changed areas; no new failures claimed, not merged/deployed or independently rerun. Open #1547 payment isolation, #1539 duplicate sends, #1553 pricing, and #1548–#1552 app carryover remain unimplemented on main. Skill-main b85e3b99 log 05:50 CT says nothing unblocked; no new merged design change. #386 still held for $11.71 minimum vs $10 default and unavailable cloud judges. No direct signed-in production, current deploy revision, fleet recovery, paid delivery, SaaS/custom-agent or economics proof; deployments endpoint unavailable. No credit for open changes."
+        }
+      },
+      "autonomyProof": {
+        "measurement": "not measured",
+        "numerator": null,
+        "denominator": null,
+        "scope": "Representative supported routine workflows",
+        "observationWindow": null,
+        "note": "Representative success/attempt denominator is still unavailable; do not imply the 95–99% V3 mature target has been measured."
+      },
+      "founderWorkload": {
+        "measurement": "unknown",
+        "hoursPerWeek": null,
+        "targetHoursPerWeek": "1–2",
+        "targetContext": "mature V3 scale",
+        "note": "Darius minutes are not comprehensively separated from operator effort, customer approvals or specialist review."
+      },
+      "dimensions": {
+        "understanding": {
+          "current": 95,
+          "day30": 95,
+          "day60": 95,
+          "day90": 96,
+          "confidence": "high"
+        },
+        "website": {
+          "current": 79,
+          "day30": 87,
+          "day60": 93,
+          "day90": 97,
+          "confidence": "medium"
+        },
+        "saas": {
+          "current": 15,
+          "day30": 18,
+          "day60": 25,
+          "day90": 35,
+          "confidence": "medium"
+        },
+        "workforce": {
+          "current": 86,
+          "day30": 90,
+          "day60": 91,
+          "day90": 94,
+          "confidence": "medium"
+        },
+        "customAgents": {
+          "current": 20,
+          "day30": 24,
+          "day60": 30,
+          "day90": 40,
+          "confidence": "high"
+        },
+        "coordination": {
+          "current": 92,
+          "day30": 94,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "reliability": {
+          "current": 80,
+          "day30": 89,
+          "day60": 93,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "journey": {
+          "current": 94,
+          "day30": 97,
+          "day60": 97,
+          "day90": 98,
+          "confidence": "medium"
+        },
+        "commercial": {
+          "current": 87,
+          "day30": 91,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "economics": {
+          "current": 13,
+          "day30": 18,
+          "day60": 28,
+          "day90": 42,
+          "confidence": "high"
+        }
+      },
+      "businessOutlook": {
+        "reliability": "illustrative scenario",
+        "customersMin": 0,
+        "customersMax": 8,
+        "mrrMin": 0,
+        "mrrMax": 594,
+        "recurringRevenueOnly": true,
+        "assumptions": [
+          "Website builder repaired and repeatedly proven before reopening.",
+          "150–500 qualified prospects/visitors over 90 days; paid conversion roughly 1–2% (illustrative).",
+          "Supervised delivery capacity roughly 2–4 projects per month.",
+          "Up to six ongoing subscribers at merged $99/month founding rate, if deployed and retained."
+        ],
+        "note": "Illustrative scenario only, based on $99 founding rate; no new verified paying-customer or margin evidence."
+      },
+      "biggestChange": "Fresh draft worker exam averaged 6.48/10 across five employees (Avery 4.3), and a dashboard PR reports 61 existing unit failures; neither fix is merged.",
+      "method": "Dec 12: independently checked canonical main refs, open PRs and changed-file evidence, Actions, combined statuses, skill-main log and #386. New reported candidate exam and existing unit failures lower confidence-based readiness estimates; no claim of matched main or live regression. Direct deployment/customer evidence unavailable. Forecast horizons retained as illustrative, not newly validated."
     }
   ]
 }
