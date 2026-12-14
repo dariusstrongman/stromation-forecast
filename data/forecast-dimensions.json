@@ -1,29 +1,29 @@
 {
   "schemaVersion": 3,
   "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
-  "date": "2026-12-13",
-  "asOf": "2026-12-13T06:03:47-06:00",
+  "date": "2026-12-14",
+  "asOf": "2026-12-14T06:00:51-06:00",
   "milestones": {
     "v1": {
       "name": "V1 readiness",
       "current": 82,
       "confidence": "medium",
-      "status": "Website quality, payment safety, checkout and handoffs remain launch blockers.",
-      "summary": "Dec 13: businessbuilder main 1145976d includes merged #1554–1561 and #1541. #1554 round 3 reports fresh-50 final mean 7.28 (6.3/8.1/7.5/6.2/8.3), new-30 mean 6.94 (8.0/6.8/7.7/4.5/7.7; Avery invented one year), partial held-out 69/100; none reaches 8.5. Practical class fixes merged, Avery live lookup defaults off. #1555 fixes 16 dashboard rows, merge commit says 54 old tests corrected or updated; #1556 fixes subsequent TypeScript build break. #1557–1561 address owner facts, stale-read backfill, holds, counts, mobile, links, and logo/versioning; latest reports targeted typecheck/tests pass and #1559 reports read-only production ATSHack catch-up read, but later logo/palette re-read and complete signed-in journey remain unverified. #1541 merged with replacement flag off. Payment isolation #1547, duplicate send #1539, deterministic pricing #1553 and carryover #1548–1552 still open. Businessbuilder main has no combined statuses or push Actions runs; no full-suite or current deployed revision proof. Stromation main 8e10dfeb unchanged, scheduled merge train green; #386 remains held for $11.71 minimum vs $10 default and cloud judges. Skill ff409052 log-only, nothing unblocked. No new verified SaaS/custom-agent, fleet recovery, paid handoff or economics evidence. Deployment endpoint unavailable; tests and production logs are PR-reported, not rerun."
+      "status": "Premium website, payment safety, checkout and paid handoffs remain unproven.",
+      "summary": "Dec 14: canonical businessbuilder main d41522af includes #1562–1564 merged. #1562 reports production forced re-read succeeded but generated no brand offer; #1563 reports three production reads missing logo/colors, isolated E2B replay finds correct branding, and likely stale separately deployed site-inspector image (digest unconfirmed). Merged HTTP fallback, stale-reader hash logging and owner-choice protection; #1564 reports ATSHack took its new look, but square tile showed shrunk wordmark; merged side-by-side logo offer and square icon logic, owner facts v6. Targeted tests reported with existing failures and typecheck pass; no independent current deployment or full suite proof. Modest customer journey credit for reported real-account brand adoption; release reliability reduced for newly evidenced stale component and missing deploy gate. No new fresh workforce evaluation (prior unseen mean 6.94/10); #1547 payment isolation, #1539 duplicate replies, #1553 pricing and carryover PRs remain open. Businessbuilder head combined statuses empty and no push workflow runs; deployment endpoint not supported. Stromation main 8e10dfeb unchanged, scheduled merge train and CodeBuild success, #386 still held for $11.71 minimum vs $10 and unavailable cloud judges. Skill-main 17e3c7f2 log-only, gates last reported 770/770 unit and 20/20 browser, not rerun, no blockers cleared. No new paid handoff, SaaS, custom agents, fleet recovery or economics proof. Production observations are PR-reported, not independently reproduced."
     },
     "v2": {
       "name": "V2 readiness",
       "current": 86,
       "confidence": "medium",
-      "status": "Merged workforce and owner dashboard improvements; fresh worker quality and live outcomes still below proof bar.",
-      "summary": "Dec 13: businessbuilder main 1145976d includes merged #1554–1561 and #1541. #1554 round 3 reports fresh-50 final mean 7.28 (6.3/8.1/7.5/6.2/8.3), new-30 mean 6.94 (8.0/6.8/7.7/4.5/7.7; Avery invented one year), partial held-out 69/100; none reaches 8.5. Practical class fixes merged, Avery live lookup defaults off. #1555 fixes 16 dashboard rows, merge commit says 54 old tests corrected or updated; #1556 fixes subsequent TypeScript build break. #1557–1561 address owner facts, stale-read backfill, holds, counts, mobile, links, and logo/versioning; latest reports targeted typecheck/tests pass and #1559 reports read-only production ATSHack catch-up read, but later logo/palette re-read and complete signed-in journey remain unverified. #1541 merged with replacement flag off. Payment isolation #1547, duplicate send #1539, deterministic pricing #1553 and carryover #1548–1552 still open. Businessbuilder main has no combined statuses or push Actions runs; no full-suite or current deployed revision proof. Stromation main 8e10dfeb unchanged, scheduled merge train green; #386 remains held for $11.71 minimum vs $10 default and cloud judges. Skill ff409052 log-only, nothing unblocked. No new verified SaaS/custom-agent, fleet recovery, paid handoff or economics evidence. Deployment endpoint unavailable; tests and production logs are PR-reported, not rerun."
+      "status": "Owner branding improved; workforce, integrations and live delivery still need proof.",
+      "summary": "Dec 14: canonical businessbuilder main d41522af includes #1562–1564 merged. #1562 reports production forced re-read succeeded but generated no brand offer; #1563 reports three production reads missing logo/colors, isolated E2B replay finds correct branding, and likely stale separately deployed site-inspector image (digest unconfirmed). Merged HTTP fallback, stale-reader hash logging and owner-choice protection; #1564 reports ATSHack took its new look, but square tile showed shrunk wordmark; merged side-by-side logo offer and square icon logic, owner facts v6. Targeted tests reported with existing failures and typecheck pass; no independent current deployment or full suite proof. Modest customer journey credit for reported real-account brand adoption; release reliability reduced for newly evidenced stale component and missing deploy gate. No new fresh workforce evaluation (prior unseen mean 6.94/10); #1547 payment isolation, #1539 duplicate replies, #1553 pricing and carryover PRs remain open. Businessbuilder head combined statuses empty and no push workflow runs; deployment endpoint not supported. Stromation main 8e10dfeb unchanged, scheduled merge train and CodeBuild success, #386 still held for $11.71 minimum vs $10 and unavailable cloud judges. Skill-main 17e3c7f2 log-only, gates last reported 770/770 unit and 20/20 browser, not rerun, no blockers cleared. No new paid handoff, SaaS, custom agents, fleet recovery or economics proof. Production observations are PR-reported, not independently reproduced."
     },
     "v3": {
       "name": "V3 / Full 10/10 vision",
       "current": 68,
       "confidence": "medium",
-      "status": "Modest merged improvements to facts, workforce and customer flow; core SaaS, custom agents and economics remain unproven.",
-      "summary": "Dec 13: businessbuilder main 1145976d includes merged #1554–1561 and #1541. #1554 round 3 reports fresh-50 final mean 7.28 (6.3/8.1/7.5/6.2/8.3), new-30 mean 6.94 (8.0/6.8/7.7/4.5/7.7; Avery invented one year), partial held-out 69/100; none reaches 8.5. Practical class fixes merged, Avery live lookup defaults off. #1555 fixes 16 dashboard rows, merge commit says 54 old tests corrected or updated; #1556 fixes subsequent TypeScript build break. #1557–1561 address owner facts, stale-read backfill, holds, counts, mobile, links, and logo/versioning; latest reports targeted typecheck/tests pass and #1559 reports read-only production ATSHack catch-up read, but later logo/palette re-read and complete signed-in journey remain unverified. #1541 merged with replacement flag off. Payment isolation #1547, duplicate send #1539, deterministic pricing #1553 and carryover #1548–1552 still open. Businessbuilder main has no combined statuses or push Actions runs; no full-suite or current deployed revision proof. Stromation main 8e10dfeb unchanged, scheduled merge train green; #386 remains held for $11.71 minimum vs $10 default and cloud judges. Skill ff409052 log-only, nothing unblocked. No new verified SaaS/custom-agent, fleet recovery, paid handoff or economics evidence. Deployment endpoint unavailable; tests and production logs are PR-reported, not rerun."
+      "status": "Narrow customer journey improvement offset by stale-reader release reliability concern; major gaps unchanged.",
+      "summary": "Dec 14: canonical businessbuilder main d41522af includes #1562–1564 merged. #1562 reports production forced re-read succeeded but generated no brand offer; #1563 reports three production reads missing logo/colors, isolated E2B replay finds correct branding, and likely stale separately deployed site-inspector image (digest unconfirmed). Merged HTTP fallback, stale-reader hash logging and owner-choice protection; #1564 reports ATSHack took its new look, but square tile showed shrunk wordmark; merged side-by-side logo offer and square icon logic, owner facts v6. Targeted tests reported with existing failures and typecheck pass; no independent current deployment or full suite proof. Modest customer journey credit for reported real-account brand adoption; release reliability reduced for newly evidenced stale component and missing deploy gate. No new fresh workforce evaluation (prior unseen mean 6.94/10); #1547 payment isolation, #1539 duplicate replies, #1553 pricing and carryover PRs remain open. Businessbuilder head combined statuses empty and no push workflow runs; deployment endpoint not supported. Stromation main 8e10dfeb unchanged, scheduled merge train and CodeBuild success, #386 still held for $11.71 minimum vs $10 and unavailable cloud judges. Skill-main 17e3c7f2 log-only, gates last reported 770/770 unit and 20/20 browser, not rerun, no blockers cleared. No new paid handoff, SaaS, custom agents, fleet recovery or economics proof. Production observations are PR-reported, not independently reproduced."
     }
   },
   "autonomyProof": {
@@ -51,8 +51,8 @@
       "day60": 95,
       "day90": 96,
       "confidence": "high",
-      "blocker": "Need verify latest live business fact refresh, logo and accurate briefs across businesses.",
-      "nextMilestone": "Verify version-3 owner fact backfill across real accounts."
+      "blocker": "Need accurate live fact refresh and owner-approved branding across representative businesses.",
+      "nextMilestone": "Verify owner facts v6 and live reader fallback across real accounts."
     },
     {
       "key": "website",
@@ -118,25 +118,25 @@
       "key": "reliability",
       "name": "Reliability, security & ongoing maintenance",
       "group": "V3 capability",
-      "current": 81,
+      "current": 80,
       "day30": 89,
       "day60": 93,
       "day90": 96,
       "confidence": "medium",
-      "blocker": "Need full passing suite, payment isolation, release gates and verified deployed recovery.",
-      "nextMilestone": "Verify full suite after dashboard test repairs and close payment gate."
+      "blocker": "Need synchronized site-inspector deployments, full passing suite, payment isolation and release gates.",
+      "nextMilestone": "Verify site-inspector digest and synchronized release, then full suite and payment gate."
     },
     {
       "key": "journey",
       "name": "Complete customer journey & ownership",
       "group": "V3 capability",
-      "current": 95,
+      "current": 96,
       "day30": 97,
       "day60": 97,
       "day90": 98,
       "confidence": "medium",
-      "blocker": "Need verify live dashboard and safe replacement, resolve existing-site/subscription flows and complete paid handoffs.",
-      "nextMilestone": "Verify latest owner walk on deployed revision, then paid handoffs."
+      "blocker": "Need verify latest live dashboard and square icon fix, safe replacement, subscription and paid handoffs.",
+      "nextMilestone": "Verify complete deployed owner walk and paid handoffs."
     },
     {
       "key": "commercial",
@@ -171,35 +171,33 @@
     "Prove all five workers consistently 8.5+/10 on fresh scenarios, exact pricing and duplicate-free replies.",
     "Verify dashboard, live integrations, fleet recovery and paid fulfillment."
   ],
-  "biggestChange": "Merged worker and dashboard fixes plus five owner-walk rounds improve customer flows, but new unseen worker tests average 6.94/10 and complete production verification is absent.",
+  "biggestChange": "Three merged brand-sync fixes follow repeated production reads missing branding; ATSHack reportedly accepted its new look, but a likely stale site-inspector image exposed a release gap.",
   "improvements": [
-    "#1554–1561 merged; targeted owner-facts, dashboard, stale-hold and navigation fixes with reported regression tests.",
-    "#1541 merged, replacement flag off; no active delivery credit.",
-    "#1559 reports ATSHack production catch-up read; latest logo/version changes still await live proof."
+    "#1562–1564 merged: owner-choice protection, same-site HTTP fallback, stale-reader logging, side-by-side logo offer and square icon handling.",
+    "#1564 reports ATSHack adopted new look; narrow real-account journey evidence, not complete current production proof."
   ],
   "regressions": [
-    "No newly established production regression; #1555 build failure corrected by #1556. New unseen exam still below bar, Avery 4.5 and one invented fact."
+    "#1563 reports three production reads missing branding and likely stale independently released site-inspector image; image digest unconfirmed, existing test failures remain."
   ],
   "mergedDeployedVerified": {
     "merged": [
-      "businessbuilder 1145976d, #1554–1561 and #1541 merged; Stromation 8e10dfeb unchanged; skill ff409052 log-only."
+      "businessbuilder d41522af (#1562–1564); Stromation 8e10dfeb unchanged; skill-main 17e3c7f2 log only."
     ],
     "deployed": [
-      "PR #1559 reports live ATSHack catch-up read; exact current deployed revision and newest fixes not independently verified."
+      "PR-reported production reads and ATSHack brand adoption; exact deployed revision and site-inspector digest unverified."
     ],
     "verified": [
-      "Targeted checks reported in #1557–1561; #1554 fresh-50 7.28 and unseen-30 6.94 means; no full green suite established.",
-      "Businessbuilder head combined status empty, no push Actions runs; Stromation scheduled merge train green; #386 open."
+      "Targeted PR-reported tests and typecheck; no current full-suite proof. Businessbuilder push Actions absent and combined statuses empty; Stromation scheduled merge train and CodeBuild success."
     ]
   },
   "promisesOverreach": [
-    "Merged fixes and reported targeted tests do not establish full production reliability or 8.5+ workforce quality.",
-    "No integrated premium website, full paid delivery, SaaS/custom agent or measured economic proof."
+    "Reported brand adoption does not prove a complete customer journey or stable releases.",
+    "No integrated 8.5+ premium website, paid fulfillment, SaaS/custom-agent or measured economic proof."
   ],
-  "founderWorkloadTrend": "No measured change; founder-only hours and workflow denominator unavailable.",
+  "founderWorkloadTrend": "No measured change; founder-only hours and supported routine workflow denominator unavailable.",
   "nextActions": [
     "Resolve #386 cloud judges and budget; prove complete 8.5+/10 website with retained functionality.",
-    "Close payment and carryover gates; verify owner-walk and worker fixes in production.",
+    "Verify site-inspector release synchronization, close payment and carryover gates and verify owner and workforce outcomes.",
     "Prove paid owner handoffs before broader V3 expansion."
   ],
   "businessOutlook": {
@@ -221,7 +219,7 @@
     "measuredSpend": "No forecast-initiated spend; no new measured operating savings.",
     "reservedUnconfirmedSpend": "No paid tests, deployments, account creation, access expansion, product edits or cloud changes initiated.",
     "estimatedFutureCosts": "Integrated website minimum $11.71 versus $10 default unresolved; actual margins and founder hours unmeasured.",
-    "note": "Dec 13 read-only evidence checks and forecast-only update."
+    "note": "Dec 14 read-only evidence checks and forecast-only update."
   },
-  "method": "Dec 13: independently reviewed recent canonical commits, PR metadata and reports, Actions/status, #386 and current skill log; modest credit for implemented fixes, no live-quality credit without evidence. Scores are judgment-based; forecast horizons retained as illustrative. No paid tests or deployments initiated."
+  "method": "Dec 14: reviewed canonical main refs, recent PRs and reported production journeys, open gates, Actions/status and skill-main log. Judgment-based independent rescore; narrow journey credit, reliability reduction for newly identified release gap; no live verification or paid tests. Forecast horizons retained as illustrative."
 }
