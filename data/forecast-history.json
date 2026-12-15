@@ -9045,6 +9045,138 @@
       },
       "biggestChange": "Three merged brand-sync fixes follow repeated production reads missing branding; ATSHack reportedly accepted its new look, but a likely stale site-inspector image exposed a release gap.",
       "method": "Dec 14: reviewed canonical main refs, recent PRs and reported production journeys, open gates, Actions/status and skill-main log. Judgment-based independent rescore; narrow journey credit, reliability reduction for newly identified release gap; no live verification or paid tests. Forecast horizons retained as illustrative."
+    },
+    {
+      "date": "2026-12-15",
+      "asOf": "2026-12-15T06:01:30-06:00",
+      "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
+      "milestones": {
+        "v1": {
+          "name": "V1 readiness",
+          "current": 82,
+          "confidence": "medium",
+          "status": "Premium website, payment safety, checkout and paid handoffs remain unproven.",
+          "summary": "Dec 15: independently checked canonical businessbuilder main d41522af (last merge Dec 13) and Stromation main 8e10dfeb (Nov 27), both unchanged; recent PR lists show no newer changes. Payment isolation #1547, duplicate replies #1539, pricing #1553 remain open; #1554 merged but latest reported unseen tests remain 6.94/10 and no fresh full workforce proof. #386 still open with $11.71 minimum vs $10 budget and cloud judges unavailable. Skill-main 8e5a26c1 is a log-only update at 05:50 CT; all remaining items blocked on laptop, judges or founder decisions; last 770/770 unit and 20/20 browser gates not rerun. Businessbuilder push/scheduled workflows and combined statuses empty; Stromation scheduled merge train and CodeBuild report success. Deployment endpoint unavailable; public search returned no evidence of deployment; no independent live verification, paid fulfillment, integrated premium website, full-suite recovery, SaaS/custom-agent, or economic/autonomy measurements. No evidence warrants capability score movement."
+        },
+        "v2": {
+          "name": "V2 readiness",
+          "current": 86,
+          "confidence": "medium",
+          "status": "Workforce, live integrations and paid fulfillment remain unproven.",
+          "summary": "Dec 15: independently checked canonical businessbuilder main d41522af (last merge Dec 13) and Stromation main 8e10dfeb (Nov 27), both unchanged; recent PR lists show no newer changes. Payment isolation #1547, duplicate replies #1539, pricing #1553 remain open; #1554 merged but latest reported unseen tests remain 6.94/10 and no fresh full workforce proof. #386 still open with $11.71 minimum vs $10 budget and cloud judges unavailable. Skill-main 8e5a26c1 is a log-only update at 05:50 CT; all remaining items blocked on laptop, judges or founder decisions; last 770/770 unit and 20/20 browser gates not rerun. Businessbuilder push/scheduled workflows and combined statuses empty; Stromation scheduled merge train and CodeBuild report success. Deployment endpoint unavailable; public search returned no evidence of deployment; no independent live verification, paid fulfillment, integrated premium website, full-suite recovery, SaaS/custom-agent, or economic/autonomy measurements. No evidence warrants capability score movement."
+        },
+        "v3": {
+          "name": "V3 / Full 10/10 vision",
+          "current": 68,
+          "confidence": "medium",
+          "status": "No material capability change; major gaps remain.",
+          "summary": "Dec 15: independently checked canonical businessbuilder main d41522af (last merge Dec 13) and Stromation main 8e10dfeb (Nov 27), both unchanged; recent PR lists show no newer changes. Payment isolation #1547, duplicate replies #1539, pricing #1553 remain open; #1554 merged but latest reported unseen tests remain 6.94/10 and no fresh full workforce proof. #386 still open with $11.71 minimum vs $10 budget and cloud judges unavailable. Skill-main 8e5a26c1 is a log-only update at 05:50 CT; all remaining items blocked on laptop, judges or founder decisions; last 770/770 unit and 20/20 browser gates not rerun. Businessbuilder push/scheduled workflows and combined statuses empty; Stromation scheduled merge train and CodeBuild report success. Deployment endpoint unavailable; public search returned no evidence of deployment; no independent live verification, paid fulfillment, integrated premium website, full-suite recovery, SaaS/custom-agent, or economic/autonomy measurements. No evidence warrants capability score movement."
+        }
+      },
+      "autonomyProof": {
+        "measurement": "not measured",
+        "numerator": null,
+        "denominator": null,
+        "scope": "Representative supported routine workflows",
+        "observationWindow": null,
+        "note": "Representative success/attempt denominator is still unavailable; do not imply the 95–99% V3 mature target has been measured."
+      },
+      "founderWorkload": {
+        "measurement": "unknown",
+        "hoursPerWeek": null,
+        "targetHoursPerWeek": "1–2",
+        "targetContext": "mature V3 scale",
+        "note": "Darius minutes are not comprehensively separated from operator effort, customer approvals or specialist review."
+      },
+      "dimensions": {
+        "understanding": {
+          "current": 96,
+          "day30": 95,
+          "day60": 95,
+          "day90": 96,
+          "confidence": "high"
+        },
+        "website": {
+          "current": 79,
+          "day30": 87,
+          "day60": 93,
+          "day90": 97,
+          "confidence": "medium"
+        },
+        "saas": {
+          "current": 15,
+          "day30": 18,
+          "day60": 25,
+          "day90": 35,
+          "confidence": "medium"
+        },
+        "workforce": {
+          "current": 87,
+          "day30": 90,
+          "day60": 91,
+          "day90": 94,
+          "confidence": "medium"
+        },
+        "customAgents": {
+          "current": 20,
+          "day30": 24,
+          "day60": 30,
+          "day90": 40,
+          "confidence": "high"
+        },
+        "coordination": {
+          "current": 92,
+          "day30": 94,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "reliability": {
+          "current": 80,
+          "day30": 89,
+          "day60": 93,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "journey": {
+          "current": 96,
+          "day30": 97,
+          "day60": 97,
+          "day90": 98,
+          "confidence": "medium"
+        },
+        "commercial": {
+          "current": 87,
+          "day30": 91,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "economics": {
+          "current": 13,
+          "day30": 18,
+          "day60": 28,
+          "day90": 42,
+          "confidence": "high"
+        }
+      },
+      "businessOutlook": {
+        "reliability": "illustrative scenario",
+        "customersMin": 0,
+        "customersMax": 8,
+        "mrrMin": 0,
+        "mrrMax": 594,
+        "recurringRevenueOnly": true,
+        "assumptions": [
+          "Website builder repaired and repeatedly proven before reopening.",
+          "150–500 qualified prospects/visitors over 90 days; paid conversion roughly 1–2% (illustrative).",
+          "Supervised delivery capacity roughly 2–4 projects per month.",
+          "Up to six ongoing subscribers at merged $99/month founding rate, if deployed and retained."
+        ],
+        "note": "Illustrative scenario only; no new verified paying-customer or margin evidence."
+      },
+      "biggestChange": "No material progress: canonical main branches unchanged and the website skill's Dec 15 check records all remaining items blocked.",
+      "method": "Dec 15: reviewed main refs, latest PR lists, key open gates, current skill log, Actions/status and available deployment evidence. Independently retained current scores because no material capability or regression evidence appeared. No paid tests or product/cloud edits; forecast horizons retained as illustrative."
     }
   ]
 }
