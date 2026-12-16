@@ -9177,6 +9177,138 @@
       },
       "biggestChange": "No material progress: canonical main branches unchanged and the website skill's Dec 15 check records all remaining items blocked.",
       "method": "Dec 15: reviewed main refs, latest PR lists, key open gates, current skill log, Actions/status and available deployment evidence. Independently retained current scores because no material capability or regression evidence appeared. No paid tests or product/cloud edits; forecast horizons retained as illustrative."
+    },
+    {
+      "date": "2026-12-16",
+      "asOf": "2026-12-16T05:56:59-06:00",
+      "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
+      "milestones": {
+        "v1": {
+          "name": "V1 readiness",
+          "current": 83,
+          "confidence": "medium",
+          "status": "Build room and reader improved; premium site, checkout and paid handoffs remain unproven.",
+          "summary": "Dec 16: businessbuilder main 7044e433 includes eight merged PRs #1565–1572. #1565 addresses a reported 16.352s owner-site read exceeding the 15s proxy timeout; 45 backend, 4 component tests and E2B reload regression passed. #1568–69/1571 rebuilt owner/build-room UI after the real ATSHack audit found every page under 8.5 (lowest 4.45); sample-data round 4–5 reports lowest 8.15, existing typegen and dashboardRecovery failures; later build-room judge files not accessible. #1572 shares paid-money reader and adds approval timestamp; E2B sample amounts agree at 390/1440. #1566/67 add read-only GA/Search Console OAuth and Alex analytics behind default-off flags; #1570 adds Avery scheduler reason, reports prod policy flip, not independently verified. Narrow merged/test credit for journey, reliability and workforce; no integrated premium site improvement. #1547 payment safety, #1539 duplicate replies, #1553 pricing, #1548–52 carryover remain open. Stromation main 8e10dfeb unchanged, scheduled merge train success; #386 still held for $11.71 minimum versus $10 budget and unavailable cloud judges; skill-main Dec 16 05:50 CT log-only, gates 770/770 and 20/20 not rerun. Businessbuilder combined status and push workflows empty; no independent live deployment, fresh full workforce exam, paid handoffs, SaaS/custom-agent delivery, margins or autonomy/founder measurements."
+        },
+        "v2": {
+          "name": "V2 readiness",
+          "current": 87,
+          "confidence": "medium",
+          "status": "Dashboard and flag-gated analytics improved; live integrations and worker quality remain unproven.",
+          "summary": "Dec 16: businessbuilder main 7044e433 includes eight merged PRs #1565–1572. #1565 addresses a reported 16.352s owner-site read exceeding the 15s proxy timeout; 45 backend, 4 component tests and E2B reload regression passed. #1568–69/1571 rebuilt owner/build-room UI after the real ATSHack audit found every page under 8.5 (lowest 4.45); sample-data round 4–5 reports lowest 8.15, existing typegen and dashboardRecovery failures; later build-room judge files not accessible. #1572 shares paid-money reader and adds approval timestamp; E2B sample amounts agree at 390/1440. #1566/67 add read-only GA/Search Console OAuth and Alex analytics behind default-off flags; #1570 adds Avery scheduler reason, reports prod policy flip, not independently verified. Narrow merged/test credit for journey, reliability and workforce; no integrated premium site improvement. #1547 payment safety, #1539 duplicate replies, #1553 pricing, #1548–52 carryover remain open. Stromation main 8e10dfeb unchanged, scheduled merge train success; #386 still held for $11.71 minimum versus $10 budget and unavailable cloud judges; skill-main Dec 16 05:50 CT log-only, gates 770/770 and 20/20 not rerun. Businessbuilder combined status and push workflows empty; no independent live deployment, fresh full workforce exam, paid handoffs, SaaS/custom-agent delivery, margins or autonomy/founder measurements."
+        },
+        "v3": {
+          "name": "V3 / Full 10/10 vision",
+          "current": 68,
+          "confidence": "medium",
+          "status": "Narrow customer journey, reliability and workforce implementation gains; major V3 gaps remain.",
+          "summary": "Dec 16: businessbuilder main 7044e433 includes eight merged PRs #1565–1572. #1565 addresses a reported 16.352s owner-site read exceeding the 15s proxy timeout; 45 backend, 4 component tests and E2B reload regression passed. #1568–69/1571 rebuilt owner/build-room UI after the real ATSHack audit found every page under 8.5 (lowest 4.45); sample-data round 4–5 reports lowest 8.15, existing typegen and dashboardRecovery failures; later build-room judge files not accessible. #1572 shares paid-money reader and adds approval timestamp; E2B sample amounts agree at 390/1440. #1566/67 add read-only GA/Search Console OAuth and Alex analytics behind default-off flags; #1570 adds Avery scheduler reason, reports prod policy flip, not independently verified. Narrow merged/test credit for journey, reliability and workforce; no integrated premium site improvement. #1547 payment safety, #1539 duplicate replies, #1553 pricing, #1548–52 carryover remain open. Stromation main 8e10dfeb unchanged, scheduled merge train success; #386 still held for $11.71 minimum versus $10 budget and unavailable cloud judges; skill-main Dec 16 05:50 CT log-only, gates 770/770 and 20/20 not rerun. Businessbuilder combined status and push workflows empty; no independent live deployment, fresh full workforce exam, paid handoffs, SaaS/custom-agent delivery, margins or autonomy/founder measurements."
+        }
+      },
+      "autonomyProof": {
+        "measurement": "not measured",
+        "numerator": null,
+        "denominator": null,
+        "scope": "Representative supported routine workflows",
+        "observationWindow": null,
+        "note": "Representative success/attempt denominator is still unavailable; do not imply the 95–99% V3 mature target has been measured."
+      },
+      "founderWorkload": {
+        "measurement": "unknown",
+        "hoursPerWeek": null,
+        "targetHoursPerWeek": "1–2",
+        "targetContext": "mature V3 scale",
+        "note": "Darius minutes are not comprehensively separated from operator effort, customer approvals or specialist review."
+      },
+      "dimensions": {
+        "understanding": {
+          "current": 96,
+          "day30": 95,
+          "day60": 95,
+          "day90": 96,
+          "confidence": "high"
+        },
+        "website": {
+          "current": 79,
+          "day30": 87,
+          "day60": 93,
+          "day90": 97,
+          "confidence": "medium"
+        },
+        "saas": {
+          "current": 15,
+          "day30": 18,
+          "day60": 25,
+          "day90": 35,
+          "confidence": "medium"
+        },
+        "workforce": {
+          "current": 88,
+          "day30": 90,
+          "day60": 91,
+          "day90": 94,
+          "confidence": "medium"
+        },
+        "customAgents": {
+          "current": 20,
+          "day30": 24,
+          "day60": 30,
+          "day90": 40,
+          "confidence": "high"
+        },
+        "coordination": {
+          "current": 92,
+          "day30": 94,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "reliability": {
+          "current": 81,
+          "day30": 89,
+          "day60": 93,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "journey": {
+          "current": 97,
+          "day30": 97,
+          "day60": 97,
+          "day90": 98,
+          "confidence": "medium"
+        },
+        "commercial": {
+          "current": 87,
+          "day30": 91,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "economics": {
+          "current": 13,
+          "day30": 18,
+          "day60": 28,
+          "day90": 42,
+          "confidence": "high"
+        }
+      },
+      "businessOutlook": {
+        "reliability": "illustrative scenario",
+        "customersMin": 0,
+        "customersMax": 8,
+        "mrrMin": 0,
+        "mrrMax": 594,
+        "recurringRevenueOnly": true,
+        "assumptions": [
+          "Website builder repaired and repeatedly proven before reopening.",
+          "150–500 qualified prospects/visitors over 90 days; paid conversion roughly 1–2% (illustrative).",
+          "Supervised delivery capacity roughly 2–4 projects per month.",
+          "Up to six ongoing subscribers at merged $99/month founding rate, if deployed and retained."
+        ],
+        "note": "Illustrative scenario only; no new verified paying-customer or margin evidence."
+      },
+      "biggestChange": "Eight PRs merged, improving owner dashboard/build-room, financial consistency, slow-site reads and flag-gated GA/Search Console analytics; website engine remains blocked.",
+      "method": "Dec 16: independently reviewed main heads, eight merged PRs and targeted test reports, key open gates, skill log, CI and public search (no new deployment proof). Limited merged/test credit only; no paid tests or product/cloud edits. Forecast horizons retained as illustrative."
     }
   ]
 }
