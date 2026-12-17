@@ -1,29 +1,29 @@
 {
   "schemaVersion": 3,
   "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
-  "date": "2026-12-16",
-  "asOf": "2026-12-16T05:56:59-06:00",
+  "date": "2026-12-17",
+  "asOf": "2026-12-17T06:01:11-06:00",
   "milestones": {
     "v1": {
       "name": "V1 readiness",
       "current": 83,
       "confidence": "medium",
-      "status": "Build room and reader improved; premium site, checkout and paid handoffs remain unproven.",
-      "summary": "Dec 16: businessbuilder main 7044e433 includes eight merged PRs #1565–1572. #1565 addresses a reported 16.352s owner-site read exceeding the 15s proxy timeout; 45 backend, 4 component tests and E2B reload regression passed. #1568–69/1571 rebuilt owner/build-room UI after the real ATSHack audit found every page under 8.5 (lowest 4.45); sample-data round 4–5 reports lowest 8.15, existing typegen and dashboardRecovery failures; later build-room judge files not accessible. #1572 shares paid-money reader and adds approval timestamp; E2B sample amounts agree at 390/1440. #1566/67 add read-only GA/Search Console OAuth and Alex analytics behind default-off flags; #1570 adds Avery scheduler reason, reports prod policy flip, not independently verified. Narrow merged/test credit for journey, reliability and workforce; no integrated premium site improvement. #1547 payment safety, #1539 duplicate replies, #1553 pricing, #1548–52 carryover remain open. Stromation main 8e10dfeb unchanged, scheduled merge train success; #386 still held for $11.71 minimum versus $10 budget and unavailable cloud judges; skill-main Dec 16 05:50 CT log-only, gates 770/770 and 20/20 not rerun. Businessbuilder combined status and push workflows empty; no independent live deployment, fresh full workforce exam, paid handoffs, SaaS/custom-agent delivery, margins or autonomy/founder measurements."
+      "status": "Premium builder blocked; owner-flow corrections merged, live acceptance and payment safety outstanding.",
+      "summary": "Dec 17: businessbuilder main 060a07df includes three merged PRs #1573/#1574/#1576. Real owner trapped in rebuild flow and real-account website tab misreported visits and opened an already answered question after reported web :597. #1573 owner-only idempotent cancel/resume, no money/live-site change; independent sample checks at 390/1440 pass exit/cancel/reload/resume, three flaws and inbox approval-after-cancel fixed, other sample done_check failures persist; real-account post-release proof unavailable. #1574 live site first and optional rebuild; sample outside judges lowest improved 4.5 to 7.8 (not 8.5); focused tests/typecheck, not live acceptance. #1576 uses server question progress and GA fallback, exact API-shape test; GA company record pending_authorization despite active provider account, no real visits verified. #1575 modeled faster repeat loads open, no credit. Customer journey reduced one point for confirmed post-release defects despite merged corrections; other milestone scores unchanged on balance, no integrated builder progress. Payment #1547, duplicate #1539, pricing #1553 and carryover #1548–52 still open; no fresh workforce exam. Stromation main 8e10dfeb unchanged, scheduled merge train and CodeBuild success; #386 open $11.71 vs $10 minimum and cloud judges unavailable; skill Dec 17 05:50 CT log-only, previous 770/770 and 20/20 gates not rerun. Businessbuilder push runs and combined statuses empty; deployment endpoint unsupported, public site inaccessible in public lookup. No independent live confirmation of latest fixes, paid handoffs, SaaS/custom-agent delivery, margins, autonomy or founder hours."
     },
     "v2": {
       "name": "V2 readiness",
       "current": 87,
       "confidence": "medium",
-      "status": "Dashboard and flag-gated analytics improved; live integrations and worker quality remain unproven.",
-      "summary": "Dec 16: businessbuilder main 7044e433 includes eight merged PRs #1565–1572. #1565 addresses a reported 16.352s owner-site read exceeding the 15s proxy timeout; 45 backend, 4 component tests and E2B reload regression passed. #1568–69/1571 rebuilt owner/build-room UI after the real ATSHack audit found every page under 8.5 (lowest 4.45); sample-data round 4–5 reports lowest 8.15, existing typegen and dashboardRecovery failures; later build-room judge files not accessible. #1572 shares paid-money reader and adds approval timestamp; E2B sample amounts agree at 390/1440. #1566/67 add read-only GA/Search Console OAuth and Alex analytics behind default-off flags; #1570 adds Avery scheduler reason, reports prod policy flip, not independently verified. Narrow merged/test credit for journey, reliability and workforce; no integrated premium site improvement. #1547 payment safety, #1539 duplicate replies, #1553 pricing, #1548–52 carryover remain open. Stromation main 8e10dfeb unchanged, scheduled merge train success; #386 still held for $11.71 minimum versus $10 budget and unavailable cloud judges; skill-main Dec 16 05:50 CT log-only, gates 770/770 and 20/20 not rerun. Businessbuilder combined status and push workflows empty; no independent live deployment, fresh full workforce exam, paid handoffs, SaaS/custom-agent delivery, margins or autonomy/founder measurements."
+      "status": "Owner-flow corrections merged; workforce and live integration proof outstanding.",
+      "summary": "Dec 17: businessbuilder main 060a07df includes three merged PRs #1573/#1574/#1576. Real owner trapped in rebuild flow and real-account website tab misreported visits and opened an already answered question after reported web :597. #1573 owner-only idempotent cancel/resume, no money/live-site change; independent sample checks at 390/1440 pass exit/cancel/reload/resume, three flaws and inbox approval-after-cancel fixed, other sample done_check failures persist; real-account post-release proof unavailable. #1574 live site first and optional rebuild; sample outside judges lowest improved 4.5 to 7.8 (not 8.5); focused tests/typecheck, not live acceptance. #1576 uses server question progress and GA fallback, exact API-shape test; GA company record pending_authorization despite active provider account, no real visits verified. #1575 modeled faster repeat loads open, no credit. Customer journey reduced one point for confirmed post-release defects despite merged corrections; other milestone scores unchanged on balance, no integrated builder progress. Payment #1547, duplicate #1539, pricing #1553 and carryover #1548–52 still open; no fresh workforce exam. Stromation main 8e10dfeb unchanged, scheduled merge train and CodeBuild success; #386 open $11.71 vs $10 minimum and cloud judges unavailable; skill Dec 17 05:50 CT log-only, previous 770/770 and 20/20 gates not rerun. Businessbuilder push runs and combined statuses empty; deployment endpoint unsupported, public site inaccessible in public lookup. No independent live confirmation of latest fixes, paid handoffs, SaaS/custom-agent delivery, margins, autonomy or founder hours."
     },
     "v3": {
       "name": "V3 / Full 10/10 vision",
       "current": 68,
       "confidence": "medium",
-      "status": "Narrow customer journey, reliability and workforce implementation gains; major V3 gaps remain.",
-      "summary": "Dec 16: businessbuilder main 7044e433 includes eight merged PRs #1565–1572. #1565 addresses a reported 16.352s owner-site read exceeding the 15s proxy timeout; 45 backend, 4 component tests and E2B reload regression passed. #1568–69/1571 rebuilt owner/build-room UI after the real ATSHack audit found every page under 8.5 (lowest 4.45); sample-data round 4–5 reports lowest 8.15, existing typegen and dashboardRecovery failures; later build-room judge files not accessible. #1572 shares paid-money reader and adds approval timestamp; E2B sample amounts agree at 390/1440. #1566/67 add read-only GA/Search Console OAuth and Alex analytics behind default-off flags; #1570 adds Avery scheduler reason, reports prod policy flip, not independently verified. Narrow merged/test credit for journey, reliability and workforce; no integrated premium site improvement. #1547 payment safety, #1539 duplicate replies, #1553 pricing, #1548–52 carryover remain open. Stromation main 8e10dfeb unchanged, scheduled merge train success; #386 still held for $11.71 minimum versus $10 budget and unavailable cloud judges; skill-main Dec 16 05:50 CT log-only, gates 770/770 and 20/20 not rerun. Businessbuilder combined status and push workflows empty; no independent live deployment, fresh full workforce exam, paid handoffs, SaaS/custom-agent delivery, margins or autonomy/founder measurements."
+      "status": "No material change in full vision; real owner-flow defects and fixes, major gaps remain.",
+      "summary": "Dec 17: businessbuilder main 060a07df includes three merged PRs #1573/#1574/#1576. Real owner trapped in rebuild flow and real-account website tab misreported visits and opened an already answered question after reported web :597. #1573 owner-only idempotent cancel/resume, no money/live-site change; independent sample checks at 390/1440 pass exit/cancel/reload/resume, three flaws and inbox approval-after-cancel fixed, other sample done_check failures persist; real-account post-release proof unavailable. #1574 live site first and optional rebuild; sample outside judges lowest improved 4.5 to 7.8 (not 8.5); focused tests/typecheck, not live acceptance. #1576 uses server question progress and GA fallback, exact API-shape test; GA company record pending_authorization despite active provider account, no real visits verified. #1575 modeled faster repeat loads open, no credit. Customer journey reduced one point for confirmed post-release defects despite merged corrections; other milestone scores unchanged on balance, no integrated builder progress. Payment #1547, duplicate #1539, pricing #1553 and carryover #1548–52 still open; no fresh workforce exam. Stromation main 8e10dfeb unchanged, scheduled merge train and CodeBuild success; #386 open $11.71 vs $10 minimum and cloud judges unavailable; skill Dec 17 05:50 CT log-only, previous 770/770 and 20/20 gates not rerun. Businessbuilder push runs and combined statuses empty; deployment endpoint unsupported, public site inaccessible in public lookup. No independent live confirmation of latest fixes, paid handoffs, SaaS/custom-agent delivery, margins, autonomy or founder hours."
     }
   },
   "autonomyProof": {
@@ -87,7 +87,7 @@
       "day60": 91,
       "day90": 94,
       "confidence": "medium",
-      "blocker": "Need all five workers 8.5+/10, exact pricing, duplicate-free replies and live GA/SC analytics.",
+      "blocker": "Need all five workers 8.5+/10, exact pricing, duplicate-free replies and working live integrations including GA company linking.",
       "nextMilestone": "Verify fresh representative evaluation and flag-gated integrations in live customer flows."
     },
     {
@@ -130,13 +130,13 @@
       "key": "journey",
       "name": "Complete customer journey & ownership",
       "group": "V3 capability",
-      "current": 97,
+      "current": 96,
       "day30": 97,
       "day60": 97,
       "day90": 98,
       "confidence": "medium",
-      "blocker": "Need production verification of rebuilt dashboard and approval flow, 8.5+ owner pages and successful paid handoffs.",
-      "nextMilestone": "Verify deployed owner walk and paid handoffs."
+      "blocker": "Need live owner validation of cancel/resume, question progress, dashboard and three paid handoffs.",
+      "nextMilestone": "Verify corrected rebuild and owner dashboard on real accounts."
     },
     {
       "key": "commercial",
@@ -171,34 +171,35 @@
     "Prove all five workers consistently 8.5+/10 on fresh scenarios, exact pricing and duplicate-free replies.",
     "Verify dashboard, GA/SC analytics and other live integrations, fleet recovery and paid fulfillment."
   ],
-  "biggestChange": "Eight PRs merged, improving owner dashboard/build-room, financial consistency, slow-site reads and flag-gated GA/Search Console analytics; website engine remains blocked.",
+  "biggestChange": "Three owner-website fixes merged after real-account rebuild exit and analytics/question-state defects; no live verification of corrections or integrated website-builder progress.",
   "improvements": [
-    "#1565 slow-read queue, reload recovery tested in E2B.",
-    "#1568–69/1571 dashboard and Build room rebuild; #1572 shared money truth and persisted approval timestamp, sample E2B agreement.",
-    "#1566/67 read-only Composio GA/SC and Alex analytics default-off; #1570 Avery diagnostic and reported policy flip."
+    "#1573 merged owner-only cancel/resume and guided-flow exits; independent sample exit/reload/resume checks pass, inbox approval-after-cancel fix tested.",
+    "#1574 merged live site first, optional rebuild and form refinements; sample judge low rises 4.5 to 7.8, still below 8.5.",
+    "#1576 merged honest analytics fallback and server-derived question opening, exact real API shape tested."
   ],
   "regressions": [
-    "Real-account audit found all owner pages below 8.5 before rebuild; sample post-rebuild scores still below threshold and existing test/typegen failures remain; no confirmed new production regression."
+    "Real owner trapped in guided rebuild; after reported web :597 visits and question state still wrong. Latest corrections merged, not independently verified deployed; GA record pending_authorization. Journey reduced 97 to 96."
   ],
   "mergedDeployedVerified": {
     "merged": [
-      "businessbuilder 7044e433, #1565–1572 merged; Stromation 8e10dfeb unchanged; skill log-only."
+      "businessbuilder 060a07df includes #1573/#1574/#1576; Stromation 8e10dfeb unchanged; skill log-only. #1575, #1547, #1539, #1553, #1548–52, #386 open."
     ],
     "deployed": [
-      "PR #1570 reports Avery research policy flipped in prod; other new changes not independently verified live."
+      "#1576 reports real account defects after web :597; no independent evidence latest fixes deployed."
     ],
     "verified": [
-      "PR-reported E2B slow-read and money agreement checks, focused tests, dashboard next build; existing typegen/dashboardRecovery failures. Stromation merge train success; businessbuilder no push workflow or combined status."
+      "#1573 reported independent sample 390/1440 exit/cancel/resume passes and tests; other sample done_check failures remain. #1574 sample judges lowest 7.8 and focused tests/typecheck; #1576 exact API-shape test. Stromation CI success; businessbuilder push and combined statuses empty. No full real-account acceptance."
     ]
   },
   "promisesOverreach": [
-    "No integrated 8.5+ customer website; dashboard redesign is not website-builder proof.",
-    "Flag-gated GA/SC and Alex analytics not live-proven; no paid fulfillment, complete SaaS/custom-agent delivery, margins or measured autonomy."
+    "Owner website UI redesign is not integrated premium website builder proof; sample judges still below 8.5.",
+    "Open #1575 modeled latency improvement is not implemented or live measured.",
+    "Active provider account is not verified linked GA customer data; no paid fulfillment, complete SaaS/custom-agent delivery, margins or measured autonomy."
   ],
   "founderWorkloadTrend": "No measured change; founder-only hours and supported workflow denominator remain unavailable.",
   "nextActions": [
-    "Resolve #386 cloud judges and budget; prove complete 8.5+/10 website with retained functionality.",
-    "Verify deployed owner dashboard, reader, payment and carryover gates.",
+    "Resolve #386 cloud judges and budget with authorization; prove complete 8.5+/10 website preserving live flows.",
+    "Verify deployed rebuild exit/resume, question and analytics states, dashboard, payment and carryover gates.",
     "Prove paid owner handoffs before broader V3 expansion."
   ],
   "businessOutlook": {
@@ -220,7 +221,7 @@
     "measuredSpend": "No forecast-initiated spend; no new measured operating savings.",
     "reservedUnconfirmedSpend": "No paid tests, deployments, account creation, access expansion, product edits or cloud changes initiated.",
     "estimatedFutureCosts": "Integrated website minimum $11.71 versus $10 default unresolved; actual margins and founder hours unmeasured.",
-    "note": "Dec 16 read-only evidence checks and forecast-only update."
+    "note": "Dec 17 read-only evidence checks and forecast-only update; no paid tests or product/cloud changes."
   },
-  "method": "Dec 16: independently reviewed main heads, eight merged PRs and targeted test reports, key open gates, skill log, CI and public search (no new deployment proof). Limited merged/test credit only; no paid tests or product/cloud edits. Forecast horizons retained as illustrative."
+  "method": "Dec 17: reviewed both canonical main refs, three merged PRs and reported independent sample tests, real-account defects, open gates, skill log, CI, deployment endpoint and public lookup. Reduced journey on actual defects despite unverified merged fixes; no material milestone movement. Forecast horizons retained as illustrative."
 }
