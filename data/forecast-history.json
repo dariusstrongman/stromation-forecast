@@ -9441,6 +9441,138 @@
       },
       "biggestChange": "Three owner-website fixes merged after real-account rebuild exit and analytics/question-state defects; no live verification of corrections or integrated website-builder progress.",
       "method": "Dec 17: reviewed both canonical main refs, three merged PRs and reported independent sample tests, real-account defects, open gates, skill log, CI, deployment endpoint and public lookup. Reduced journey on actual defects despite unverified merged fixes; no material milestone movement. Forecast horizons retained as illustrative."
+    },
+    {
+      "date": "2026-12-18",
+      "asOf": "2026-12-18T05:55:30-06:00",
+      "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
+      "milestones": {
+        "v1": {
+          "name": "V1 readiness",
+          "current": 82,
+          "confidence": "medium",
+          "status": "Premium website blocked; real owner and order-flow regressions, fixes awaiting live proof.",
+          "summary": "Dec 18: canonical businessbuilder main cddd6a4f contains seven merged PRs #1577–1583. #1577 confirms live rebuild cancel/resume proxy rejection after prior mocked tests; adds static route gate (68 targeted passes). #1578 separates Maya draft-ready from send-after-owner-approval clocks; #1583 reports three QA sends (~3s drafts, ~100s after approval), not representative production quality. #1579 addresses a delivered $0 pilot audit left pending 82 days, adds auto-close and stuck-order sweep; #1581 reports release :599/:429 found eight old QA orders, four founder emails, four rate-limited, no payments; test-order suppression and backlog dedup merged, release unverified. #1580 repairs missing notifications for ten open real-account decisions; independent done_check on reported prod :600 found unread/state inconsistencies (#1582 merged corrections). #1585 remains open with Maya state, links, counts and clocks still needing independent recheck; #1584 pilot test email suppression open. These are concrete owner/reliability regressions despite narrow merged improvements; no paid-order acceptance. Payment #1547, duplicate #1539, pricing #1553 and carryover #1548–52 open. Stromation main 8e10dfeb unchanged, scheduled merge train success; #386 held for cloud judges and $11.71 minimum vs $10 default; skill 34c6f0ec log only, old 770/770 and 20/20 gates not rerun. Businessbuilder push workflows empty, deployment endpoint unsupported, public homepage inaccessible. No new integrated premium builder, fresh representative workforce exam, verified paid handoffs, SaaS/custom-agent delivery, margins, autonomy denominator or founder-hour proof."
+        },
+        "v2": {
+          "name": "V2 readiness",
+          "current": 86,
+          "confidence": "medium",
+          "status": "Notification and audit recovery implementation improved, but live consistency and founder alert defects remain.",
+          "summary": "Dec 18: canonical businessbuilder main cddd6a4f contains seven merged PRs #1577–1583. #1577 confirms live rebuild cancel/resume proxy rejection after prior mocked tests; adds static route gate (68 targeted passes). #1578 separates Maya draft-ready from send-after-owner-approval clocks; #1583 reports three QA sends (~3s drafts, ~100s after approval), not representative production quality. #1579 addresses a delivered $0 pilot audit left pending 82 days, adds auto-close and stuck-order sweep; #1581 reports release :599/:429 found eight old QA orders, four founder emails, four rate-limited, no payments; test-order suppression and backlog dedup merged, release unverified. #1580 repairs missing notifications for ten open real-account decisions; independent done_check on reported prod :600 found unread/state inconsistencies (#1582 merged corrections). #1585 remains open with Maya state, links, counts and clocks still needing independent recheck; #1584 pilot test email suppression open. These are concrete owner/reliability regressions despite narrow merged improvements; no paid-order acceptance. Payment #1547, duplicate #1539, pricing #1553 and carryover #1548–52 open. Stromation main 8e10dfeb unchanged, scheduled merge train success; #386 held for cloud judges and $11.71 minimum vs $10 default; skill 34c6f0ec log only, old 770/770 and 20/20 gates not rerun. Businessbuilder push workflows empty, deployment endpoint unsupported, public homepage inaccessible. No new integrated premium builder, fresh representative workforce exam, verified paid handoffs, SaaS/custom-agent delivery, margins, autonomy denominator or founder-hour proof."
+        },
+        "v3": {
+          "name": "V3 / Full 10/10 vision",
+          "current": 67,
+          "confidence": "medium",
+          "status": "Confirmed operational and customer-journey gaps; full SaaS, custom agents and economics remain unproven.",
+          "summary": "Dec 18: canonical businessbuilder main cddd6a4f contains seven merged PRs #1577–1583. #1577 confirms live rebuild cancel/resume proxy rejection after prior mocked tests; adds static route gate (68 targeted passes). #1578 separates Maya draft-ready from send-after-owner-approval clocks; #1583 reports three QA sends (~3s drafts, ~100s after approval), not representative production quality. #1579 addresses a delivered $0 pilot audit left pending 82 days, adds auto-close and stuck-order sweep; #1581 reports release :599/:429 found eight old QA orders, four founder emails, four rate-limited, no payments; test-order suppression and backlog dedup merged, release unverified. #1580 repairs missing notifications for ten open real-account decisions; independent done_check on reported prod :600 found unread/state inconsistencies (#1582 merged corrections). #1585 remains open with Maya state, links, counts and clocks still needing independent recheck; #1584 pilot test email suppression open. These are concrete owner/reliability regressions despite narrow merged improvements; no paid-order acceptance. Payment #1547, duplicate #1539, pricing #1553 and carryover #1548–52 open. Stromation main 8e10dfeb unchanged, scheduled merge train success; #386 held for cloud judges and $11.71 minimum vs $10 default; skill 34c6f0ec log only, old 770/770 and 20/20 gates not rerun. Businessbuilder push workflows empty, deployment endpoint unsupported, public homepage inaccessible. No new integrated premium builder, fresh representative workforce exam, verified paid handoffs, SaaS/custom-agent delivery, margins, autonomy denominator or founder-hour proof."
+        }
+      },
+      "autonomyProof": {
+        "measurement": "not measured",
+        "numerator": null,
+        "denominator": null,
+        "scope": "Representative supported routine workflows",
+        "observationWindow": null,
+        "note": "Representative success/attempt denominator is still unavailable; do not imply the 95–99% V3 mature target has been measured."
+      },
+      "founderWorkload": {
+        "measurement": "unknown",
+        "hoursPerWeek": null,
+        "targetHoursPerWeek": "1–2",
+        "targetContext": "mature V3 scale",
+        "note": "Darius minutes are not comprehensively separated from operator effort, customer approvals or specialist review."
+      },
+      "dimensions": {
+        "understanding": {
+          "current": 96,
+          "day30": 95,
+          "day60": 95,
+          "day90": 96,
+          "confidence": "high"
+        },
+        "website": {
+          "current": 79,
+          "day30": 87,
+          "day60": 93,
+          "day90": 97,
+          "confidence": "medium"
+        },
+        "saas": {
+          "current": 15,
+          "day30": 18,
+          "day60": 25,
+          "day90": 35,
+          "confidence": "medium"
+        },
+        "workforce": {
+          "current": 88,
+          "day30": 90,
+          "day60": 91,
+          "day90": 94,
+          "confidence": "medium"
+        },
+        "customAgents": {
+          "current": 20,
+          "day30": 24,
+          "day60": 30,
+          "day90": 40,
+          "confidence": "high"
+        },
+        "coordination": {
+          "current": 91,
+          "day30": 94,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "reliability": {
+          "current": 80,
+          "day30": 89,
+          "day60": 93,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "journey": {
+          "current": 95,
+          "day30": 97,
+          "day60": 97,
+          "day90": 98,
+          "confidence": "medium"
+        },
+        "commercial": {
+          "current": 86,
+          "day30": 91,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "economics": {
+          "current": 13,
+          "day30": 18,
+          "day60": 28,
+          "day90": 42,
+          "confidence": "high"
+        }
+      },
+      "businessOutlook": {
+        "reliability": "illustrative scenario",
+        "customersMin": 0,
+        "customersMax": 8,
+        "mrrMin": 0,
+        "mrrMax": 594,
+        "recurringRevenueOnly": true,
+        "assumptions": [
+          "Website builder repaired and repeatedly proven before reopening.",
+          "150–500 qualified prospects/visitors over 90 days; paid conversion roughly 1–2% (illustrative).",
+          "Supervised delivery capacity roughly 2–4 projects per month.",
+          "Up to six ongoing subscribers at merged $99/month founding rate, if deployed and retained."
+        ],
+        "note": "Illustrative scenario only; no new verified paying-customer or margin evidence. Reported audit and QA orders were $0."
+      },
+      "biggestChange": "Seven PRs merged, but a previously delivered pilot audit was stuck 82 days, live rebuild cancellation failed and notification inconsistencies were found; fixes still require independent production acceptance.",
+      "method": "Dec 18: checked canonical main refs, seven merged PRs, two open follow-ups, reported production and QA journeys, existing open gates, skill log, CI, deployment endpoint and public lookup. Reduced readiness for concrete owner/operational defects; merged corrections credited narrowly, no live acceptance assumed. Forecast horizons retained as illustrative."
     }
   ]
 }
