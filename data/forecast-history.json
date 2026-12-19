@@ -9573,6 +9573,138 @@
       },
       "biggestChange": "Seven PRs merged, but a previously delivered pilot audit was stuck 82 days, live rebuild cancellation failed and notification inconsistencies were found; fixes still require independent production acceptance.",
       "method": "Dec 18: checked canonical main refs, seven merged PRs, two open follow-ups, reported production and QA journeys, existing open gates, skill log, CI, deployment endpoint and public lookup. Reduced readiness for concrete owner/operational defects; merged corrections credited narrowly, no live acceptance assumed. Forecast horizons retained as illustrative."
+    },
+    {
+      "date": "2026-12-19",
+      "asOf": "2026-12-19T06:00:30-06:00",
+      "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
+      "milestones": {
+        "v1": {
+          "name": "V1 readiness",
+          "current": 82,
+          "confidence": "medium",
+          "status": "Premium website still blocked; narrow mobile and owner-flow fixes merged, live acceptance outstanding.",
+          "summary": "Dec 19: businessbuilder main f780c0dc contains three additional merged PRs since previous assessment. #1585 corrects inconsistent Maya state labels, invalid Today links, handled counts, clock pairs and scoped needs-you counts; targeted tests reported, done_check selftest 115 cases, no independent post-release acceptance. #1584 suppresses pilot approval email to founder for QA/test accounts; test added, explicitly not for release. #1586 fixes mobile guided-setup input clipping across workers; E2B render field 254 to 298 px and regression test reported. Other four dashboard findings described as checker bugs; no independent fresh done_check or release proof accessible. Businessbuilder main push workflow and combined status lists empty. Open payment isolation #1547, duplicate replies #1539, exact pricing #1553, carryover #1548–52 and other gates remain. Stromation main 8e10dfeb unchanged, scheduled merge train succeeds; #386 remains open, cloud judges unavailable and $11.71 minimum vs $10 default. Skill main c1c3cd41 Dec 19 05:50 CT check log only, no blocker cleared. Public homepage/pricing inaccessible via web; third-party Oct listing not live acceptance. Narrow merged owner-flow progress earns one journey point; no milestone change, no new integrated builder or representative workforce proof, paid handoff, SaaS/custom-agent delivery, margins, autonomy denominator or measured founder-only hours."
+        },
+        "v2": {
+          "name": "V2 readiness",
+          "current": 86,
+          "confidence": "medium",
+          "status": "Worker presentation and test-alert fixes merged; live recovery, workforce quality and integration proof outstanding.",
+          "summary": "Dec 19: businessbuilder main f780c0dc contains three additional merged PRs since previous assessment. #1585 corrects inconsistent Maya state labels, invalid Today links, handled counts, clock pairs and scoped needs-you counts; targeted tests reported, done_check selftest 115 cases, no independent post-release acceptance. #1584 suppresses pilot approval email to founder for QA/test accounts; test added, explicitly not for release. #1586 fixes mobile guided-setup input clipping across workers; E2B render field 254 to 298 px and regression test reported. Other four dashboard findings described as checker bugs; no independent fresh done_check or release proof accessible. Businessbuilder main push workflow and combined status lists empty. Open payment isolation #1547, duplicate replies #1539, exact pricing #1553, carryover #1548–52 and other gates remain. Stromation main 8e10dfeb unchanged, scheduled merge train succeeds; #386 remains open, cloud judges unavailable and $11.71 minimum vs $10 default. Skill main c1c3cd41 Dec 19 05:50 CT check log only, no blocker cleared. Public homepage/pricing inaccessible via web; third-party Oct listing not live acceptance. Narrow merged owner-flow progress earns one journey point; no milestone change, no new integrated builder or representative workforce proof, paid handoff, SaaS/custom-agent delivery, margins, autonomy denominator or measured founder-only hours."
+        },
+        "v3": {
+          "name": "V3 / Full 10/10 vision",
+          "current": 67,
+          "confidence": "medium",
+          "status": "Narrow owner-flow implementation progress; full SaaS, custom agents and economics remain unproven.",
+          "summary": "Dec 19: businessbuilder main f780c0dc contains three additional merged PRs since previous assessment. #1585 corrects inconsistent Maya state labels, invalid Today links, handled counts, clock pairs and scoped needs-you counts; targeted tests reported, done_check selftest 115 cases, no independent post-release acceptance. #1584 suppresses pilot approval email to founder for QA/test accounts; test added, explicitly not for release. #1586 fixes mobile guided-setup input clipping across workers; E2B render field 254 to 298 px and regression test reported. Other four dashboard findings described as checker bugs; no independent fresh done_check or release proof accessible. Businessbuilder main push workflow and combined status lists empty. Open payment isolation #1547, duplicate replies #1539, exact pricing #1553, carryover #1548–52 and other gates remain. Stromation main 8e10dfeb unchanged, scheduled merge train succeeds; #386 remains open, cloud judges unavailable and $11.71 minimum vs $10 default. Skill main c1c3cd41 Dec 19 05:50 CT check log only, no blocker cleared. Public homepage/pricing inaccessible via web; third-party Oct listing not live acceptance. Narrow merged owner-flow progress earns one journey point; no milestone change, no new integrated builder or representative workforce proof, paid handoff, SaaS/custom-agent delivery, margins, autonomy denominator or measured founder-only hours."
+        }
+      },
+      "autonomyProof": {
+        "measurement": "not measured",
+        "numerator": null,
+        "denominator": null,
+        "scope": "Representative supported routine workflows",
+        "observationWindow": null,
+        "note": "Representative success/attempt denominator is still unavailable; do not imply the 95–99% V3 mature target has been measured."
+      },
+      "founderWorkload": {
+        "measurement": "unknown",
+        "hoursPerWeek": null,
+        "targetHoursPerWeek": "1–2",
+        "targetContext": "mature V3 scale",
+        "note": "Darius minutes are not comprehensively separated from operator effort, customer approvals or specialist review."
+      },
+      "dimensions": {
+        "understanding": {
+          "current": 96,
+          "day30": 95,
+          "day60": 95,
+          "day90": 96,
+          "confidence": "high"
+        },
+        "website": {
+          "current": 79,
+          "day30": 87,
+          "day60": 93,
+          "day90": 97,
+          "confidence": "medium"
+        },
+        "saas": {
+          "current": 15,
+          "day30": 18,
+          "day60": 25,
+          "day90": 35,
+          "confidence": "medium"
+        },
+        "workforce": {
+          "current": 88,
+          "day30": 90,
+          "day60": 91,
+          "day90": 94,
+          "confidence": "medium"
+        },
+        "customAgents": {
+          "current": 20,
+          "day30": 24,
+          "day60": 30,
+          "day90": 40,
+          "confidence": "high"
+        },
+        "coordination": {
+          "current": 91,
+          "day30": 94,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "reliability": {
+          "current": 80,
+          "day30": 89,
+          "day60": 93,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "journey": {
+          "current": 96,
+          "day30": 97,
+          "day60": 97,
+          "day90": 98,
+          "confidence": "medium"
+        },
+        "commercial": {
+          "current": 86,
+          "day30": 91,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "economics": {
+          "current": 13,
+          "day30": 18,
+          "day60": 28,
+          "day90": 42,
+          "confidence": "high"
+        }
+      },
+      "businessOutlook": {
+        "reliability": "illustrative scenario",
+        "customersMin": 0,
+        "customersMax": 8,
+        "mrrMin": 0,
+        "mrrMax": 594,
+        "recurringRevenueOnly": true,
+        "assumptions": [
+          "Website builder repaired and repeatedly proven before reopening.",
+          "150–500 qualified prospects/visitors over 90 days; paid conversion roughly 1–2% (illustrative).",
+          "Supervised delivery capacity roughly 2–4 projects per month.",
+          "Up to six ongoing subscribers at merged $99/month founding rate, if deployed and retained."
+        ],
+        "note": "Illustrative scenario only; no new verified paying-customer or margin evidence."
+      },
+      "biggestChange": "Three more PRs merged: Maya dashboard consistency, QA pilot email suppression and mobile setup clipping; corrected production journeys remain unverified and premium builder is still blocked.",
+      "method": "Dec 19: independently checked canonical main refs, new merged PRs, open gates, reported E2B and QA checks, skill log, CI and public lookup. Narrow owner-flow implementation progress credited; no live acceptance assumed. Forecast horizons retained as illustrative."
     }
   ]
 }
