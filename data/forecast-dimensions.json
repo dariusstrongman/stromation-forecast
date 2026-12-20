@@ -1,29 +1,29 @@
 {
   "schemaVersion": 3,
   "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
-  "date": "2026-12-19",
-  "asOf": "2026-12-19T06:00:30-06:00",
+  "date": "2026-12-20",
+  "asOf": "2026-12-20T06:01:07-06:00",
   "milestones": {
     "v1": {
       "name": "V1 readiness",
       "current": 82,
       "confidence": "medium",
-      "status": "Premium website still blocked; narrow mobile and owner-flow fixes merged, live acceptance outstanding.",
-      "summary": "Dec 19: businessbuilder main f780c0dc contains three additional merged PRs since previous assessment. #1585 corrects inconsistent Maya state labels, invalid Today links, handled counts, clock pairs and scoped needs-you counts; targeted tests reported, done_check selftest 115 cases, no independent post-release acceptance. #1584 suppresses pilot approval email to founder for QA/test accounts; test added, explicitly not for release. #1586 fixes mobile guided-setup input clipping across workers; E2B render field 254 to 298 px and regression test reported. Other four dashboard findings described as checker bugs; no independent fresh done_check or release proof accessible. Businessbuilder main push workflow and combined status lists empty. Open payment isolation #1547, duplicate replies #1539, exact pricing #1553, carryover #1548–52 and other gates remain. Stromation main 8e10dfeb unchanged, scheduled merge train succeeds; #386 remains open, cloud judges unavailable and $11.71 minimum vs $10 default. Skill main c1c3cd41 Dec 19 05:50 CT check log only, no blocker cleared. Public homepage/pricing inaccessible via web; third-party Oct listing not live acceptance. Narrow merged owner-flow progress earns one journey point; no milestone change, no new integrated builder or representative workforce proof, paid handoff, SaaS/custom-agent delivery, margins, autonomy denominator or measured founder-only hours."
+      "status": "Build-preview polish merged; premium builder, payment safety and live acceptance outstanding.",
+      "summary": "Dec 20: businessbuilder main 6761e1dd merged #1587 on Dec 19 at 7:56 PM CT, removing a repeated label in the build preview after a reported live owner check at 1440 and 390 px. A regression test was added; two other findings were checker false positives, not product defects. No fresh independent post-fix production acceptance, push workflow or commit status accessible. Deployment listing not available; public homepage could not be fetched. Open #1547 payment isolation, #1539 duplicate replies, #1553 exact pricing and #1548–1552 app carryover still outstanding. Stromation main 8e10dfeb unchanged; scheduled merge train reports success, not integrated delivery proof. #386 remains open: $11.71 minimum vs $10 default and cloud judges unavailable. Skill main 105bd202 Dec 20 05:50 CT log only; no blocker cleared. Narrow presentation fix is not material to milestone or dimension scores. No new verified paid journeys, complete SaaS/custom-agent delivery, workforce quality, representative autonomy denominator, margins or founder-only hours."
     },
     "v2": {
       "name": "V2 readiness",
       "current": 86,
       "confidence": "medium",
-      "status": "Worker presentation and test-alert fixes merged; live recovery, workforce quality and integration proof outstanding.",
-      "summary": "Dec 19: businessbuilder main f780c0dc contains three additional merged PRs since previous assessment. #1585 corrects inconsistent Maya state labels, invalid Today links, handled counts, clock pairs and scoped needs-you counts; targeted tests reported, done_check selftest 115 cases, no independent post-release acceptance. #1584 suppresses pilot approval email to founder for QA/test accounts; test added, explicitly not for release. #1586 fixes mobile guided-setup input clipping across workers; E2B render field 254 to 298 px and regression test reported. Other four dashboard findings described as checker bugs; no independent fresh done_check or release proof accessible. Businessbuilder main push workflow and combined status lists empty. Open payment isolation #1547, duplicate replies #1539, exact pricing #1553, carryover #1548–52 and other gates remain. Stromation main 8e10dfeb unchanged, scheduled merge train succeeds; #386 remains open, cloud judges unavailable and $11.71 minimum vs $10 default. Skill main c1c3cd41 Dec 19 05:50 CT check log only, no blocker cleared. Public homepage/pricing inaccessible via web; third-party Oct listing not live acceptance. Narrow merged owner-flow progress earns one journey point; no milestone change, no new integrated builder or representative workforce proof, paid handoff, SaaS/custom-agent delivery, margins, autonomy denominator or measured founder-only hours."
+      "status": "No material new workforce or operational proof.",
+      "summary": "Dec 20: businessbuilder main 6761e1dd merged #1587 on Dec 19 at 7:56 PM CT, removing a repeated label in the build preview after a reported live owner check at 1440 and 390 px. A regression test was added; two other findings were checker false positives, not product defects. No fresh independent post-fix production acceptance, push workflow or commit status accessible. Deployment listing not available; public homepage could not be fetched. Open #1547 payment isolation, #1539 duplicate replies, #1553 exact pricing and #1548–1552 app carryover still outstanding. Stromation main 8e10dfeb unchanged; scheduled merge train reports success, not integrated delivery proof. #386 remains open: $11.71 minimum vs $10 default and cloud judges unavailable. Skill main 105bd202 Dec 20 05:50 CT log only; no blocker cleared. Narrow presentation fix is not material to milestone or dimension scores. No new verified paid journeys, complete SaaS/custom-agent delivery, workforce quality, representative autonomy denominator, margins or founder-only hours."
     },
     "v3": {
       "name": "V3 / Full 10/10 vision",
       "current": 67,
       "confidence": "medium",
-      "status": "Narrow owner-flow implementation progress; full SaaS, custom agents and economics remain unproven.",
-      "summary": "Dec 19: businessbuilder main f780c0dc contains three additional merged PRs since previous assessment. #1585 corrects inconsistent Maya state labels, invalid Today links, handled counts, clock pairs and scoped needs-you counts; targeted tests reported, done_check selftest 115 cases, no independent post-release acceptance. #1584 suppresses pilot approval email to founder for QA/test accounts; test added, explicitly not for release. #1586 fixes mobile guided-setup input clipping across workers; E2B render field 254 to 298 px and regression test reported. Other four dashboard findings described as checker bugs; no independent fresh done_check or release proof accessible. Businessbuilder main push workflow and combined status lists empty. Open payment isolation #1547, duplicate replies #1539, exact pricing #1553, carryover #1548–52 and other gates remain. Stromation main 8e10dfeb unchanged, scheduled merge train succeeds; #386 remains open, cloud judges unavailable and $11.71 minimum vs $10 default. Skill main c1c3cd41 Dec 19 05:50 CT check log only, no blocker cleared. Public homepage/pricing inaccessible via web; third-party Oct listing not live acceptance. Narrow merged owner-flow progress earns one journey point; no milestone change, no new integrated builder or representative workforce proof, paid handoff, SaaS/custom-agent delivery, margins, autonomy denominator or measured founder-only hours."
+      "status": "No material new full-vision proof; SaaS, custom agents and economics remain unproven.",
+      "summary": "Dec 20: businessbuilder main 6761e1dd merged #1587 on Dec 19 at 7:56 PM CT, removing a repeated label in the build preview after a reported live owner check at 1440 and 390 px. A regression test was added; two other findings were checker false positives, not product defects. No fresh independent post-fix production acceptance, push workflow or commit status accessible. Deployment listing not available; public homepage could not be fetched. Open #1547 payment isolation, #1539 duplicate replies, #1553 exact pricing and #1548–1552 app carryover still outstanding. Stromation main 8e10dfeb unchanged; scheduled merge train reports success, not integrated delivery proof. #386 remains open: $11.71 minimum vs $10 default and cloud judges unavailable. Skill main 105bd202 Dec 20 05:50 CT log only; no blocker cleared. Narrow presentation fix is not material to milestone or dimension scores. No new verified paid journeys, complete SaaS/custom-agent delivery, workforce quality, representative autonomy denominator, margins or founder-only hours."
     }
   },
   "autonomyProof": {
@@ -171,34 +171,33 @@
     "Prove all five workers consistently 8.5+/10 on fresh scenarios, exact pricing and duplicate-free replies.",
     "Verify live integrations, reliable notification and order/fleet recovery, and paid fulfillment."
   ],
-  "biggestChange": "Three more PRs merged: Maya dashboard consistency, QA pilot email suppression and mobile setup clipping; corrected production journeys remain unverified and premium builder is still blocked.",
+  "biggestChange": "One narrow build-preview label fix (#1587) merged after a reported live check; premium website builder still blocked and corrected production journeys remain unverified.",
   "improvements": [
-    "#1585 merged Maya state, Today link, handled count, clock and needs-you consistency fixes; 115-case done_check selftest reported.",
-    "#1584 merged suppression of QA/test pilot approval emails; targeted test, no release proof.",
-    "#1586 merged mobile guided-setup width fix for all workers; E2B render and regression test reported."
+    "#1587 removes duplicate build-preview labels; regression test added after a reported live check at desktop and phone widths.",
+    "Two checker false positives reportedly corrected in tooling; no product capability credit."
   ],
   "regressions": [
-    "Newly reported mobile guided-setup clipping, corrected in merged #1586; no live acceptance.",
-    "Prior owner, order and notification defects remain awaiting independent post-release verification."
+    "Repeated label reported on live build preview, fixed in merged #1587; post-fix production acceptance unavailable.",
+    "Prior owner, order, notification and payment defects still await independent acceptance."
   ],
   "mergedDeployedVerified": {
     "merged": [
-      "businessbuilder f780c0dc #1584–1586 merged after previous snapshot; Stromation 8e10dfeb unchanged; skill c1c3cd41 log only; payment/pricing/duplicate/carryover gates open."
+      "businessbuilder 6761e1dd #1587 merged; Stromation 8e10dfeb unchanged; skill 105bd202 log only; payment/pricing/duplicate/carryover gates open."
     ],
     "deployed": [
-      "No fresh independently verified release of #1584–1586; prior reported prod :600 and :599/:429 evidence is not proof of these fixes."
+      "No verified deployment of #1587 or complete corrected owner journey; deployment listing unavailable."
     ],
     "verified": [
-      "Reported targeted tests, E2B mobile render and checker selftest; businessbuilder push workflow and combined status empty, Stromation scheduled merge train success. No independent complete owner or paid journey acceptance."
+      "PR reports live owner check at 1440 and 390; regression test added, no independent result or post-fix release proof. Push CI and combined statuses empty; Stromation scheduled merge train reports success."
     ]
   },
   "promisesOverreach": [
-    "Maya dashboard consistency and mobile layout fixes do not establish employee intelligence or premium website quality.",
-    "QA alert suppression does not prove unattended production recovery or paid fulfillment.",
-    "Merged code and checker selftests do not establish a production release.",
+    "Build-preview polish does not prove premium website output, app carryover or paid fulfillment.",
+    "Checker false positives are not capability improvements.",
+    "Merged code and scheduled merge train success are not production acceptance.",
     "No verified margins, representative autonomy denominator or measured founder-only workload."
   ],
-  "founderWorkloadTrend": "QA pilot approval email suppression merged, no live measurement of reduction or founder-only hours.",
+  "founderWorkloadTrend": "No newly measured reduction in Darius workload or founder-only hours.",
   "nextActions": [
     "Resolve #386 cloud judges and budget with authorization; prove complete 8.5+/10 website preserving live flows.",
     "Independently verify corrected owner journeys and alert suppression after authorized release; close payment and release gates.",
@@ -223,7 +222,7 @@
     "measuredSpend": "No forecast-initiated spend or new verified operating savings.",
     "reservedUnconfirmedSpend": "No paid tests, deployments, account creation, access expansion, product edits or cloud changes initiated.",
     "estimatedFutureCosts": "Integrated website minimum $11.71 versus $10 default unresolved; actual margins and founder hours unmeasured.",
-    "note": "Dec 19 read-only evidence checks and forecast-only update; no paid tests or product/cloud changes."
+    "note": "Dec 20 read-only evidence checks and forecast-only update; no paid tests or product/cloud changes."
   },
-  "method": "Dec 19: independently checked canonical main refs, new merged PRs, open gates, reported E2B and QA checks, skill log, CI and public lookup. Narrow owner-flow implementation progress credited; no live acceptance assumed. Forecast horizons retained as illustrative."
+  "method": "Dec 20: independently checked canonical main refs, merged #1587, open gates, reported live owner check, skill log, CI and public lookup. Deployment listing and direct homepage inaccessible; no new end-to-end acceptance assumed. Reassessed all dimensions, no material score changes; forecast horizons retained as illustrative."
 }
