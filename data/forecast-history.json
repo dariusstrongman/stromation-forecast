@@ -9837,6 +9837,138 @@
       },
       "biggestChange": "One narrow build-preview label fix (#1587) merged after a reported live check; premium website builder still blocked and corrected production journeys remain unverified.",
       "method": "Dec 20: independently checked canonical main refs, merged #1587, open gates, reported live owner check, skill log, CI and public lookup. Deployment listing and direct homepage inaccessible; no new end-to-end acceptance assumed. Reassessed all dimensions, no material score changes; forecast horizons retained as illustrative."
+    },
+    {
+      "date": "2026-12-21",
+      "asOf": "2026-12-21T06:02:25-06:00",
+      "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
+      "milestones": {
+        "v1": {
+          "name": "V1 readiness",
+          "current": 81,
+          "confidence": "medium",
+          "status": "Premium website blocked; worker outage exposed production reliability gap.",
+          "summary": "Dec 21: businessbuilder main 965b2aed includes 22 PRs merged since the Dec 20 forecast (#1588–1609). #1589 documents a real Dec 20 worker outage from RDS secret rotation, 9:12 AM–~3:55 PM CT (manual redeploy); code adds retry/restart, catch-up and owner notification observability, but secret IAM/env and EventBridge rollout requirements remain, and #1591 reports a healthy release was falsely rolled back. Alarm adjustments reportedly applied live; no unattended rotation proof. #1596 fixes GA callback; #1597 fixes empty report and forced refresh; #1599–1605 report real ATSHack GA data (440 visits) and live DOM contradictions with successive fixes. This is limited reported integration evidence, not representative production acceptance; latest main CI/status empty, deployments unavailable. #1592 improves scoped read-only Stripe attribution (18 tests), not actual revenue or paid delivery proof. #1601/1606/1609 improve form state, consistent source grouping and actionable Alex findings; dashboard-only Fable scores below 8.5 and no new full website build. Open #1547 payment isolation, #1539 duplicate replies, #1553 exact pricing, #1548–1552 app carryover gates persist. Stromation main 8e10dfeb unchanged; scheduled merge train green; #386 remains open with cloud judges missing and $11.71 minimum vs $10 budget. Skill main fe26d0a5 log only, 05:50 CT nothing unblocked. No fresh representative worker exam, complete SaaS/custom-agent delivery, paid handoffs, margin or founder-hour measurement. Live outage outweighs recovery implementation; GA and owner flow earn narrow credit."
+        },
+        "v2": {
+          "name": "V2 readiness",
+          "current": 85,
+          "confidence": "medium",
+          "status": "Real GA read and owner UI improved; worker outage and unresolved recovery prerequisites reduce readiness.",
+          "summary": "Dec 21: businessbuilder main 965b2aed includes 22 PRs merged since the Dec 20 forecast (#1588–1609). #1589 documents a real Dec 20 worker outage from RDS secret rotation, 9:12 AM–~3:55 PM CT (manual redeploy); code adds retry/restart, catch-up and owner notification observability, but secret IAM/env and EventBridge rollout requirements remain, and #1591 reports a healthy release was falsely rolled back. Alarm adjustments reportedly applied live; no unattended rotation proof. #1596 fixes GA callback; #1597 fixes empty report and forced refresh; #1599–1605 report real ATSHack GA data (440 visits) and live DOM contradictions with successive fixes. This is limited reported integration evidence, not representative production acceptance; latest main CI/status empty, deployments unavailable. #1592 improves scoped read-only Stripe attribution (18 tests), not actual revenue or paid delivery proof. #1601/1606/1609 improve form state, consistent source grouping and actionable Alex findings; dashboard-only Fable scores below 8.5 and no new full website build. Open #1547 payment isolation, #1539 duplicate replies, #1553 exact pricing, #1548–1552 app carryover gates persist. Stromation main 8e10dfeb unchanged; scheduled merge train green; #386 remains open with cloud judges missing and $11.71 minimum vs $10 budget. Skill main fe26d0a5 log only, 05:50 CT nothing unblocked. No fresh representative worker exam, complete SaaS/custom-agent delivery, paid handoffs, margin or founder-hour measurement. Live outage outweighs recovery implementation; GA and owner flow earn narrow credit."
+        },
+        "v3": {
+          "name": "V3 / Full 10/10 vision",
+          "current": 67,
+          "confidence": "medium",
+          "status": "Narrow integration gains offset by production recovery regression; full vision remains unproven.",
+          "summary": "Dec 21: businessbuilder main 965b2aed includes 22 PRs merged since the Dec 20 forecast (#1588–1609). #1589 documents a real Dec 20 worker outage from RDS secret rotation, 9:12 AM–~3:55 PM CT (manual redeploy); code adds retry/restart, catch-up and owner notification observability, but secret IAM/env and EventBridge rollout requirements remain, and #1591 reports a healthy release was falsely rolled back. Alarm adjustments reportedly applied live; no unattended rotation proof. #1596 fixes GA callback; #1597 fixes empty report and forced refresh; #1599–1605 report real ATSHack GA data (440 visits) and live DOM contradictions with successive fixes. This is limited reported integration evidence, not representative production acceptance; latest main CI/status empty, deployments unavailable. #1592 improves scoped read-only Stripe attribution (18 tests), not actual revenue or paid delivery proof. #1601/1606/1609 improve form state, consistent source grouping and actionable Alex findings; dashboard-only Fable scores below 8.5 and no new full website build. Open #1547 payment isolation, #1539 duplicate replies, #1553 exact pricing, #1548–1552 app carryover gates persist. Stromation main 8e10dfeb unchanged; scheduled merge train green; #386 remains open with cloud judges missing and $11.71 minimum vs $10 budget. Skill main fe26d0a5 log only, 05:50 CT nothing unblocked. No fresh representative worker exam, complete SaaS/custom-agent delivery, paid handoffs, margin or founder-hour measurement. Live outage outweighs recovery implementation; GA and owner flow earn narrow credit."
+        }
+      },
+      "autonomyProof": {
+        "measurement": "not measured",
+        "numerator": null,
+        "denominator": null,
+        "scope": "Representative supported routine workflows",
+        "observationWindow": null,
+        "note": "Representative success/attempt denominator is still unavailable; do not imply the 95–99% V3 mature target has been measured."
+      },
+      "founderWorkload": {
+        "measurement": "unknown",
+        "hoursPerWeek": null,
+        "targetHoursPerWeek": "1–2",
+        "targetContext": "mature V3 scale",
+        "note": "Darius minutes are not comprehensively separated from operator effort, customer approvals or specialist review."
+      },
+      "dimensions": {
+        "understanding": {
+          "current": 96,
+          "day30": 95,
+          "day60": 95,
+          "day90": 96,
+          "confidence": "high"
+        },
+        "website": {
+          "current": 79,
+          "day30": 87,
+          "day60": 93,
+          "day90": 97,
+          "confidence": "medium"
+        },
+        "saas": {
+          "current": 15,
+          "day30": 18,
+          "day60": 25,
+          "day90": 35,
+          "confidence": "medium"
+        },
+        "workforce": {
+          "current": 89,
+          "day30": 90,
+          "day60": 91,
+          "day90": 94,
+          "confidence": "medium"
+        },
+        "customAgents": {
+          "current": 20,
+          "day30": 24,
+          "day60": 30,
+          "day90": 40,
+          "confidence": "high"
+        },
+        "coordination": {
+          "current": 89,
+          "day30": 94,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "reliability": {
+          "current": 78,
+          "day30": 89,
+          "day60": 93,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "journey": {
+          "current": 97,
+          "day30": 97,
+          "day60": 97,
+          "day90": 98,
+          "confidence": "medium"
+        },
+        "commercial": {
+          "current": 86,
+          "day30": 91,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "economics": {
+          "current": 13,
+          "day30": 18,
+          "day60": 28,
+          "day90": 42,
+          "confidence": "high"
+        }
+      },
+      "businessOutlook": {
+        "reliability": "illustrative scenario",
+        "customersMin": 0,
+        "customersMax": 8,
+        "mrrMin": 0,
+        "mrrMax": 594,
+        "recurringRevenueOnly": true,
+        "assumptions": [
+          "Website builder repaired and repeatedly proven before reopening.",
+          "150–500 qualified prospects/visitors over 90 days; paid conversion roughly 1–2% (illustrative).",
+          "Supervised delivery capacity roughly 2–4 projects per month.",
+          "Up to six ongoing subscribers at merged $99/month founding rate, if deployed and retained."
+        ],
+        "note": "Illustrative scenario retained; no verified paying-customer, margin or founder-only workload evidence. Revenue attribution instrumentation is not revenue proof."
+      },
+      "biggestChange": "Dec 20 DB rotation caused a reported ~6h43m worker outage requiring manual redeploy (#1589); GA live data and dashboard improvements are reported, but unattended recovery remains unproven.",
+      "method": "Dec 21: checked canonical main commits, 22 merged PRs and open gates, reported real-account GA and worker outage evidence, skill log, workflow runs/status and public lookup. Deployment listing and direct homepage inaccessible; no paid tests. Rescored all dimensions: GA and owner flow improve narrowly, coordination/reliability regress on actual outage, no new premium builder/full-vision proof. Prior forecast horizons retained as illustrative."
     }
   ]
 }
