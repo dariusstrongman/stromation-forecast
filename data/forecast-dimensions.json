@@ -1,29 +1,29 @@
 {
   "schemaVersion": 3,
   "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
-  "date": "2026-12-21",
-  "asOf": "2026-12-21T06:02:25-06:00",
+  "date": "2026-12-22",
+  "asOf": "2026-12-22T05:56:09-06:00",
   "milestones": {
     "v1": {
       "name": "V1 readiness",
       "current": 81,
       "confidence": "medium",
-      "status": "Premium website blocked; worker outage exposed production reliability gap.",
-      "summary": "Dec 21: businessbuilder main 965b2aed includes 22 PRs merged since the Dec 20 forecast (#1588–1609). #1589 documents a real Dec 20 worker outage from RDS secret rotation, 9:12 AM–~3:55 PM CT (manual redeploy); code adds retry/restart, catch-up and owner notification observability, but secret IAM/env and EventBridge rollout requirements remain, and #1591 reports a healthy release was falsely rolled back. Alarm adjustments reportedly applied live; no unattended rotation proof. #1596 fixes GA callback; #1597 fixes empty report and forced refresh; #1599–1605 report real ATSHack GA data (440 visits) and live DOM contradictions with successive fixes. This is limited reported integration evidence, not representative production acceptance; latest main CI/status empty, deployments unavailable. #1592 improves scoped read-only Stripe attribution (18 tests), not actual revenue or paid delivery proof. #1601/1606/1609 improve form state, consistent source grouping and actionable Alex findings; dashboard-only Fable scores below 8.5 and no new full website build. Open #1547 payment isolation, #1539 duplicate replies, #1553 exact pricing, #1548–1552 app carryover gates persist. Stromation main 8e10dfeb unchanged; scheduled merge train green; #386 remains open with cloud judges missing and $11.71 minimum vs $10 budget. Skill main fe26d0a5 log only, 05:50 CT nothing unblocked. No fresh representative worker exam, complete SaaS/custom-agent delivery, paid handoffs, margin or founder-hour measurement. Live outage outweighs recovery implementation; GA and owner flow earn narrow credit."
+      "status": "Premium builder and safe paid delivery remain blocked; no new end-to-end website proof.",
+      "summary": "Dec 22: businessbuilder main cda49500, 30 PRs #1610–1639 merged since the previous assessment. #1611 documents actual ATSHack chat failures (greeting, unsupported booking, lost conversation, dead CTA); reported production traces #1632 and #1638 identify false owner escalations and refund-policy refusals. #1630/1637/1639 show signed test chats reached owner's inbox and exhausted shared owner-card/reply quotas, with additional per-address quota fixes; impact on real visitors possible, not verified. New fixes merged with targeted tests, but broad customer_ops/customer_api/site_reader still reports 215 failures and 7378 passes (#1637), same failure set as baseline. #1629 adds weekly SEO/GEO and AI-search providers and Search Console onboarding; #1636 reports real ATSHack GA disappeared after Search Console connect until refresh, then merged per-source last-good fix. #1623/1624 adds Stripe/GA sales attribution, 57 targeted tests, not evidence of revenue or margins. Inbox UI reportedly Fable 8.6, not a premium website build. Latest main push workflow and combined status empty; deployments endpoint unavailable, SelfOperate public page inaccessible; public ATSHack page reachable, no transaction or chat initiated. Stromation main 8e10dfeb unchanged, scheduled merge train green; #386 open ($11.71 minimum versus $10 default, missing cloud judges). Skill log latest visible Dec 21 10:50 PM CT log-only, nothing unblocked. #1547 payment safety, #1539 duplicate reply, #1553 exact price and #1548–1552 app carryover still open. No fresh representative five-worker exam, unattended DB recovery, full SaaS/custom-agent delivery, paid handoffs, margins or founder hours. Narrow new capability is offset by documented live defects; reliability and journey reduced one point; headline readiness and other dimensions reassessed without material change."
     },
     "v2": {
       "name": "V2 readiness",
       "current": 85,
       "confidence": "medium",
-      "status": "Real GA read and owner UI improved; worker outage and unresolved recovery prerequisites reduce readiness.",
-      "summary": "Dec 21: businessbuilder main 965b2aed includes 22 PRs merged since the Dec 20 forecast (#1588–1609). #1589 documents a real Dec 20 worker outage from RDS secret rotation, 9:12 AM–~3:55 PM CT (manual redeploy); code adds retry/restart, catch-up and owner notification observability, but secret IAM/env and EventBridge rollout requirements remain, and #1591 reports a healthy release was falsely rolled back. Alarm adjustments reportedly applied live; no unattended rotation proof. #1596 fixes GA callback; #1597 fixes empty report and forced refresh; #1599–1605 report real ATSHack GA data (440 visits) and live DOM contradictions with successive fixes. This is limited reported integration evidence, not representative production acceptance; latest main CI/status empty, deployments unavailable. #1592 improves scoped read-only Stripe attribution (18 tests), not actual revenue or paid delivery proof. #1601/1606/1609 improve form state, consistent source grouping and actionable Alex findings; dashboard-only Fable scores below 8.5 and no new full website build. Open #1547 payment isolation, #1539 duplicate replies, #1553 exact pricing, #1548–1552 app carryover gates persist. Stromation main 8e10dfeb unchanged; scheduled merge train green; #386 remains open with cloud judges missing and $11.71 minimum vs $10 budget. Skill main fe26d0a5 log only, 05:50 CT nothing unblocked. No fresh representative worker exam, complete SaaS/custom-agent delivery, paid handoffs, margin or founder-hour measurement. Live outage outweighs recovery implementation; GA and owner flow earn narrow credit."
+      "status": "New worker and attribution features merged; reported live chat and analytics failures offset capability gains.",
+      "summary": "Dec 22: businessbuilder main cda49500, 30 PRs #1610–1639 merged since the previous assessment. #1611 documents actual ATSHack chat failures (greeting, unsupported booking, lost conversation, dead CTA); reported production traces #1632 and #1638 identify false owner escalations and refund-policy refusals. #1630/1637/1639 show signed test chats reached owner's inbox and exhausted shared owner-card/reply quotas, with additional per-address quota fixes; impact on real visitors possible, not verified. New fixes merged with targeted tests, but broad customer_ops/customer_api/site_reader still reports 215 failures and 7378 passes (#1637), same failure set as baseline. #1629 adds weekly SEO/GEO and AI-search providers and Search Console onboarding; #1636 reports real ATSHack GA disappeared after Search Console connect until refresh, then merged per-source last-good fix. #1623/1624 adds Stripe/GA sales attribution, 57 targeted tests, not evidence of revenue or margins. Inbox UI reportedly Fable 8.6, not a premium website build. Latest main push workflow and combined status empty; deployments endpoint unavailable, SelfOperate public page inaccessible; public ATSHack page reachable, no transaction or chat initiated. Stromation main 8e10dfeb unchanged, scheduled merge train green; #386 open ($11.71 minimum versus $10 default, missing cloud judges). Skill log latest visible Dec 21 10:50 PM CT log-only, nothing unblocked. #1547 payment safety, #1539 duplicate reply, #1553 exact price and #1548–1552 app carryover still open. No fresh representative five-worker exam, unattended DB recovery, full SaaS/custom-agent delivery, paid handoffs, margins or founder hours. Narrow new capability is offset by documented live defects; reliability and journey reduced one point; headline readiness and other dimensions reassessed without material change."
     },
     "v3": {
       "name": "V3 / Full 10/10 vision",
       "current": 67,
       "confidence": "medium",
-      "status": "Narrow integration gains offset by production recovery regression; full vision remains unproven.",
-      "summary": "Dec 21: businessbuilder main 965b2aed includes 22 PRs merged since the Dec 20 forecast (#1588–1609). #1589 documents a real Dec 20 worker outage from RDS secret rotation, 9:12 AM–~3:55 PM CT (manual redeploy); code adds retry/restart, catch-up and owner notification observability, but secret IAM/env and EventBridge rollout requirements remain, and #1591 reports a healthy release was falsely rolled back. Alarm adjustments reportedly applied live; no unattended rotation proof. #1596 fixes GA callback; #1597 fixes empty report and forced refresh; #1599–1605 report real ATSHack GA data (440 visits) and live DOM contradictions with successive fixes. This is limited reported integration evidence, not representative production acceptance; latest main CI/status empty, deployments unavailable. #1592 improves scoped read-only Stripe attribution (18 tests), not actual revenue or paid delivery proof. #1601/1606/1609 improve form state, consistent source grouping and actionable Alex findings; dashboard-only Fable scores below 8.5 and no new full website build. Open #1547 payment isolation, #1539 duplicate replies, #1553 exact pricing, #1548–1552 app carryover gates persist. Stromation main 8e10dfeb unchanged; scheduled merge train green; #386 remains open with cloud judges missing and $11.71 minimum vs $10 budget. Skill main fe26d0a5 log only, 05:50 CT nothing unblocked. No fresh representative worker exam, complete SaaS/custom-agent delivery, paid handoffs, margin or founder-hour measurement. Live outage outweighs recovery implementation; GA and owner flow earn narrow credit."
+      "status": "Full SaaS, custom agents, autonomy and economics remain unproven.",
+      "summary": "Dec 22: businessbuilder main cda49500, 30 PRs #1610–1639 merged since the previous assessment. #1611 documents actual ATSHack chat failures (greeting, unsupported booking, lost conversation, dead CTA); reported production traces #1632 and #1638 identify false owner escalations and refund-policy refusals. #1630/1637/1639 show signed test chats reached owner's inbox and exhausted shared owner-card/reply quotas, with additional per-address quota fixes; impact on real visitors possible, not verified. New fixes merged with targeted tests, but broad customer_ops/customer_api/site_reader still reports 215 failures and 7378 passes (#1637), same failure set as baseline. #1629 adds weekly SEO/GEO and AI-search providers and Search Console onboarding; #1636 reports real ATSHack GA disappeared after Search Console connect until refresh, then merged per-source last-good fix. #1623/1624 adds Stripe/GA sales attribution, 57 targeted tests, not evidence of revenue or margins. Inbox UI reportedly Fable 8.6, not a premium website build. Latest main push workflow and combined status empty; deployments endpoint unavailable, SelfOperate public page inaccessible; public ATSHack page reachable, no transaction or chat initiated. Stromation main 8e10dfeb unchanged, scheduled merge train green; #386 open ($11.71 minimum versus $10 default, missing cloud judges). Skill log latest visible Dec 21 10:50 PM CT log-only, nothing unblocked. #1547 payment safety, #1539 duplicate reply, #1553 exact price and #1548–1552 app carryover still open. No fresh representative five-worker exam, unattended DB recovery, full SaaS/custom-agent delivery, paid handoffs, margins or founder hours. Narrow new capability is offset by documented live defects; reliability and journey reduced one point; headline readiness and other dimensions reassessed without material change."
     }
   },
   "autonomyProof": {
@@ -47,8 +47,8 @@
       "name": "Business understanding & scope selection",
       "group": "V3 capability",
       "current": 96,
-      "day30": 95,
-      "day60": 95,
+      "day30": 96,
+      "day60": 96,
       "day90": 96,
       "confidence": "high",
       "blocker": "Need accurate live fact refresh and owner-approved branding across representative businesses.",
@@ -87,8 +87,8 @@
       "day60": 91,
       "day90": 94,
       "confidence": "medium",
-      "blocker": "Need all five workers consistently 8.5+/10, exact pricing, duplicate-free replies and repeatable live integrations; GA read reported on one account.",
-      "nextMilestone": "Run representative worker evaluation and verify GA/other integrations across real accounts."
+      "blocker": "Need all five consistently 8.5+/10, grounded exact pricing, duplicate-free replies and reliable live chat/integrations.",
+      "nextMilestone": "Prove Maya fixes and Alex Search Console/AI-search in live accounts and rerun held-out worker evaluation."
     },
     {
       "key": "customAgents",
@@ -118,25 +118,25 @@
       "key": "reliability",
       "name": "Reliability, security & ongoing maintenance",
       "group": "V3 capability",
-      "current": 78,
+      "current": 77,
       "day30": 89,
       "day60": 93,
       "day90": 96,
       "confidence": "medium",
-      "blocker": "Need verified DB-secret rotation recovery, release smoke gates, owner alert delivery and payment isolation.",
-      "nextMilestone": "Verify production recovery, smoke filtering and alarm delivery after authorized prerequisites."
+      "blocker": "Need verified chat quota isolation, DB rotation recovery, clean release gates and payment isolation; 215 baseline test failures reported.",
+      "nextMilestone": "Independently verify latest proof isolation and unattended recovery; close payment gates."
     },
     {
       "key": "journey",
       "name": "Complete customer journey & ownership",
       "group": "V3 capability",
-      "current": 97,
+      "current": 96,
       "day30": 97,
       "day60": 97,
       "day90": 98,
       "confidence": "medium",
-      "blocker": "Need final independent owner-flow verification, stable GA onboarding across accounts, rebuild controls and three paid handoffs.",
-      "nextMilestone": "Verify latest website/Insights changes in real owner accounts and complete paid handoffs."
+      "blocker": "Need final live chat and analytics onboarding verification, stable rebuild controls and three paid handoffs.",
+      "nextMilestone": "Verify no test chats affect owners or visitor limits, stable GA/Search Console and paid handoffs."
     },
     {
       "key": "commercial",
@@ -147,8 +147,8 @@
       "day60": 94,
       "day90": 96,
       "confidence": "medium",
-      "blocker": "Need reliable order completion, reopen offers, paid fulfillment and repeatable acquisition.",
-      "nextMilestone": "Verify audit completion and real paid handoffs, then trial conversion."
+      "blocker": "Need reliable paid fulfillment, reopened offers and repeatable acquisition; new attribution not revenue proof.",
+      "nextMilestone": "Prove actual paid handoffs and measured acquisition."
     },
     {
       "key": "economics",
@@ -159,52 +159,53 @@
       "day60": 28,
       "day90": 42,
       "confidence": "high",
-      "blocker": "Need measured margins, verified attributable revenue, reader costs, autonomy denominator and founder-only hours.",
-      "nextMilestone": "Validate revenue attribution, service costs and founder workload."
+      "blocker": "Need verified sales attribution, actual margins, autonomy denominator and founder-only hours.",
+      "nextMilestone": "Validate attributed revenue, service costs and founder workload."
     }
   ],
   "v1Remaining": [
-    "Prove complete independent 8.5+/10 websites preserving live functionality; reopen checkout and complete three paid owner handoffs.",
+    "Prove repeatable 8.5+/10 websites preserving live functionality; reopen checkout and complete three paid owner handoffs.",
     "Close payment isolation, release gates and DB rotation recovery; verify owner journeys."
   ],
   "v2Remaining": [
-    "Prove all five workers consistently 8.5+/10 on fresh scenarios, exact pricing and duplicate-free replies.",
-    "Prove unattended DB/fleet recovery, delivered alerts, repeatable live integrations and paid fulfillment."
+    "Prove all five workers consistently 8.5+/10, exact pricing, duplicate-free replies and live chat.",
+    "Prove unattended recovery, stable live integrations and paid fulfillment."
   ],
-  "biggestChange": "Dec 20 DB rotation caused a reported ~6h43m worker outage requiring manual redeploy (#1589); GA live data and dashboard improvements are reported, but unattended recovery remains unproven.",
+  "biggestChange": "30 PRs merged, adding Alex SEO/GEO and sales attribution, but live Maya proof chats consumed customer quotas and analytics disappeared after Search Console connection; fixes merged, final live acceptance unverified.",
   "improvements": [
-    "#1596–1597 fixes GA callback, empty reports and refresh; #1599–1605 reports 440 visits on ATSHack with improved Insights; repeatability not yet verified.",
-    "#1589 adds DB reconnect/restart, replay and notification instrumentation; #1591 corrects smoke filtering; operational proof still pending.",
-    "#1592 scopes Stripe revenue attribution to real company jobs/sends, multiple connected accounts and honest unavailable state; 18 targeted tests reported.",
-    "#1601/1606/1609 improve form-state accuracy, source consistency and Alex findings; targeted tests reported."
+    "#1611/1632–1639: Maya chat grounding, restoration, refund-policy and signed proof isolation fixes with targeted tests.",
+    "#1629: weekly SEO/GEO, AI-search adapters and Search Console connect; #1636 per-source last-good read.",
+    "#1623–1624: read-only Stripe/GA first-touch sales attribution and Insights card; 57 targeted tests reported.",
+    "#1610–1625: inbox channel separation and reported Fable 8.6 polish."
   ],
   "regressions": [
-    "#1589: secret rotation stopped worker DB logins from 9:12 AM to ~3:55 PM CT on Dec 20 until manual redeploy; IAM/env and automatic rollout prerequisites outstanding.",
-    "#1591: healthy release reportedly falsely rolled back by smoke counting one-off task tracebacks.",
-    "#1594/1596/1597/1601–1605 document live GA sign-in, data and owner display defects; reported fixes and limited subsequent GA evidence, final acceptance unverified."
+    "#1630/1637/1639 report live proof chats polluted owner inbox and exhausted shared quotas; visitor impact possible, final isolation unverified.",
+    "#1611/1632/1638 report real chat greeting, CTA and false escalation/refund policy defects; fixes merged.",
+    "#1636 reports GA vanished after Search Console connection until refresh; fix merged, independent live retest unavailable.",
+    "#1637 reports 215 existing broad-suite failures; no new failures in that comparison, no clean release proof."
   ],
   "mergedDeployedVerified": {
     "merged": [
-      "businessbuilder 965b2aed, 22 PRs #1588–1609 merged; Stromation 8e10dfeb unchanged; skill fe26d0a5 log only; open payment/pricing/duplicate/carryover gates persist."
+      "businessbuilder cda49500: 30 PRs #1610–1639; Stromation 8e10dfeb unchanged; skill log-only; open payment/pricing/duplicate/carryover gates persist."
     ],
     "deployed": [
-      "PRs report Dec 20 worker manual redeploy, alarm changes applied live and successive live owner checks on earlier releases; latest main deployment listing unavailable and final production acceptance not independently verified."
+      "PRs describe real ATSHack production chat traces and GA/Search Console defect on earlier releases; latest main deployment could not be independently established."
     ],
     "verified": [
-      "Reported live worker outage and GA 440 visits on ATSHack, reported targeted tests and E2B previews; no independent live account access or final owner acceptance; latest main push workflow and combined status empty; Stromation scheduled merge train green."
+      "Canonical main and PR state checked; reported targeted tests and live findings, no independent authenticated account acceptance; public ATSHack homepage reachable, SelfOperate homepage inaccessible; latest push workflow/status empty, Stromation scheduled merge train green."
     ]
   },
   "promisesOverreach": [
-    "Dashboard UI improvements do not prove 8.5+ premium website delivery.",
-    "Merged DB recovery code does not establish unattended recovery; missing IAM/env and automatic rollover remain.",
-    "A single reported live GA account does not prove every worker/integration or paid fulfillment.",
-    "Revenue attribution instrumentation is not measured revenue, margins or low founder workload."
+    "Inbox design score is not premium website delivery.",
+    "Merged proof quota isolation is not verified live visitor protection.",
+    "New sales attribution instrumentation is not actual revenue or margin proof.",
+    "No measured representative worker quality, unattended recovery or founder-only hours."
   ],
-  "founderWorkloadTrend": "Manual redeploy required during reported worker outage; operator identity and founder-only hours not established; no measured reduction.",
+  "founderWorkloadTrend": "Proof chats reportedly reached owner's inbox; no independently measured founder-only hours or reduction.",
   "nextActions": [
     "Resolve #386 cloud judges and budget with authorization; prove complete 8.5+/10 website preserving live flows.",
-    "Verify DB rotation recovery, catch-up and alert delivery after authorized prerequisites, and close payment/release gates.",
-    "Verify current owner/GA flows and paid handoffs before expanding scope."
+    "Verify live chat proof isolation, GA/Search Console and release/DB recovery without paid forecast tests.",
+    "Close payment isolation and app carryover; verify paid handoffs before expansion."
   ],
   "businessOutlook": {
     "reliability": "illustrative scenario",
@@ -219,13 +220,13 @@
       "Supervised delivery capacity roughly 2–4 projects per month.",
       "Up to six ongoing subscribers at merged $99/month founding rate, if deployed and retained."
     ],
-    "note": "Illustrative scenario retained; no verified paying-customer, margin or founder-only workload evidence. Revenue attribution instrumentation is not revenue proof."
+    "note": "Illustrative scenario retained; no verified new paying-customer, margin or founder-only workload evidence. New attribution instrumentation is not revenue proof."
   },
   "costReporting": {
     "measuredSpend": "No forecast-initiated spend or new verified operating savings.",
     "reservedUnconfirmedSpend": "No paid tests, deployments, account creation, access expansion, product edits or cloud changes initiated.",
     "estimatedFutureCosts": "Integrated website minimum $11.71 versus $10 default unresolved; actual margins and founder hours unmeasured.",
-    "note": "Dec 21 read-only evidence checks and forecast-only update."
+    "note": "Dec 22 read-only evidence checks and forecast-only update; no forecast-initiated paid tests."
   },
-  "method": "Dec 21: checked canonical main commits, 22 merged PRs and open gates, reported real-account GA and worker outage evidence, skill log, workflow runs/status and public lookup. Deployment listing and direct homepage inaccessible; no paid tests. Rescored all dimensions: GA and owner flow improve narrowly, coordination/reliability regress on actual outage, no new premium builder/full-vision proof. Prior forecast horizons retained as illustrative."
+  "method": "Dec 22: businessbuilder main cda49500, 30 PRs #1610–1639 merged since the previous assessment. #1611 documents actual ATSHack chat failures (greeting, unsupported booking, lost conversation, dead CTA); reported production traces #1632 and #1638 identify false owner escalations and refund-policy refusals. #1630/1637/1639 show signed test chats reached owner's inbox and exhausted shared owner-card/reply quotas, with additional per-address quota fixes; impact on real visitors possible, not verified. New fixes merged with targeted tests, but broad customer_ops/customer_api/site_reader still reports 215 failures and 7378 passes (#1637), same failure set as baseline. #1629 adds weekly SEO/GEO and AI-search providers and Search Console onboarding; #1636 reports real ATSHack GA disappeared after Search Console connect until refresh, then merged per-source last-good fix. #1623/1624 adds Stripe/GA sales attribution, 57 targeted tests, not evidence of revenue or margins. Inbox UI reportedly Fable 8.6, not a premium website build. Latest main push workflow and combined status empty; deployments endpoint unavailable, SelfOperate public page inaccessible; public ATSHack page reachable, no transaction or chat initiated. Stromation main 8e10dfeb unchanged, scheduled merge train green; #386 open ($11.71 minimum versus $10 default, missing cloud judges). Skill log latest visible Dec 21 10:50 PM CT log-only, nothing unblocked. #1547 payment safety, #1539 duplicate reply, #1553 exact price and #1548–1552 app carryover still open. No fresh representative five-worker exam, unattended DB recovery, full SaaS/custom-agent delivery, paid handoffs, margins or founder hours. Narrow new capability is offset by documented live defects; reliability and journey reduced one point; headline readiness and other dimensions reassessed without material change."
 }

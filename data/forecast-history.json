@@ -9969,6 +9969,138 @@
       },
       "biggestChange": "Dec 20 DB rotation caused a reported ~6h43m worker outage requiring manual redeploy (#1589); GA live data and dashboard improvements are reported, but unattended recovery remains unproven.",
       "method": "Dec 21: checked canonical main commits, 22 merged PRs and open gates, reported real-account GA and worker outage evidence, skill log, workflow runs/status and public lookup. Deployment listing and direct homepage inaccessible; no paid tests. Rescored all dimensions: GA and owner flow improve narrowly, coordination/reliability regress on actual outage, no new premium builder/full-vision proof. Prior forecast horizons retained as illustrative."
+    },
+    {
+      "date": "2026-12-22",
+      "asOf": "2026-12-22T05:56:09-06:00",
+      "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
+      "milestones": {
+        "v1": {
+          "name": "V1 readiness",
+          "current": 81,
+          "confidence": "medium",
+          "status": "Premium builder and safe paid delivery remain blocked; no new end-to-end website proof.",
+          "summary": "Dec 22: businessbuilder main cda49500, 30 PRs #1610–1639 merged since the previous assessment. #1611 documents actual ATSHack chat failures (greeting, unsupported booking, lost conversation, dead CTA); reported production traces #1632 and #1638 identify false owner escalations and refund-policy refusals. #1630/1637/1639 show signed test chats reached owner's inbox and exhausted shared owner-card/reply quotas, with additional per-address quota fixes; impact on real visitors possible, not verified. New fixes merged with targeted tests, but broad customer_ops/customer_api/site_reader still reports 215 failures and 7378 passes (#1637), same failure set as baseline. #1629 adds weekly SEO/GEO and AI-search providers and Search Console onboarding; #1636 reports real ATSHack GA disappeared after Search Console connect until refresh, then merged per-source last-good fix. #1623/1624 adds Stripe/GA sales attribution, 57 targeted tests, not evidence of revenue or margins. Inbox UI reportedly Fable 8.6, not a premium website build. Latest main push workflow and combined status empty; deployments endpoint unavailable, SelfOperate public page inaccessible; public ATSHack page reachable, no transaction or chat initiated. Stromation main 8e10dfeb unchanged, scheduled merge train green; #386 open ($11.71 minimum versus $10 default, missing cloud judges). Skill log latest visible Dec 21 10:50 PM CT log-only, nothing unblocked. #1547 payment safety, #1539 duplicate reply, #1553 exact price and #1548–1552 app carryover still open. No fresh representative five-worker exam, unattended DB recovery, full SaaS/custom-agent delivery, paid handoffs, margins or founder hours. Narrow new capability is offset by documented live defects; reliability and journey reduced one point; headline readiness and other dimensions reassessed without material change."
+        },
+        "v2": {
+          "name": "V2 readiness",
+          "current": 85,
+          "confidence": "medium",
+          "status": "New worker and attribution features merged; reported live chat and analytics failures offset capability gains.",
+          "summary": "Dec 22: businessbuilder main cda49500, 30 PRs #1610–1639 merged since the previous assessment. #1611 documents actual ATSHack chat failures (greeting, unsupported booking, lost conversation, dead CTA); reported production traces #1632 and #1638 identify false owner escalations and refund-policy refusals. #1630/1637/1639 show signed test chats reached owner's inbox and exhausted shared owner-card/reply quotas, with additional per-address quota fixes; impact on real visitors possible, not verified. New fixes merged with targeted tests, but broad customer_ops/customer_api/site_reader still reports 215 failures and 7378 passes (#1637), same failure set as baseline. #1629 adds weekly SEO/GEO and AI-search providers and Search Console onboarding; #1636 reports real ATSHack GA disappeared after Search Console connect until refresh, then merged per-source last-good fix. #1623/1624 adds Stripe/GA sales attribution, 57 targeted tests, not evidence of revenue or margins. Inbox UI reportedly Fable 8.6, not a premium website build. Latest main push workflow and combined status empty; deployments endpoint unavailable, SelfOperate public page inaccessible; public ATSHack page reachable, no transaction or chat initiated. Stromation main 8e10dfeb unchanged, scheduled merge train green; #386 open ($11.71 minimum versus $10 default, missing cloud judges). Skill log latest visible Dec 21 10:50 PM CT log-only, nothing unblocked. #1547 payment safety, #1539 duplicate reply, #1553 exact price and #1548–1552 app carryover still open. No fresh representative five-worker exam, unattended DB recovery, full SaaS/custom-agent delivery, paid handoffs, margins or founder hours. Narrow new capability is offset by documented live defects; reliability and journey reduced one point; headline readiness and other dimensions reassessed without material change."
+        },
+        "v3": {
+          "name": "V3 / Full 10/10 vision",
+          "current": 67,
+          "confidence": "medium",
+          "status": "Full SaaS, custom agents, autonomy and economics remain unproven.",
+          "summary": "Dec 22: businessbuilder main cda49500, 30 PRs #1610–1639 merged since the previous assessment. #1611 documents actual ATSHack chat failures (greeting, unsupported booking, lost conversation, dead CTA); reported production traces #1632 and #1638 identify false owner escalations and refund-policy refusals. #1630/1637/1639 show signed test chats reached owner's inbox and exhausted shared owner-card/reply quotas, with additional per-address quota fixes; impact on real visitors possible, not verified. New fixes merged with targeted tests, but broad customer_ops/customer_api/site_reader still reports 215 failures and 7378 passes (#1637), same failure set as baseline. #1629 adds weekly SEO/GEO and AI-search providers and Search Console onboarding; #1636 reports real ATSHack GA disappeared after Search Console connect until refresh, then merged per-source last-good fix. #1623/1624 adds Stripe/GA sales attribution, 57 targeted tests, not evidence of revenue or margins. Inbox UI reportedly Fable 8.6, not a premium website build. Latest main push workflow and combined status empty; deployments endpoint unavailable, SelfOperate public page inaccessible; public ATSHack page reachable, no transaction or chat initiated. Stromation main 8e10dfeb unchanged, scheduled merge train green; #386 open ($11.71 minimum versus $10 default, missing cloud judges). Skill log latest visible Dec 21 10:50 PM CT log-only, nothing unblocked. #1547 payment safety, #1539 duplicate reply, #1553 exact price and #1548–1552 app carryover still open. No fresh representative five-worker exam, unattended DB recovery, full SaaS/custom-agent delivery, paid handoffs, margins or founder hours. Narrow new capability is offset by documented live defects; reliability and journey reduced one point; headline readiness and other dimensions reassessed without material change."
+        }
+      },
+      "autonomyProof": {
+        "measurement": "not measured",
+        "numerator": null,
+        "denominator": null,
+        "scope": "Representative supported routine workflows",
+        "observationWindow": null,
+        "note": "Representative success/attempt denominator is still unavailable; do not imply the 95–99% V3 mature target has been measured."
+      },
+      "founderWorkload": {
+        "measurement": "unknown",
+        "hoursPerWeek": null,
+        "targetHoursPerWeek": "1–2",
+        "targetContext": "mature V3 scale",
+        "note": "Darius minutes are not comprehensively separated from operator effort, customer approvals or specialist review."
+      },
+      "dimensions": {
+        "understanding": {
+          "current": 96,
+          "day30": 96,
+          "day60": 96,
+          "day90": 96,
+          "confidence": "high"
+        },
+        "website": {
+          "current": 79,
+          "day30": 87,
+          "day60": 93,
+          "day90": 97,
+          "confidence": "medium"
+        },
+        "saas": {
+          "current": 15,
+          "day30": 18,
+          "day60": 25,
+          "day90": 35,
+          "confidence": "medium"
+        },
+        "workforce": {
+          "current": 89,
+          "day30": 90,
+          "day60": 91,
+          "day90": 94,
+          "confidence": "medium"
+        },
+        "customAgents": {
+          "current": 20,
+          "day30": 24,
+          "day60": 30,
+          "day90": 40,
+          "confidence": "high"
+        },
+        "coordination": {
+          "current": 89,
+          "day30": 94,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "reliability": {
+          "current": 77,
+          "day30": 89,
+          "day60": 93,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "journey": {
+          "current": 96,
+          "day30": 97,
+          "day60": 97,
+          "day90": 98,
+          "confidence": "medium"
+        },
+        "commercial": {
+          "current": 86,
+          "day30": 91,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "economics": {
+          "current": 13,
+          "day30": 18,
+          "day60": 28,
+          "day90": 42,
+          "confidence": "high"
+        }
+      },
+      "businessOutlook": {
+        "reliability": "illustrative scenario",
+        "customersMin": 0,
+        "customersMax": 8,
+        "mrrMin": 0,
+        "mrrMax": 594,
+        "recurringRevenueOnly": true,
+        "assumptions": [
+          "Website builder repaired and repeatedly proven before reopening.",
+          "150–500 qualified prospects/visitors over 90 days; paid conversion roughly 1–2% (illustrative).",
+          "Supervised delivery capacity roughly 2–4 projects per month.",
+          "Up to six ongoing subscribers at merged $99/month founding rate, if deployed and retained."
+        ],
+        "note": "Illustrative scenario retained; no verified new paying-customer, margin or founder-only workload evidence. New attribution instrumentation is not revenue proof."
+      },
+      "biggestChange": "30 PRs merged, adding Alex SEO/GEO and sales attribution, but live Maya proof chats consumed customer quotas and analytics disappeared after Search Console connection; fixes merged, final live acceptance unverified.",
+      "method": "Dec 22: businessbuilder main cda49500, 30 PRs #1610–1639 merged since the previous assessment. #1611 documents actual ATSHack chat failures (greeting, unsupported booking, lost conversation, dead CTA); reported production traces #1632 and #1638 identify false owner escalations and refund-policy refusals. #1630/1637/1639 show signed test chats reached owner's inbox and exhausted shared owner-card/reply quotas, with additional per-address quota fixes; impact on real visitors possible, not verified. New fixes merged with targeted tests, but broad customer_ops/customer_api/site_reader still reports 215 failures and 7378 passes (#1637), same failure set as baseline. #1629 adds weekly SEO/GEO and AI-search providers and Search Console onboarding; #1636 reports real ATSHack GA disappeared after Search Console connect until refresh, then merged per-source last-good fix. #1623/1624 adds Stripe/GA sales attribution, 57 targeted tests, not evidence of revenue or margins. Inbox UI reportedly Fable 8.6, not a premium website build. Latest main push workflow and combined status empty; deployments endpoint unavailable, SelfOperate public page inaccessible; public ATSHack page reachable, no transaction or chat initiated. Stromation main 8e10dfeb unchanged, scheduled merge train green; #386 open ($11.71 minimum versus $10 default, missing cloud judges). Skill log latest visible Dec 21 10:50 PM CT log-only, nothing unblocked. #1547 payment safety, #1539 duplicate reply, #1553 exact price and #1548–1552 app carryover still open. No fresh representative five-worker exam, unattended DB recovery, full SaaS/custom-agent delivery, paid handoffs, margins or founder hours. Narrow new capability is offset by documented live defects; reliability and journey reduced one point; headline readiness and other dimensions reassessed without material change."
     }
   ]
 }
