@@ -1,29 +1,29 @@
 {
   "schemaVersion": 3,
   "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
-  "date": "2026-12-24",
-  "asOf": "2026-12-24T06:00:40-06:00",
+  "date": "2026-12-25",
+  "asOf": "2026-12-25T06:01:14-06:00",
   "milestones": {
     "v1": {
       "name": "V1 readiness",
-      "current": 80,
+      "current": 79,
       "confidence": "medium",
-      "status": "Premium website proof, safe paid delivery and deployed chat acceptance remain outstanding.",
-      "summary": "Dec 24: businessbuilder main b0a4cff6, two newly merged PRs #1644 and #1645. #1644 implements multiple read-only Stripe accounts, deduplication, account-level unknown states and isolated key replacement across Finances, Today, Insights and Jordan/Avery/Alex; independent money review READY, two-account click-through on real backend using fake Stripe at 390/1440, reported read-only production counter one business with live Stripe and zero affected by unknown-state change (not multi-account live acceptance). #1645 expands saved Google Analytics/Search Console reads, exact purchase joins, renewal and unseen-sale handling, consistent finance bars and actionable Insights; independent review READY, sample-preview checks at 390/1440, 201 changed backend tests reportedly pass on merged tree. One known money-truth wording test still fails; prior broad-suite failures remain unverified. Latest main push workflows and combined statuses empty, SelfOperate public site/pricing not accessible via web reader (not outage proof), ATSHack public site accessible. Stromation main 8e10dfeb unchanged, scheduled merge train green; draft #386 remains blocked on cloud judges and $11.71 minimum vs $10 default, skill-main 82fb45f2 log-only Dec 21 10:50 PM CT. #1547 payment isolation, #1539 duplicate replies, #1553 exact pricing and #1548–1552 app carryover still open. No new calibrated website build, deployed widget/quota acceptance, independently proven multi-account live journey, five-worker held-out exam, unattended DB recovery, paid handoffs, complete SaaS/custom-agent delivery, margin or founder-hour evidence. Modest merged/integration credit: workforce +1, journey +1 and V2 +1; no release reliability or V1 credit, rounded V3 remains 67. No paid tests or product changes initiated."
+      "status": "Premium website proof, safe paid delivery and live dashboard/chat acceptance remain outstanding.",
+      "summary": "Dec 25: businessbuilder main 2fd1b727, six commits #1646–1651 since yesterday's cutoff, all independently confirmed merged. #1646 adds funnel-step decline and possible automated-traffic signals, focused tests/sample preview reported; #1647 reports a signed-in sweep of three test businesses across four widths/light and dark, discovering a chat button covering a member site's pay button, indefinite blank Customers/Notifications retry loops, rejected dashboard reads, wrong worker/activity counts and Maya false escalations. Targeted tests and clean typecheck reported, not independently repeated. #1648 fixes job labels, #1649 fixes public sample-card overlap (10 widths measured), #1650 fixes payer counts, general chat and slow layout shifts. #1651 reports rolling promotion refused due to five unlisted Google Analytics/Search Console prod settings; overlay check reportedly passed against production after merge, explicitly no production change from overlay PR; subsequent promotion not established. GitHub push workflows/status empty and deployment endpoint unavailable. Public ATSHack readable; SelfOperate web reader inaccessible, not outage evidence. Stromation main 8e10dfeb unchanged; scheduled merge train success. Skill-main 38dbe233 Dec 25 5:50 AM CT log-only, no builder progress; #386 still open draft, cloud judges absent, $11.71 minimum exceeds $10 default, no authorization to change. #1547 payment isolation, #1539 duplicate replies, #1553 exact pricing, #1548–1552 app carryover remain open. No new calibrated website output, paid handoffs, representative worker exam, unattended DB recovery, complete SaaS/custom-agent deliveries, margins or founder-hours proof. New concrete pay-button obstruction and indefinitely blank owner pages plus unresolved release evidence warrant reliability -1, journey -1, V1 -1, V2 -1; targeted merged fixes prevent a larger reduction but do not establish production correction; V3 remains 67 rounded. No paid tests or product changes initiated."
     },
     "v2": {
       "name": "V2 readiness",
-      "current": 86,
+      "current": 85,
       "confidence": "medium",
-      "status": "Multi-account Stripe and richer Google Insights merged; live acceptance and worker quality remain incomplete.",
-      "summary": "Dec 24: businessbuilder main b0a4cff6, two newly merged PRs #1644 and #1645. #1644 implements multiple read-only Stripe accounts, deduplication, account-level unknown states and isolated key replacement across Finances, Today, Insights and Jordan/Avery/Alex; independent money review READY, two-account click-through on real backend using fake Stripe at 390/1440, reported read-only production counter one business with live Stripe and zero affected by unknown-state change (not multi-account live acceptance). #1645 expands saved Google Analytics/Search Console reads, exact purchase joins, renewal and unseen-sale handling, consistent finance bars and actionable Insights; independent review READY, sample-preview checks at 390/1440, 201 changed backend tests reportedly pass on merged tree. One known money-truth wording test still fails; prior broad-suite failures remain unverified. Latest main push workflows and combined statuses empty, SelfOperate public site/pricing not accessible via web reader (not outage proof), ATSHack public site accessible. Stromation main 8e10dfeb unchanged, scheduled merge train green; draft #386 remains blocked on cloud judges and $11.71 minimum vs $10 default, skill-main 82fb45f2 log-only Dec 21 10:50 PM CT. #1547 payment isolation, #1539 duplicate replies, #1553 exact pricing and #1548–1552 app carryover still open. No new calibrated website build, deployed widget/quota acceptance, independently proven multi-account live journey, five-worker held-out exam, unattended DB recovery, paid handoffs, complete SaaS/custom-agent delivery, margin or founder-hour evidence. Modest merged/integration credit: workforce +1, journey +1 and V2 +1; no release reliability or V1 credit, rounded V3 remains 67. No paid tests or product changes initiated."
+      "status": "Merged dashboard and worker fixes; live integration, reliability and workforce acceptance remain incomplete.",
+      "summary": "Dec 25: businessbuilder main 2fd1b727, six commits #1646–1651 since yesterday's cutoff, all independently confirmed merged. #1646 adds funnel-step decline and possible automated-traffic signals, focused tests/sample preview reported; #1647 reports a signed-in sweep of three test businesses across four widths/light and dark, discovering a chat button covering a member site's pay button, indefinite blank Customers/Notifications retry loops, rejected dashboard reads, wrong worker/activity counts and Maya false escalations. Targeted tests and clean typecheck reported, not independently repeated. #1648 fixes job labels, #1649 fixes public sample-card overlap (10 widths measured), #1650 fixes payer counts, general chat and slow layout shifts. #1651 reports rolling promotion refused due to five unlisted Google Analytics/Search Console prod settings; overlay check reportedly passed against production after merge, explicitly no production change from overlay PR; subsequent promotion not established. GitHub push workflows/status empty and deployment endpoint unavailable. Public ATSHack readable; SelfOperate web reader inaccessible, not outage evidence. Stromation main 8e10dfeb unchanged; scheduled merge train success. Skill-main 38dbe233 Dec 25 5:50 AM CT log-only, no builder progress; #386 still open draft, cloud judges absent, $11.71 minimum exceeds $10 default, no authorization to change. #1547 payment isolation, #1539 duplicate replies, #1553 exact pricing, #1548–1552 app carryover remain open. No new calibrated website output, paid handoffs, representative worker exam, unattended DB recovery, complete SaaS/custom-agent deliveries, margins or founder-hours proof. New concrete pay-button obstruction and indefinitely blank owner pages plus unresolved release evidence warrant reliability -1, journey -1, V1 -1, V2 -1; targeted merged fixes prevent a larger reduction but do not establish production correction; V3 remains 67 rounded. No paid tests or product changes initiated."
     },
     "v3": {
       "name": "V3 / Full 10/10 vision",
       "current": 67,
       "confidence": "medium",
       "status": "Full SaaS, custom agents, unattended recovery and economics remain unproven.",
-      "summary": "Dec 24: businessbuilder main b0a4cff6, two newly merged PRs #1644 and #1645. #1644 implements multiple read-only Stripe accounts, deduplication, account-level unknown states and isolated key replacement across Finances, Today, Insights and Jordan/Avery/Alex; independent money review READY, two-account click-through on real backend using fake Stripe at 390/1440, reported read-only production counter one business with live Stripe and zero affected by unknown-state change (not multi-account live acceptance). #1645 expands saved Google Analytics/Search Console reads, exact purchase joins, renewal and unseen-sale handling, consistent finance bars and actionable Insights; independent review READY, sample-preview checks at 390/1440, 201 changed backend tests reportedly pass on merged tree. One known money-truth wording test still fails; prior broad-suite failures remain unverified. Latest main push workflows and combined statuses empty, SelfOperate public site/pricing not accessible via web reader (not outage proof), ATSHack public site accessible. Stromation main 8e10dfeb unchanged, scheduled merge train green; draft #386 remains blocked on cloud judges and $11.71 minimum vs $10 default, skill-main 82fb45f2 log-only Dec 21 10:50 PM CT. #1547 payment isolation, #1539 duplicate replies, #1553 exact pricing and #1548–1552 app carryover still open. No new calibrated website build, deployed widget/quota acceptance, independently proven multi-account live journey, five-worker held-out exam, unattended DB recovery, paid handoffs, complete SaaS/custom-agent delivery, margin or founder-hour evidence. Modest merged/integration credit: workforce +1, journey +1 and V2 +1; no release reliability or V1 credit, rounded V3 remains 67. No paid tests or product changes initiated."
+      "summary": "Dec 25: businessbuilder main 2fd1b727, six commits #1646–1651 since yesterday's cutoff, all independently confirmed merged. #1646 adds funnel-step decline and possible automated-traffic signals, focused tests/sample preview reported; #1647 reports a signed-in sweep of three test businesses across four widths/light and dark, discovering a chat button covering a member site's pay button, indefinite blank Customers/Notifications retry loops, rejected dashboard reads, wrong worker/activity counts and Maya false escalations. Targeted tests and clean typecheck reported, not independently repeated. #1648 fixes job labels, #1649 fixes public sample-card overlap (10 widths measured), #1650 fixes payer counts, general chat and slow layout shifts. #1651 reports rolling promotion refused due to five unlisted Google Analytics/Search Console prod settings; overlay check reportedly passed against production after merge, explicitly no production change from overlay PR; subsequent promotion not established. GitHub push workflows/status empty and deployment endpoint unavailable. Public ATSHack readable; SelfOperate web reader inaccessible, not outage evidence. Stromation main 8e10dfeb unchanged; scheduled merge train success. Skill-main 38dbe233 Dec 25 5:50 AM CT log-only, no builder progress; #386 still open draft, cloud judges absent, $11.71 minimum exceeds $10 default, no authorization to change. #1547 payment isolation, #1539 duplicate replies, #1553 exact pricing, #1548–1552 app carryover remain open. No new calibrated website output, paid handoffs, representative worker exam, unattended DB recovery, complete SaaS/custom-agent deliveries, margins or founder-hours proof. New concrete pay-button obstruction and indefinitely blank owner pages plus unresolved release evidence warrant reliability -1, journey -1, V1 -1, V2 -1; targeted merged fixes prevent a larger reduction but do not establish production correction; V3 remains 67 rounded. No paid tests or product changes initiated."
     }
   },
   "autonomyProof": {
@@ -118,25 +118,25 @@
       "key": "reliability",
       "name": "Reliability, security & ongoing maintenance",
       "group": "V3 capability",
-      "current": 76,
+      "current": 75,
       "day30": 89,
       "day60": 93,
       "day90": 96,
       "confidence": "medium",
-      "blocker": "Need deployed chat widget click safety, quota isolation, database recovery, clean release gates and payment isolation.",
-      "nextMilestone": "Confirm latest widget and proof isolation in production, then recovery and payment gates."
+      "blocker": "Need deployed chat/pay-button safety, reliable dashboard reads, quota isolation, DB recovery, clean release gates and payment isolation.",
+      "nextMilestone": "Verify latest release after overlay fix, then chat/pay-button and recovery/payment gates."
     },
     {
       "key": "journey",
       "name": "Complete customer journey & ownership",
       "group": "V3 capability",
-      "current": 96,
+      "current": 95,
       "day30": 97,
       "day60": 97,
       "day90": 98,
       "confidence": "medium",
-      "blocker": "Need live widget and multi-account Insights acceptance, stable rebuild controls and three paid handoffs.",
-      "nextMilestone": "Verify deployed owner dashboard and paid handoff flows."
+      "blocker": "Need stable deployed dashboard and chat, live multi-account Insights acceptance, rebuild controls and three paid handoffs.",
+      "nextMilestone": "Verify signed-in owner dashboard and paid handoff flows after release."
     },
     {
       "key": "commercial",
@@ -171,35 +171,36 @@
     "Prove all five workers consistently 8.5+/10, exact pricing, duplicate-free replies and live chat.",
     "Prove unattended recovery, stable live integrations and paid fulfillment."
   ],
-  "biggestChange": "Two PRs merged supporting multiple read-only Stripe accounts and deeper Google Insights with exact sales attribution; sample/fake-provider tests pass, production acceptance unverified.",
+  "biggestChange": "Six PRs merged; signed-in testing found a pay-button obstruction and indefinitely blank dashboard pages, while a release was refused over staging configuration drift; production correction remains unverified.",
   "improvements": [
-    "#1644: multi-account Stripe reads, deduplication, unknown-state and key replacement; reported backend click-through with fake Stripe and production read-only count.",
-    "#1645: deeper GA/Search Console Insights, exact sales attribution and finance consistency; 201 changed backend tests reportedly pass."
+    "#1646: funnel-step decline and possible automated traffic insights; focused checks reported.",
+    "#1647–1650: retry, chat placement, worker counts, activity labels, mobile sample card, payer wording and routine Maya answers fixed in main; targeted checks reported.",
+    "#1651: production-only GA/Search Console settings declared in staging overlay; reported overlay check passes."
   ],
   "regressions": [
-    "No new regression independently established; existing money-truth wording test still fails.",
-    "Previous widget obstruction, quota isolation and broad-suite failures not independently cleared."
+    "Newly reported obstruction of member-site pay button and indefinite blank owner pages; production corrections not independently established.",
+    "Rolling release refused promotion over configuration drift; overlay fix merged, subsequent promotion unverified."
   ],
   "mergedDeployedVerified": {
     "merged": [
-      "businessbuilder b0a4cff6: #1644–1645 merged; Stromation and skill main unchanged."
+      "businessbuilder 2fd1b727: #1646–1651 merged; Stromation unchanged; skill-main log-only."
     ],
     "deployed": [
-      "Reported read-only production counter: one business with live Stripe; no multi-account live acceptance or latest release established."
+      "PR #1651 reports overlay check against live production and no production change; subsequent rollout unverified."
     ],
     "verified": [
-      "Canonical main and open PRs checked; reported sample-preview and fake-provider backend tests; push workflows/status empty; scheduled Stromation merge train green; public ATSHack accessible; SelfOperate public reader unavailable."
+      "Canonical main, six-commit comparison and open PRs checked; reported signed-in sweep and targeted checks; latest push statuses/workflows empty; deployments endpoint unavailable; scheduled Stromation merge train green; public ATSHack accessible; SelfOperate web reader unavailable."
     ]
   },
   "promisesOverreach": [
-    "Multi-account fake-provider tests and sample previews do not prove deployed acceptance.",
+    "Merged fixes and reported sample tests do not prove deployed acceptance.",
     "No new calibrated 8.5+ website or representative five-worker exam.",
-    "No paid customer or economic proof."
+    "No verified new paid fulfillment, margins or founder-hour proof."
   ],
-  "founderWorkloadTrend": "Founder-only hours remain unmeasured; new dashboard insights do not establish autonomous workload reduction.",
+  "founderWorkloadTrend": "Founder-only hours remain unmeasured; routine chat and reporting fixes do not establish autonomous workload reduction.",
   "nextActions": [
     "Resolve #386 cloud judges and budget with authorization; prove complete 8.5+/10 website preserving live flows.",
-    "Verify deployed chat safety, multi-account Stripe/Google Insights, quota isolation and unattended recovery.",
+    "Verify successful release and deployed chat/pay-button safety, dashboard retries, multi-account Stripe/Google Insights, quota isolation and unattended recovery.",
     "Close payment isolation and app carryover; verify paid handoffs before expansion."
   ],
   "businessOutlook": {
@@ -215,13 +216,13 @@
       "Supervised delivery capacity roughly 2–4 projects per month.",
       "Up to six ongoing subscribers at merged $99/month founding rate, if deployed and retained."
     ],
-    "note": "Illustrative scenario retained; new attribution capability is not verified revenue, margins or founder-hour proof."
+    "note": "Illustrative scenario retained; new payer-count and attribution fixes do not establish verified SelfOperate revenue, margins or founder-only hours."
   },
   "costReporting": {
     "measuredSpend": "No forecast-initiated spend or new verified operating savings.",
     "reservedUnconfirmedSpend": "No paid tests, deployments, account creation, access expansion, product edits or cloud changes initiated.",
     "estimatedFutureCosts": "Integrated website minimum $11.71 versus $10 default unresolved; actual margins and founder hours unmeasured.",
-    "note": "Dec 24 read-only checks and forecast-only update; no forecast-initiated paid tests."
+    "note": "Dec 25 read-only checks and forecast-only update; no forecast-initiated paid tests."
   },
-  "method": "Dec 24: businessbuilder main b0a4cff6, two newly merged PRs #1644 and #1645. #1644 implements multiple read-only Stripe accounts, deduplication, account-level unknown states and isolated key replacement across Finances, Today, Insights and Jordan/Avery/Alex; independent money review READY, two-account click-through on real backend using fake Stripe at 390/1440, reported read-only production counter one business with live Stripe and zero affected by unknown-state change (not multi-account live acceptance). #1645 expands saved Google Analytics/Search Console reads, exact purchase joins, renewal and unseen-sale handling, consistent finance bars and actionable Insights; independent review READY, sample-preview checks at 390/1440, 201 changed backend tests reportedly pass on merged tree. One known money-truth wording test still fails; prior broad-suite failures remain unverified. Latest main push workflows and combined statuses empty, SelfOperate public site/pricing not accessible via web reader (not outage proof), ATSHack public site accessible. Stromation main 8e10dfeb unchanged, scheduled merge train green; draft #386 remains blocked on cloud judges and $11.71 minimum vs $10 default, skill-main 82fb45f2 log-only Dec 21 10:50 PM CT. #1547 payment isolation, #1539 duplicate replies, #1553 exact pricing and #1548–1552 app carryover still open. No new calibrated website build, deployed widget/quota acceptance, independently proven multi-account live journey, five-worker held-out exam, unattended DB recovery, paid handoffs, complete SaaS/custom-agent delivery, margin or founder-hour evidence. Modest merged/integration credit: workforce +1, journey +1 and V2 +1; no release reliability or V1 credit, rounded V3 remains 67. No paid tests or product changes initiated."
+  "method": "Dec 25: businessbuilder main 2fd1b727, six commits #1646–1651 since yesterday's cutoff, all independently confirmed merged. #1646 adds funnel-step decline and possible automated-traffic signals, focused tests/sample preview reported; #1647 reports a signed-in sweep of three test businesses across four widths/light and dark, discovering a chat button covering a member site's pay button, indefinite blank Customers/Notifications retry loops, rejected dashboard reads, wrong worker/activity counts and Maya false escalations. Targeted tests and clean typecheck reported, not independently repeated. #1648 fixes job labels, #1649 fixes public sample-card overlap (10 widths measured), #1650 fixes payer counts, general chat and slow layout shifts. #1651 reports rolling promotion refused due to five unlisted Google Analytics/Search Console prod settings; overlay check reportedly passed against production after merge, explicitly no production change from overlay PR; subsequent promotion not established. GitHub push workflows/status empty and deployment endpoint unavailable. Public ATSHack readable; SelfOperate web reader inaccessible, not outage evidence. Stromation main 8e10dfeb unchanged; scheduled merge train success. Skill-main 38dbe233 Dec 25 5:50 AM CT log-only, no builder progress; #386 still open draft, cloud judges absent, $11.71 minimum exceeds $10 default, no authorization to change. #1547 payment isolation, #1539 duplicate replies, #1553 exact pricing, #1548–1552 app carryover remain open. No new calibrated website output, paid handoffs, representative worker exam, unattended DB recovery, complete SaaS/custom-agent deliveries, margins or founder-hours proof. New concrete pay-button obstruction and indefinitely blank owner pages plus unresolved release evidence warrant reliability -1, journey -1, V1 -1, V2 -1; targeted merged fixes prevent a larger reduction but do not establish production correction; V3 remains 67 rounded. No paid tests or product changes initiated."
 }
