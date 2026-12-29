@@ -1,28 +1,28 @@
 {
   "schemaVersion": 3,
   "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
-  "date": "2026-12-28",
-  "asOf": "2026-12-28T05:56:06-06:00",
+  "date": "2026-12-29",
+  "asOf": "2026-12-29T05:58:31-06:00",
   "milestones": {
     "v1": {
       "name": "V1 readiness",
-      "current": 79,
+      "current": 81,
       "confidence": "medium",
-      "status": "Premium website proof, safe paid delivery and live dashboard/chat acceptance remain outstanding.",
+      "status": "Merged payment isolation and dashboard improvements; premium website and real paid handoff still unproven; checkout remains closed.",
       "summary": "Dec 28: independently verified businessbuilder main ce650e4e (seven merged PRs #1652–1658 since prior check), Stromation main 8e10dfeb unchanged. Merged fixes correct local-day financial reports and worker/integration status, Alex's stale/duplicate/false website findings, and single-read outage misclassification. PR #1652 reports read-only replay of 137 real records; #1655 reports 138 passing tests and sample production Postgres query; #1656–1658 report ATSHack record replays and real-browser fixture/live-site checks. #1657 reports prior release but latest production acceptance unverified; existing unrelated tests still fail. #1653 explicitly leaves DB rotation restart and IAM/env prerequisite unresolved; 144 repeated denied Alex jobs in seven days, now suppressed in code, not proof of autonomous recovery. Businessbuilder push runs and combined status empty; Stromation scheduled merge train and CodeBuild green, not deployed acceptance. #386 still held by $11.71 minimum vs $10 default and missing cloud judges; #1547 payment isolation, #1548–1552 app carryover, #1539 duplicate replies, #1553 exact pricing still open. Skill 2397aeb9 at 5:49 AM CT log-only, no blocker resolved; 770/770 unit and 20/20 browser gates previously reported, not rerun. ATSHack public home readable; SelfOperate apex/www unavailable to web reader, not outage proof. No new verified premium build, paid handoff, five-worker held-out exam, unattended recovery, full SaaS/custom-agent delivery, margins or founder hours. Narrow implemented/tested credit to workforce, reliability and journey, V2 +1; V1 and V3 unchanged at headline precision. No paid tests or operational changes initiated."
     },
     "v2": {
       "name": "V2 readiness",
-      "current": 86,
+      "current": 88,
       "confidence": "medium",
-      "status": "Merged financial accuracy, worker status and monitoring improvements; live integration, workforce and recovery acceptance incomplete.",
+      "status": "Merged worker, recovery, integration and dashboard improvements; live acceptance and five-worker quality proof incomplete.",
       "summary": "Dec 28: independently verified businessbuilder main ce650e4e (seven merged PRs #1652–1658 since prior check), Stromation main 8e10dfeb unchanged. Merged fixes correct local-day financial reports and worker/integration status, Alex's stale/duplicate/false website findings, and single-read outage misclassification. PR #1652 reports read-only replay of 137 real records; #1655 reports 138 passing tests and sample production Postgres query; #1656–1658 report ATSHack record replays and real-browser fixture/live-site checks. #1657 reports prior release but latest production acceptance unverified; existing unrelated tests still fail. #1653 explicitly leaves DB rotation restart and IAM/env prerequisite unresolved; 144 repeated denied Alex jobs in seven days, now suppressed in code, not proof of autonomous recovery. Businessbuilder push runs and combined status empty; Stromation scheduled merge train and CodeBuild green, not deployed acceptance. #386 still held by $11.71 minimum vs $10 default and missing cloud judges; #1547 payment isolation, #1548–1552 app carryover, #1539 duplicate replies, #1553 exact pricing still open. Skill 2397aeb9 at 5:49 AM CT log-only, no blocker resolved; 770/770 unit and 20/20 browser gates previously reported, not rerun. ATSHack public home readable; SelfOperate apex/www unavailable to web reader, not outage proof. No new verified premium build, paid handoff, five-worker held-out exam, unattended recovery, full SaaS/custom-agent delivery, margins or founder hours. Narrow implemented/tested credit to workforce, reliability and journey, V2 +1; V1 and V3 unchanged at headline precision. No paid tests or operational changes initiated."
     },
     "v3": {
       "name": "V3 / Full 10/10 vision",
-      "current": 67,
+      "current": 69,
       "confidence": "medium",
-      "status": "Full SaaS, custom agents, unattended recovery and economics remain unproven.",
+      "status": "Merged limited SaaS lifecycle and custom-agent fixture delivery; full automation, live economics and unattended operation unproven.",
       "summary": "Dec 28: independently verified businessbuilder main ce650e4e (seven merged PRs #1652–1658 since prior check), Stromation main 8e10dfeb unchanged. Merged fixes correct local-day financial reports and worker/integration status, Alex's stale/duplicate/false website findings, and single-read outage misclassification. PR #1652 reports read-only replay of 137 real records; #1655 reports 138 passing tests and sample production Postgres query; #1656–1658 report ATSHack record replays and real-browser fixture/live-site checks. #1657 reports prior release but latest production acceptance unverified; existing unrelated tests still fail. #1653 explicitly leaves DB rotation restart and IAM/env prerequisite unresolved; 144 repeated denied Alex jobs in seven days, now suppressed in code, not proof of autonomous recovery. Businessbuilder push runs and combined status empty; Stromation scheduled merge train and CodeBuild green, not deployed acceptance. #386 still held by $11.71 minimum vs $10 default and missing cloud judges; #1547 payment isolation, #1548–1552 app carryover, #1539 duplicate replies, #1553 exact pricing still open. Skill 2397aeb9 at 5:49 AM CT log-only, no blocker resolved; 770/770 unit and 20/20 browser gates previously reported, not rerun. ATSHack public home readable; SelfOperate apex/www unavailable to web reader, not outage proof. No new verified premium build, paid handoff, five-worker held-out exam, unattended recovery, full SaaS/custom-agent delivery, margins or founder hours. Narrow implemented/tested credit to workforce, reliability and journey, V2 +1; V1 and V3 unchanged at headline precision. No paid tests or operational changes initiated."
     }
   },
@@ -51,80 +51,80 @@
       "day60": 96,
       "day90": 96,
       "confidence": "high",
-      "blocker": "Need accurate live fact refresh and owner-approved branding across representative businesses.",
-      "nextMilestone": "Verify owner facts v6 and live reader fallback across real accounts."
+      "blocker": "Verified live business facts and branding.",
+      "nextMilestone": "Verify representative live fact refresh."
     },
     {
       "key": "website",
       "name": "Premium website delivery",
       "group": "V3 capability",
-      "current": 79,
+      "current": 80,
       "day30": 87,
       "day60": 93,
       "day90": 97,
       "confidence": "medium",
-      "blocker": "Need cloud judges, budget resolution and a complete 8.5+ rebuild preserving every live flow.",
-      "nextMilestone": "Resolve #386 and verify integrated app carryover."
+      "blocker": "Consistent calibrated 8.5+/10 websites; real paid build and functional carryover.",
+      "nextMilestone": "Resolve #386 cloud judge/budget and website order stack; prove real build."
     },
     {
       "key": "saas",
       "name": "Complete SaaS & existing-app engineering",
       "group": "V3 capability",
-      "current": 15,
-      "day30": 18,
+      "current": 22,
+      "day30": 22,
       "day60": 25,
       "day90": 35,
       "confidence": "medium",
-      "blocker": "Need complete deployed SaaS and existing-app handoffs.",
-      "nextMilestone": "Deliver end-to-end SaaS and existing-app change."
+      "blocker": "Actual automated app engineering, Stripe, maintenance, live end-to-end proof; lifecycle is off.",
+      "nextMilestone": "Prove app factory delivery after website milestone."
     },
     {
       "key": "workforce",
       "name": "Standard AI workforce capability",
       "group": "V3 capability",
-      "current": 91,
-      "day30": 91,
-      "day60": 91,
+      "current": 92,
+      "day30": 92,
+      "day60": 92,
       "day90": 94,
       "confidence": "medium",
-      "blocker": "Need all five consistently 8.5+/10, exact pricing, duplicate-free replies and live multi-account Stripe/Google and Alex monitoring acceptance.",
-      "nextMilestone": "Verify live integrated data accuracy and rerun five-worker held-out evaluation."
+      "blocker": "Five workers consistently 8.5+/10 on live held-out tasks; Maya promise safety.",
+      "nextMilestone": "Verify live worker and integration acceptance."
     },
     {
       "key": "customAgents",
       "name": "Automated custom-agent delivery",
       "group": "V3 capability",
-      "current": 20,
-      "day30": 24,
+      "current": 28,
+      "day30": 28,
       "day60": 30,
       "day90": 40,
-      "confidence": "high",
-      "blocker": "Need automated creation, activation and monitoring of tailored agents.",
-      "nextMilestone": "Deploy and monitor a custom customer worker."
+      "confidence": "medium",
+      "blocker": "Automated build/deploy, real inputs and models, payments, reliable live operation; fixture example only.",
+      "nextMilestone": "Prove real custom employee lifecycle after website milestone."
     },
     {
       "key": "coordination",
       "name": "Autonomous coordination & recovery",
       "group": "V3 capability",
-      "current": 89,
+      "current": 91,
       "day30": 94,
       "day60": 94,
       "day90": 96,
       "confidence": "medium",
-      "blocker": "Need unattended recovery after DB rotation, verified catch-up and owner alerts; IAM/env and automatic rollout prerequisites outstanding.",
-      "nextMilestone": "Prove recovery and catch-up after authorized credential rotation, without manual redeploy."
+      "blocker": "Repeated unattended failure recovery including DB rotation and paid build handoffs.",
+      "nextMilestone": "Verify interrupted-job recovery on representative live work."
     },
     {
       "key": "reliability",
       "name": "Reliability, security & ongoing maintenance",
       "group": "V3 capability",
-      "current": 76,
+      "current": 80,
       "day30": 89,
       "day60": 93,
       "day90": 96,
       "confidence": "medium",
-      "blocker": "Need deployed chat/pay-button safety, dashboard reads, quota and payment isolation, clean release gates and unattended DB recovery; monitoring fixes merged.",
-      "nextMilestone": "Verify latest release after overlay fix, then chat/pay-button and recovery/payment gates."
+      "blocker": "Live release acceptance, payment isolation, Maya safety, erasure and restore proof.",
+      "nextMilestone": "Verify merged safety repairs in deployed environment."
     },
     {
       "key": "journey",
@@ -135,71 +135,66 @@
       "day60": 97,
       "day90": 98,
       "confidence": "medium",
-      "blocker": "Need stable deployed dashboard/chat, correct local-day finances and live multi-account Insights acceptance, rebuild controls and three paid handoffs.",
-      "nextMilestone": "Verify signed-in owner dashboard and paid handoff flows after release."
+      "blocker": "Complete paid handoffs, ownership export and live dashboard acceptance.",
+      "nextMilestone": "Prove one paid website order through go-live and download."
     },
     {
       "key": "commercial",
       "name": "Commercial delivery & acquisition readiness",
       "group": "V3 capability",
-      "current": 86,
+      "current": 87,
       "day30": 91,
       "day60": 94,
       "day90": 96,
       "confidence": "medium",
-      "blocker": "Need reliable paid fulfillment, reopened offers and repeatable acquisition; new attribution not revenue proof.",
-      "nextMilestone": "Prove actual paid handoffs and measured acquisition."
+      "blocker": "Reopen safely, reliable paid fulfillment and real customer acquisition.",
+      "nextMilestone": "Meet OPENING.md readiness gates."
     },
     {
       "key": "economics",
       "name": "Economic proof & low-founder-workload operation",
       "group": "V3 capability",
-      "current": 13,
+      "current": 15,
       "day30": 18,
       "day60": 28,
       "day90": 42,
       "confidence": "high",
-      "blocker": "Need verified sales attribution, actual margins, autonomy denominator and founder-only hours.",
-      "nextMilestone": "Validate attributed revenue, service costs and founder workload."
+      "blocker": "Actual build and operating margins and founder workload; cost caps not enough.",
+      "nextMilestone": "Measure real costs and Darius hours on completed workflows."
     }
   ],
   "v1Remaining": [
-    "Prove repeatable 8.5+/10 websites preserving live functionality; reopen checkout and complete three paid owner handoffs.",
-    "Close payment isolation, release gates and DB rotation recovery; verify owner journeys."
+    "Calibrated 8.5+/10 real websites with functional carryover.",
+    "Merge website delivery stack, resolve cloud budget/judges, verify payment and live paid handoff before reopening."
   ],
   "v2Remaining": [
-    "Prove all five workers consistently 8.5+/10, exact pricing, duplicate-free replies and live chat.",
-    "Prove unattended recovery, stable live integrations and paid fulfillment."
+    "Five consistently capable standard workers and verified live integrations.",
+    "Unattended recovery and reliable paid fulfillment."
   ],
-  "biggestChange": "Seven PRs merged improving financial date accuracy, truthful worker status and Alex website monitoring; latest production acceptance remains unverified.",
+  "biggestChange": "Major reviewed merge batches added safer website checks, recovery, scoped SaaS/custom-agent lifecycles and cost guards; real paid website delivery remains unproven.",
   "improvements": [
-    "Workforce +1: merged and tested Alex finding accuracy and truthful worker status.",
-    "Reliability +1: merged two-read outage confirmation and financial date guardrails; no production recovery claim.",
-    "Customer journey +1: corrected business-local money dates and dashboard finding counts.",
-    "V2 +1: narrow implemented and tested capability improvements."
+    "Merged #1674 site-check egress and payment safety; #1865 dashboard and go-live gate fixes.",
+    "Merged #1728 custom-worker practice/off/billing lifecycle with fixture end-to-end example; #1821 app lifecycle flagged off.",
+    "Merged #1781/#1791 interrupted job recovery and #1769 customer cost guards."
   ],
-  "regressions": [],
+  "regressions": [
+    "Newly documented website handoff and budget mismatch gaps remain open; Maya promise safety switches remain off."
+  ],
   "mergedDeployedVerified": {
-    "merged": [
-      "businessbuilder main ce650e4e, PRs #1652–1658; Stromation main unchanged; skill 2397aeb9 log-only."
-    ],
-    "deployed": [
-      "#1657 references an earlier release; no independently verified latest production release or staging acceptance."
-    ],
-    "verified": [
-      "Main heads, open/recent merged PRs, available CI and builder log checked; PRs report local/live read-only record replays and browser tests; ATSHack publicly readable; SelfOperate not accessible via web reader."
-    ]
+    "merged": "Main 51ad03ff: major reviewed release batches #1849/#1861/#1863/#1865/#1867/#1868.",
+    "deployed": "Release descriptions report live page checks and rollback versions; latest deployment not independently confirmed.",
+    "verified": "Reported merged-tree tests and fixture journeys; no full real paid website build or repeated live recovery."
   },
   "promisesOverreach": [
-    "Merged fixes and reported sample tests do not prove deployed acceptance.",
-    "No new calibrated 8.5+ website or representative five-worker exam.",
-    "No verified new paid fulfillment, margins or founder-hour proof."
+    "Website checkout remains closed; no proven current real build.",
+    "Complete SaaS lifecycle off; automated application factory and payment flow unproven.",
+    "Custom agent delivery fixture-only; real models and typed inputs not proven."
   ],
-  "founderWorkloadTrend": "Founder-only hours remain unmeasured; routine chat and reporting fixes do not establish autonomous workload reduction.",
+  "founderWorkloadTrend": "Unknown; no comprehensive new time measurements.",
   "nextActions": [
-    "Resolve #386 cloud judges and budget with authorization; prove complete 8.5+/10 website preserving live flows.",
-    "Verify successful release and deployed chat/pay-button safety, dashboard retries, multi-account Stripe/Google Insights, quota isolation and unattended recovery.",
-    "Close payment isolation and app carryover; verify paid handoffs before expansion."
+    "Resolve #386 cloud judges and builder budget decision.",
+    "Complete website order stack and worker connection; verify safeguards.",
+    "Prove real paid website delivery and calibrated quality before reopening."
   ],
   "businessOutlook": {
     "reliability": "illustrative scenario",
@@ -214,13 +209,13 @@
       "Supervised delivery capacity roughly 2–4 projects per month.",
       "Up to six ongoing subscribers at merged $99/month founding rate, if deployed and retained."
     ],
-    "note": "Illustrative scenario unchanged; no new verified revenue, costs or founder hours."
+    "note": "Illustrative scenario unchanged; no verified customer revenue, costs or founder hours."
   },
   "costReporting": {
-    "measuredSpend": "No forecast-initiated spend or new verified operating savings.",
-    "reservedUnconfirmedSpend": "No paid tests, deployments, account creation, access expansion, product edits or cloud changes initiated.",
-    "estimatedFutureCosts": "Integrated website minimum $11.71 versus $10 default unresolved; actual margins and founder hours unmeasured.",
-    "note": "Dec 28 read-only checks and forecast-only update; no forecast-initiated paid tests."
+    "measuredSpend": "No forecast-initiated spend; no new verified customer bills.",
+    "reservedUnconfirmedSpend": "No paid tests, deployments, cloud changes or access expansion initiated.",
+    "estimatedFutureCosts": "Merged cost guard estimates $5–10 quiet and up to $111 peak on $99 subscription, unmeasured; integrated builder minimum $11.71 vs $10 unresolved.",
+    "note": "Dec 29 read-only review and forecast-only update."
   },
-  "method": "Dec 28: independently verified businessbuilder main ce650e4e (seven merged PRs #1652–1658 since prior check), Stromation main 8e10dfeb unchanged. Merged fixes correct local-day financial reports and worker/integration status, Alex's stale/duplicate/false website findings, and single-read outage misclassification. PR #1652 reports read-only replay of 137 real records; #1655 reports 138 passing tests and sample production Postgres query; #1656–1658 report ATSHack record replays and real-browser fixture/live-site checks. #1657 reports prior release but latest production acceptance unverified; existing unrelated tests still fail. #1653 explicitly leaves DB rotation restart and IAM/env prerequisite unresolved; 144 repeated denied Alex jobs in seven days, now suppressed in code, not proof of autonomous recovery. Businessbuilder push runs and combined status empty; Stromation scheduled merge train and CodeBuild green, not deployed acceptance. #386 still held by $11.71 minimum vs $10 default and missing cloud judges; #1547 payment isolation, #1548–1552 app carryover, #1539 duplicate replies, #1553 exact pricing still open. Skill 2397aeb9 at 5:49 AM CT log-only, no blocker resolved; 770/770 unit and 20/20 browser gates previously reported, not rerun. ATSHack public home readable; SelfOperate apex/www unavailable to web reader, not outage proof. No new verified premium build, paid handoff, five-worker held-out exam, unattended recovery, full SaaS/custom-agent delivery, margins or founder hours. Narrow implemented/tested credit to workforce, reliability and journey, V2 +1; V1 and V3 unchanged at headline precision. No paid tests or operational changes initiated."
+  "method": "Dec 29: canonical businessbuilder main 51ad03ff verified; Stromation main 8e10dfeb unchanged. Large reviewed merge batches #1849, #1861, #1863, #1865, #1867 and #1868 cover site-walk payment/egress isolation, dashboard controls, worker recovery, finance, cost caps, customer ownership and scoped app/custom-worker lifecycles. #1849 reports 1,185 touched Python tests and 172 web tests passed; #1863 280 Python passed/1 skipped; #1865 reports Chromium and go-live gate passed; #1867 98 Python passed with preexisting web/typecheck failures. PR #1674 is merged and tests pass but full live acceptance unverified. #1728 proves one custom worker example using fixture models/payments/storage and founder approval, not automated delivery at scale. #1821 adds flagged-off Complete SaaS lifecycle, 122 tests, browser and local PostgreSQL checks; actual app engineering, Stripe and owner notifications not proven. #1781 and #1791 repair interrupted work; no repeated live recovery evidence. #1769 adds fallback $25 AI guard and voice call limits; cost doc estimates $5–10 quiet and up to $111 peak at $99, no real bills. #1862 promise guard and app carryover switches off. #1866 reports 2,200 controls tested but open; only fixes confirmed merged via #1865 credited. OPENING.md explicitly says do not reopen: seven website PRs remain open, worker builder connection and budget/cap changes needed, no full real paid order; #1757 isolated 833 tests with simulated builder/hosting, not implementation credit. WEBSITE_ORDER_MAP reports three fictional design builds with placeholder images, not calibrated premium proof. Stromation #386 still blocked by $11.71 minimum vs $10 and unavailable cloud judges; skill fbbf1cfb at 5:50 AM CT log-only, no unblock. Businessbuilder main push runs/status empty, release PRs report live browser checks and rollback identifiers but latest deployment acceptance independently unverified; public SelfOperate reader inaccessible, ATSHack readable, Stromation Live state unknown in static reader. No paid tests, operational changes or access expansion initiated. Scores credit merged, scoped implementation and fixture proof only, not open work or enabled production capabilities."
 }
