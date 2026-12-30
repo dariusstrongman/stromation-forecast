@@ -11025,6 +11025,138 @@
       },
       "biggestChange": "Major reviewed merge batches added safer website checks, recovery, scoped SaaS/custom-agent lifecycles and cost guards; real paid website delivery remains unproven.",
       "method": "Dec 29: canonical businessbuilder main 51ad03ff verified; Stromation main 8e10dfeb unchanged. Large reviewed merge batches #1849, #1861, #1863, #1865, #1867 and #1868 cover site-walk payment/egress isolation, dashboard controls, worker recovery, finance, cost caps, customer ownership and scoped app/custom-worker lifecycles. #1849 reports 1,185 touched Python tests and 172 web tests passed; #1863 280 Python passed/1 skipped; #1865 reports Chromium and go-live gate passed; #1867 98 Python passed with preexisting web/typecheck failures. PR #1674 is merged and tests pass but full live acceptance unverified. #1728 proves one custom worker example using fixture models/payments/storage and founder approval, not automated delivery at scale. #1821 adds flagged-off Complete SaaS lifecycle, 122 tests, browser and local PostgreSQL checks; actual app engineering, Stripe and owner notifications not proven. #1781 and #1791 repair interrupted work; no repeated live recovery evidence. #1769 adds fallback $25 AI guard and voice call limits; cost doc estimates $5–10 quiet and up to $111 peak at $99, no real bills. #1862 promise guard and app carryover switches off. #1866 reports 2,200 controls tested but open; only fixes confirmed merged via #1865 credited. OPENING.md explicitly says do not reopen: seven website PRs remain open, worker builder connection and budget/cap changes needed, no full real paid order; #1757 isolated 833 tests with simulated builder/hosting, not implementation credit. WEBSITE_ORDER_MAP reports three fictional design builds with placeholder images, not calibrated premium proof. Stromation #386 still blocked by $11.71 minimum vs $10 and unavailable cloud judges; skill fbbf1cfb at 5:50 AM CT log-only, no unblock. Businessbuilder main push runs/status empty, release PRs report live browser checks and rollback identifiers but latest deployment acceptance independently unverified; public SelfOperate reader inaccessible, ATSHack readable, Stromation Live state unknown in static reader. No paid tests, operational changes or access expansion initiated. Scores credit merged, scoped implementation and fixture proof only, not open work or enabled production capabilities."
+    },
+    {
+      "date": "2026-12-30",
+      "asOf": "2026-12-30T06:04:16-06:00",
+      "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
+      "milestones": {
+        "v1": {
+          "name": "V1 readiness",
+          "current": 83,
+          "confidence": "medium",
+          "status": "Merged website order recovery, pre-payment intake and publishing; quality and real delivery not proven, sales closed.",
+          "summary": "Dec 30: canonical businessbuilder main 6f688761 and Stromation main 8e10dfeb verified. Eight merge PRs #1870–1877 since yesterday's checkpoint: #1872 integrates lost-start/change/approval recovery, background publishing and order monitoring; #1875 integrates pre-payment orders and gated Launch kit/handover, both switches still off and sales/signup closed; #1873 fixes paid customer classification; #1874 merges connected-app UX with in-place keys (production activation reported, Make/tools list off); #1876 adds visible-page payment refresh (~30s; background flag off); #1877 corrects unnecessary dashboard invalidation; #1870 reports 366.9 to 2.7 ms logo read on same-data alternating runs; #1871 reports 47 public pages and 105 links checked and removes unsupported promises. WEBSITE_ORDER_MAP explicitly limits evidence to fixture paths, not a real charge/build/live site, and portable download still omits owner edits. OPENING.md requires worker builder connection, alarms, cap/hold decisions and real end-to-end order; its merge checklist predates today's merged integration batches, while source PRs may remain open. No credit for remaining open app carryover, Maya promise guard, or unmerged changes. Stromation #386 remains held ($11.71 minimum vs $10 default; cloud judges missing); skill ff52c303 05:50 CT log says nothing unblocked. Current main combined status pending with no checks; accessible main workflow list provides no current production proof. Public SelfOperate reader inaccessible, not proof of outage. No new real bill, five-worker held-out quality test, complete SaaS/custom-agent lifecycle or founder time measurement. Credit only merged scoped order, reliability, coordination and integration improvements, not activated capabilities or calibrated design quality. No paid tests, deployment, configuration, spending or access changes initiated."
+        },
+        "v2": {
+          "name": "V2 readiness",
+          "current": 89,
+          "confidence": "medium",
+          "status": "Merged connection and finance UX and order recovery; live integrations, five-worker quality and paid fulfillment unproven.",
+          "summary": "Dec 30: canonical businessbuilder main 6f688761 and Stromation main 8e10dfeb verified. Eight merge PRs #1870–1877 since yesterday's checkpoint: #1872 integrates lost-start/change/approval recovery, background publishing and order monitoring; #1875 integrates pre-payment orders and gated Launch kit/handover, both switches still off and sales/signup closed; #1873 fixes paid customer classification; #1874 merges connected-app UX with in-place keys (production activation reported, Make/tools list off); #1876 adds visible-page payment refresh (~30s; background flag off); #1877 corrects unnecessary dashboard invalidation; #1870 reports 366.9 to 2.7 ms logo read on same-data alternating runs; #1871 reports 47 public pages and 105 links checked and removes unsupported promises. WEBSITE_ORDER_MAP explicitly limits evidence to fixture paths, not a real charge/build/live site, and portable download still omits owner edits. OPENING.md requires worker builder connection, alarms, cap/hold decisions and real end-to-end order; its merge checklist predates today's merged integration batches, while source PRs may remain open. No credit for remaining open app carryover, Maya promise guard, or unmerged changes. Stromation #386 remains held ($11.71 minimum vs $10 default; cloud judges missing); skill ff52c303 05:50 CT log says nothing unblocked. Current main combined status pending with no checks; accessible main workflow list provides no current production proof. Public SelfOperate reader inaccessible, not proof of outage. No new real bill, five-worker held-out quality test, complete SaaS/custom-agent lifecycle or founder time measurement. Credit only merged scoped order, reliability, coordination and integration improvements, not activated capabilities or calibrated design quality. No paid tests, deployment, configuration, spending or access changes initiated."
+        },
+        "v3": {
+          "name": "V3 / Full 10/10 vision",
+          "current": 70,
+          "confidence": "medium",
+          "status": "Scoped website workflow gains; complete SaaS/custom agents and economic/autonomy proof unchanged.",
+          "summary": "Dec 30: canonical businessbuilder main 6f688761 and Stromation main 8e10dfeb verified. Eight merge PRs #1870–1877 since yesterday's checkpoint: #1872 integrates lost-start/change/approval recovery, background publishing and order monitoring; #1875 integrates pre-payment orders and gated Launch kit/handover, both switches still off and sales/signup closed; #1873 fixes paid customer classification; #1874 merges connected-app UX with in-place keys (production activation reported, Make/tools list off); #1876 adds visible-page payment refresh (~30s; background flag off); #1877 corrects unnecessary dashboard invalidation; #1870 reports 366.9 to 2.7 ms logo read on same-data alternating runs; #1871 reports 47 public pages and 105 links checked and removes unsupported promises. WEBSITE_ORDER_MAP explicitly limits evidence to fixture paths, not a real charge/build/live site, and portable download still omits owner edits. OPENING.md requires worker builder connection, alarms, cap/hold decisions and real end-to-end order; its merge checklist predates today's merged integration batches, while source PRs may remain open. No credit for remaining open app carryover, Maya promise guard, or unmerged changes. Stromation #386 remains held ($11.71 minimum vs $10 default; cloud judges missing); skill ff52c303 05:50 CT log says nothing unblocked. Current main combined status pending with no checks; accessible main workflow list provides no current production proof. Public SelfOperate reader inaccessible, not proof of outage. No new real bill, five-worker held-out quality test, complete SaaS/custom-agent lifecycle or founder time measurement. Credit only merged scoped order, reliability, coordination and integration improvements, not activated capabilities or calibrated design quality. No paid tests, deployment, configuration, spending or access changes initiated."
+        }
+      },
+      "autonomyProof": {
+        "measurement": "not measured",
+        "numerator": null,
+        "denominator": null,
+        "scope": "Representative supported routine workflows",
+        "observationWindow": null,
+        "note": "Representative success/attempt denominator is still unavailable; do not imply the 95–99% V3 mature target has been measured."
+      },
+      "founderWorkload": {
+        "measurement": "unknown",
+        "hoursPerWeek": null,
+        "targetHoursPerWeek": "1–2",
+        "targetContext": "mature V3 scale",
+        "note": "Darius minutes are not comprehensively separated from operator effort, customer approvals or specialist review."
+      },
+      "dimensions": {
+        "understanding": {
+          "current": 96,
+          "day30": 96,
+          "day60": 96,
+          "day90": 96,
+          "confidence": "high"
+        },
+        "website": {
+          "current": 82,
+          "day30": 87,
+          "day60": 93,
+          "day90": 97,
+          "confidence": "medium"
+        },
+        "saas": {
+          "current": 22,
+          "day30": 22,
+          "day60": 25,
+          "day90": 35,
+          "confidence": "medium"
+        },
+        "workforce": {
+          "current": 92,
+          "day30": 92,
+          "day60": 92,
+          "day90": 94,
+          "confidence": "medium"
+        },
+        "customAgents": {
+          "current": 28,
+          "day30": 28,
+          "day60": 30,
+          "day90": 40,
+          "confidence": "medium"
+        },
+        "coordination": {
+          "current": 93,
+          "day30": 94,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "reliability": {
+          "current": 82,
+          "day30": 89,
+          "day60": 93,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "journey": {
+          "current": 97,
+          "day30": 97,
+          "day60": 97,
+          "day90": 98,
+          "confidence": "medium"
+        },
+        "commercial": {
+          "current": 88,
+          "day30": 91,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "economics": {
+          "current": 15,
+          "day30": 18,
+          "day60": 28,
+          "day90": 42,
+          "confidence": "high"
+        }
+      },
+      "businessOutlook": {
+        "reliability": "illustrative scenario",
+        "customersMin": 0,
+        "customersMax": 8,
+        "mrrMin": 0,
+        "mrrMax": 594,
+        "recurringRevenueOnly": true,
+        "assumptions": [
+          "Website builder repaired and repeatedly proven before reopening.",
+          "150–500 qualified prospects/visitors over 90 days; paid conversion roughly 1–2% (illustrative).",
+          "Supervised delivery capacity roughly 2–4 projects per month.",
+          "Up to six ongoing subscribers at merged $99/month founding rate, if deployed and retained."
+        ],
+        "note": "Illustrative scenario unchanged; no verified customer revenue, costs or founder hours."
+      },
+      "biggestChange": "Eight reviewed PRs merged, including website order recovery and background publishing, pre-payment intake, connected-app improvements and faster payment updates; actual paid delivery remains unproven.",
+      "method": "Dec 30: canonical businessbuilder main 6f688761 and Stromation main 8e10dfeb verified. Eight merge PRs #1870–1877 since yesterday's checkpoint: #1872 integrates lost-start/change/approval recovery, background publishing and order monitoring; #1875 integrates pre-payment orders and gated Launch kit/handover, both switches still off and sales/signup closed; #1873 fixes paid customer classification; #1874 merges connected-app UX with in-place keys (production activation reported, Make/tools list off); #1876 adds visible-page payment refresh (~30s; background flag off); #1877 corrects unnecessary dashboard invalidation; #1870 reports 366.9 to 2.7 ms logo read on same-data alternating runs; #1871 reports 47 public pages and 105 links checked and removes unsupported promises. WEBSITE_ORDER_MAP explicitly limits evidence to fixture paths, not a real charge/build/live site, and portable download still omits owner edits. OPENING.md requires worker builder connection, alarms, cap/hold decisions and real end-to-end order; its merge checklist predates today's merged integration batches, while source PRs may remain open. No credit for remaining open app carryover, Maya promise guard, or unmerged changes. Stromation #386 remains held ($11.71 minimum vs $10 default; cloud judges missing); skill ff52c303 05:50 CT log says nothing unblocked. Current main combined status pending with no checks; accessible main workflow list provides no current production proof. Public SelfOperate reader inaccessible, not proof of outage. No new real bill, five-worker held-out quality test, complete SaaS/custom-agent lifecycle or founder time measurement. Credit only merged scoped order, reliability, coordination and integration improvements, not activated capabilities or calibrated design quality. No paid tests, deployment, configuration, spending or access changes initiated."
     }
   ]
 }
