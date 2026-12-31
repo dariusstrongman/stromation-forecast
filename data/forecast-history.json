@@ -11157,6 +11157,138 @@
       },
       "biggestChange": "Eight reviewed PRs merged, including website order recovery and background publishing, pre-payment intake, connected-app improvements and faster payment updates; actual paid delivery remains unproven.",
       "method": "Dec 30: canonical businessbuilder main 6f688761 and Stromation main 8e10dfeb verified. Eight merge PRs #1870–1877 since yesterday's checkpoint: #1872 integrates lost-start/change/approval recovery, background publishing and order monitoring; #1875 integrates pre-payment orders and gated Launch kit/handover, both switches still off and sales/signup closed; #1873 fixes paid customer classification; #1874 merges connected-app UX with in-place keys (production activation reported, Make/tools list off); #1876 adds visible-page payment refresh (~30s; background flag off); #1877 corrects unnecessary dashboard invalidation; #1870 reports 366.9 to 2.7 ms logo read on same-data alternating runs; #1871 reports 47 public pages and 105 links checked and removes unsupported promises. WEBSITE_ORDER_MAP explicitly limits evidence to fixture paths, not a real charge/build/live site, and portable download still omits owner edits. OPENING.md requires worker builder connection, alarms, cap/hold decisions and real end-to-end order; its merge checklist predates today's merged integration batches, while source PRs may remain open. No credit for remaining open app carryover, Maya promise guard, or unmerged changes. Stromation #386 remains held ($11.71 minimum vs $10 default; cloud judges missing); skill ff52c303 05:50 CT log says nothing unblocked. Current main combined status pending with no checks; accessible main workflow list provides no current production proof. Public SelfOperate reader inaccessible, not proof of outage. No new real bill, five-worker held-out quality test, complete SaaS/custom-agent lifecycle or founder time measurement. Credit only merged scoped order, reliability, coordination and integration improvements, not activated capabilities or calibrated design quality. No paid tests, deployment, configuration, spending or access changes initiated."
+    },
+    {
+      "date": "2026-12-31",
+      "asOf": "2026-12-31T05:56:38-06:00",
+      "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
+      "milestones": {
+        "v1": {
+          "name": "V1 readiness",
+          "current": 83,
+          "confidence": "medium",
+          "status": "Merged website order recovery, pre-payment intake and publishing; quality and real delivery not proven, sales closed.",
+          "summary": "Dec 31: independently checked canonical main heads: businessbuilder 6f688761 (latest merged #1877, Dec 29 CT), Stromation 8e10dfeb (Nov 27), both unchanged from Dec 30. Updated PR search found no new merge or implementation since yesterday's checkpoint. Open PRs include fixture-only whole-order proof, app carryover and Maya promise guard; no additional credit. Latest skill 90eae840 05:50 CT check changed only CLOUD-LOOP.md; nothing unblocked; prior 770 unit and 20 browser passes were not rerun. Stromation #386 remains open with $11.71 minimum vs $10 default and missing cloud judges. WEBSITE_ORDER_MAP confirms stand-in builder/hosting, not real charge or live delivery; three fictional site checks omitted real pictures; OPENING.md still requires worker connection, alarms, limits decision and real order. DEPLOYED_FLAGS is Dec 2 snapshot, not live verification; main combined checks empty and visible workflow list has no recent release acceptance. Public site inaccessible to web reader, not proof of outage. CUSTOM-EMPLOYEE-PATH reports off/unverified live flags; COST_PER_CUSTOMER is estimated, not a real bill; no new complete SaaS delivery, five-worker quality validation, representative autonomy denominator or founder workload measurement. No material new evidence to raise or lower any score. Read-only review; no paid tests, deployments, spending, configuration or access changes."
+        },
+        "v2": {
+          "name": "V2 readiness",
+          "current": 89,
+          "confidence": "medium",
+          "status": "Merged connection and finance UX and order recovery; live integrations, five-worker quality and paid fulfillment unproven.",
+          "summary": "Dec 31: independently checked canonical main heads: businessbuilder 6f688761 (latest merged #1877, Dec 29 CT), Stromation 8e10dfeb (Nov 27), both unchanged from Dec 30. Updated PR search found no new merge or implementation since yesterday's checkpoint. Open PRs include fixture-only whole-order proof, app carryover and Maya promise guard; no additional credit. Latest skill 90eae840 05:50 CT check changed only CLOUD-LOOP.md; nothing unblocked; prior 770 unit and 20 browser passes were not rerun. Stromation #386 remains open with $11.71 minimum vs $10 default and missing cloud judges. WEBSITE_ORDER_MAP confirms stand-in builder/hosting, not real charge or live delivery; three fictional site checks omitted real pictures; OPENING.md still requires worker connection, alarms, limits decision and real order. DEPLOYED_FLAGS is Dec 2 snapshot, not live verification; main combined checks empty and visible workflow list has no recent release acceptance. Public site inaccessible to web reader, not proof of outage. CUSTOM-EMPLOYEE-PATH reports off/unverified live flags; COST_PER_CUSTOMER is estimated, not a real bill; no new complete SaaS delivery, five-worker quality validation, representative autonomy denominator or founder workload measurement. No material new evidence to raise or lower any score. Read-only review; no paid tests, deployments, spending, configuration or access changes."
+        },
+        "v3": {
+          "name": "V3 / Full 10/10 vision",
+          "current": 70,
+          "confidence": "medium",
+          "status": "Scoped website workflow gains; complete SaaS/custom agents and economic/autonomy proof unchanged.",
+          "summary": "Dec 31: independently checked canonical main heads: businessbuilder 6f688761 (latest merged #1877, Dec 29 CT), Stromation 8e10dfeb (Nov 27), both unchanged from Dec 30. Updated PR search found no new merge or implementation since yesterday's checkpoint. Open PRs include fixture-only whole-order proof, app carryover and Maya promise guard; no additional credit. Latest skill 90eae840 05:50 CT check changed only CLOUD-LOOP.md; nothing unblocked; prior 770 unit and 20 browser passes were not rerun. Stromation #386 remains open with $11.71 minimum vs $10 default and missing cloud judges. WEBSITE_ORDER_MAP confirms stand-in builder/hosting, not real charge or live delivery; three fictional site checks omitted real pictures; OPENING.md still requires worker connection, alarms, limits decision and real order. DEPLOYED_FLAGS is Dec 2 snapshot, not live verification; main combined checks empty and visible workflow list has no recent release acceptance. Public site inaccessible to web reader, not proof of outage. CUSTOM-EMPLOYEE-PATH reports off/unverified live flags; COST_PER_CUSTOMER is estimated, not a real bill; no new complete SaaS delivery, five-worker quality validation, representative autonomy denominator or founder workload measurement. No material new evidence to raise or lower any score. Read-only review; no paid tests, deployments, spending, configuration or access changes."
+        }
+      },
+      "autonomyProof": {
+        "measurement": "not measured",
+        "numerator": null,
+        "denominator": null,
+        "scope": "Representative supported routine workflows",
+        "observationWindow": null,
+        "note": "Representative success/attempt denominator is still unavailable; do not imply the 95–99% V3 mature target has been measured."
+      },
+      "founderWorkload": {
+        "measurement": "unknown",
+        "hoursPerWeek": null,
+        "targetHoursPerWeek": "1–2",
+        "targetContext": "mature V3 scale",
+        "note": "Darius minutes are not comprehensively separated from operator effort, customer approvals or specialist review."
+      },
+      "dimensions": {
+        "understanding": {
+          "current": 96,
+          "day30": 96,
+          "day60": 96,
+          "day90": 96,
+          "confidence": "high"
+        },
+        "website": {
+          "current": 82,
+          "day30": 87,
+          "day60": 93,
+          "day90": 97,
+          "confidence": "medium"
+        },
+        "saas": {
+          "current": 22,
+          "day30": 22,
+          "day60": 25,
+          "day90": 35,
+          "confidence": "medium"
+        },
+        "workforce": {
+          "current": 92,
+          "day30": 92,
+          "day60": 92,
+          "day90": 94,
+          "confidence": "medium"
+        },
+        "customAgents": {
+          "current": 28,
+          "day30": 28,
+          "day60": 30,
+          "day90": 40,
+          "confidence": "medium"
+        },
+        "coordination": {
+          "current": 93,
+          "day30": 94,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "reliability": {
+          "current": 82,
+          "day30": 89,
+          "day60": 93,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "journey": {
+          "current": 97,
+          "day30": 97,
+          "day60": 97,
+          "day90": 98,
+          "confidence": "medium"
+        },
+        "commercial": {
+          "current": 88,
+          "day30": 91,
+          "day60": 94,
+          "day90": 96,
+          "confidence": "medium"
+        },
+        "economics": {
+          "current": 15,
+          "day30": 18,
+          "day60": 28,
+          "day90": 42,
+          "confidence": "high"
+        }
+      },
+      "businessOutlook": {
+        "reliability": "illustrative scenario",
+        "customersMin": 0,
+        "customersMax": 8,
+        "mrrMin": 0,
+        "mrrMax": 594,
+        "recurringRevenueOnly": true,
+        "assumptions": [
+          "Website builder repaired and repeatedly proven before reopening.",
+          "150–500 qualified prospects/visitors over 90 days; paid conversion roughly 1–2% (illustrative).",
+          "Supervised delivery capacity roughly 2–4 projects per month.",
+          "Up to six ongoing subscribers at merged $99/month founding rate, if deployed and retained."
+        ],
+        "note": "Illustrative scenario unchanged; no verified customer revenue, costs or founder hours."
+      },
+      "biggestChange": "No material capability change: both canonical main heads unchanged; latest cloud check confirms builder blockers remain unresolved.",
+      "method": "Dec 31: independently checked canonical main heads: businessbuilder 6f688761 (latest merged #1877, Dec 29 CT), Stromation 8e10dfeb (Nov 27), both unchanged from Dec 30. Updated PR search found no new merge or implementation since yesterday's checkpoint. Open PRs include fixture-only whole-order proof, app carryover and Maya promise guard; no additional credit. Latest skill 90eae840 05:50 CT check changed only CLOUD-LOOP.md; nothing unblocked; prior 770 unit and 20 browser passes were not rerun. Stromation #386 remains open with $11.71 minimum vs $10 default and missing cloud judges. WEBSITE_ORDER_MAP confirms stand-in builder/hosting, not real charge or live delivery; three fictional site checks omitted real pictures; OPENING.md still requires worker connection, alarms, limits decision and real order. DEPLOYED_FLAGS is Dec 2 snapshot, not live verification; main combined checks empty and visible workflow list has no recent release acceptance. Public site inaccessible to web reader, not proof of outage. CUSTOM-EMPLOYEE-PATH reports off/unverified live flags; COST_PER_CUSTOMER is estimated, not a real bill; no new complete SaaS delivery, five-worker quality validation, representative autonomy denominator or founder workload measurement. No material new evidence to raise or lower any score. Read-only review; no paid tests, deployments, spending, configuration or access changes."
     }
   ]
 }
