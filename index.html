@@ -22,7 +22,7 @@
 <main>
   <div class="eyebrow">Independent SelfOperate progress</div>
   <h1>SelfOperate: V1 → V2 → V3</h1>
-  <p class="sub">A rolling evidence-based assessment of launch readiness, platform expansion, and the full 10/10 vision. V1, V2 and V3 are scored against different acceptance criteria; the V3 index is the equal-weight average of ten end-goal dimensions.</p>
+  <p class="sub">A rolling evidence-based assessment. Under the evidence-gated rubric, V1 measures launch readiness, V2 is dependency-limited readiness with expansion progress reported separately, and V3 is the equal-weight vision index, not release clearance.</p>
 
   <div class="grid" id="headlines"></div>
 
@@ -56,7 +56,7 @@
 
   <section class="panel">
     <h2 style="margin-top:0">History</h2>
-    <div class="note" style="margin:0 0 12px">Rubric changed on October 2, 2026. Older snapshots are preserved exactly and shown as legacy records; they are not directly comparable to V1/V2/V3 scores.</div>
+    <div class="note" style="margin:0 0 12px">Rubrics changed on October 2, 2026 and January 1, 2027. Historical snapshots are preserved; scores from different rubrics are not directly comparable. The first evidence-gated score is a methodology reset, not necessarily a product regression.</div>
     <div class="history-wrap"><table><thead><tr><th>Date</th><th>Rubric</th><th>Summary</th><th class="hide-mobile">Day-90 customers</th></tr></thead><tbody id="history"></tbody></table></div>
   </section>
 </main>
@@ -64,12 +64,14 @@
 const fmtMoney=n=>'$'+Number(n||0).toLocaleString();
 const card=(label,value,group='',extra='')=>`<div class="card">${group?`<div class="group">${group}</div>`:''}<div class="label">${label}</div><div class="value">${value}</div>${extra?`<div class="tiny">${extra}</div>`:''}</div>`;
 function renderV3(s){
-  document.getElementById('asof').textContent='Latest assessment: '+new Date(s.asOf).toLocaleString();
+  const gated=s.rubricVersion==='selfoperate-evidence-gated-2027-01-01';
+  document.getElementById('asof').textContent='Latest assessment: '+new Date(s.asOf).toLocaleString()+' · '+(gated?'Evidence-gated rubric':'Prior rubric (not comparable to evidence-gated scores)');
   const m=s.milestones||{};
   document.getElementById('headlines').innerHTML=[
     card('V1 readiness',(m.v1?.current??'—')+'%','Milestone',`${m.v1?.confidence||'unknown'} confidence · ${m.v1?.status||''}`),
     card('V2 readiness',(m.v2?.current??'—')+'%','Milestone',`${m.v2?.confidence||'unknown'} confidence · ${m.v2?.status||''}`),
-    card('V3 / 10/10 progress',(m.v3?.current??'—')+'%','Progress index',`${m.v3?.confidence||'unknown'} confidence`),
+    ...(gated&&Number.isFinite(s.audit?.v2ExpansionOnly)?[card('V2 expansion only',s.audit.v2ExpansionOnly+'%','Independent expansion progress','Excludes the V1 readiness dependency')]:[]),
+    card('V3 / 10/10 progress',(m.v3?.current??'—')+'%','Vision index',`${m.v3?.confidence||'unknown'} confidence${gated&&s.audit?.releaseStatus?.v3?' · Release '+s.audit.releaseStatus.v3:''}`),
     card('Autonomous completion',s.autonomyProof?.numerator!=null?`${s.autonomyProof.numerator}/${s.autonomyProof.denominator}`:'Not measured','Evidence'),
     card('Darius hours / week',s.founderWorkload?.hoursPerWeek!=null?s.founderWorkload.hoursPerWeek:'Unknown','Workload',`Target: ${s.founderWorkload?.targetHoursPerWeek||'1–2'} hrs`)
   ].join('');
@@ -96,7 +98,7 @@ function renderHistory(data){
   document.getElementById('history').innerHTML=[...(data.snapshots||[])].reverse().map(x=>{
     if(x.rubricVersion){
       const m=x.milestones||{};
-      return `<tr><td>${x.date}</td><td>V1/V2/V3</td><td>V1 ${m.v1?.current??'—'}% · V2 ${m.v2?.current??'—'}% · V3 ${m.v3?.current??'—'}%</td><td class="hide-mobile">${x.businessOutlook?.customersMin??'—'}–${x.businessOutlook?.customersMax??'—'}</td></tr>`;
+      return `<tr><td>${x.date}</td><td>${x.rubricVersion==='selfoperate-evidence-gated-2027-01-01'?'Evidence-gated':'V1/V2/V3 (prior rubric)'}</td><td>V1 ${m.v1?.current??'—'}% · V2 ${m.v2?.current??'—'}% · V3 ${m.v3?.current??'—'}%</td><td class="hide-mobile">${x.businessOutlook?.customersMin??'—'}–${x.businessOutlook?.customersMax??'—'}</td></tr>`;
     }
     const c=x.current||{};
     return `<tr><td>${x.date}</td><td>Legacy</td><td>Technical ${c.technical??'—'}% · Autonomy ${c.autonomy??'—'}% · Commercial ${c.commercial??'—'}% · Proof ${c.businessProof??'—'}%</td><td class="hide-mobile">${x.day90?.customersMin??'—'}–${x.day90?.customersMax??'—'}</td></tr>`;
