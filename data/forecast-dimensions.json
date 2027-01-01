@@ -1,29 +1,29 @@
 {
   "schemaVersion": 3,
-  "rubricVersion": "selfoperate-v1-v2-v3-2026-10-02",
-  "date": "2026-12-31",
-  "asOf": "2026-12-31T05:56:38-06:00",
+  "rubricVersion": "selfoperate-evidence-gated-2027-01-01",
+  "date": "2027-01-01",
+  "asOf": "2027-01-01T06:00:07-06:00",
   "milestones": {
     "v1": {
       "name": "V1 readiness",
-      "current": 83,
+      "current": 40,
       "confidence": "medium",
-      "status": "Merged website order recovery, pre-payment intake and publishing; quality and real delivery not proven, sales closed.",
-      "summary": "Dec 31: independently checked canonical main heads: businessbuilder 6f688761 (latest merged #1877, Dec 29 CT), Stromation 8e10dfeb (Nov 27), both unchanged from Dec 30. Updated PR search found no new merge or implementation since yesterday's checkpoint. Open PRs include fixture-only whole-order proof, app carryover and Maya promise guard; no additional credit. Latest skill 90eae840 05:50 CT check changed only CLOUD-LOOP.md; nothing unblocked; prior 770 unit and 20 browser passes were not rerun. Stromation #386 remains open with $11.71 minimum vs $10 default and missing cloud judges. WEBSITE_ORDER_MAP confirms stand-in builder/hosting, not real charge or live delivery; three fictional site checks omitted real pictures; OPENING.md still requires worker connection, alarms, limits decision and real order. DEPLOYED_FLAGS is Dec 2 snapshot, not live verification; main combined checks empty and visible workflow list has no recent release acceptance. Public site inaccessible to web reader, not proof of outage. CUSTOM-EMPLOYEE-PATH reports off/unverified live flags; COST_PER_CUSTOMER is estimated, not a real bill; no new complete SaaS delivery, five-worker quality validation, representative autonomy denominator or founder workload measurement. No material new evidence to raise or lower any score. Read-only review; no paid tests, deployments, spending, configuration or access changes."
+      "status": "BLOCKED: real premium build, cloud judges, worker connection, payment, live launch gates.",
+      "summary": "Jan 1 read-only review: canonical businessbuilder 6f688761 and Stromation 8e10dfeb unchanged; front-end skill 5eca184a log only, latest 05:49 CT check not rerun; app-factory 743ceb76 unchanged. Pinned designer 3542854c. Open PRs #1757/#1746/#1738/#1732/#1722, skill #183–190, app-factory #38, Stromation #386 receive no implementation credit; merged #1709 and #1743 are credited only for scoped evidence. Historical Dec 2 flags, no live AWS/Stripe/worker receipts; public site and pricing unavailable to web reader (not outage evidence). Nov 10 app-room proof is partial. No recent businessbuilder release acceptance; Stromation merge train success is not a live test. No paid tests or spending. First evidence-gated rubric baseline, not regression; score is evidence maturity, not code percent."
     },
     "v2": {
       "name": "V2 readiness",
-      "current": 89,
+      "current": 37,
       "confidence": "medium",
-      "status": "Merged connection and finance UX and order recovery; live integrations, five-worker quality and paid fulfillment unproven.",
-      "summary": "Dec 31: independently checked canonical main heads: businessbuilder 6f688761 (latest merged #1877, Dec 29 CT), Stromation 8e10dfeb (Nov 27), both unchanged from Dec 30. Updated PR search found no new merge or implementation since yesterday's checkpoint. Open PRs include fixture-only whole-order proof, app carryover and Maya promise guard; no additional credit. Latest skill 90eae840 05:50 CT check changed only CLOUD-LOOP.md; nothing unblocked; prior 770 unit and 20 browser passes were not rerun. Stromation #386 remains open with $11.71 minimum vs $10 default and missing cloud judges. WEBSITE_ORDER_MAP confirms stand-in builder/hosting, not real charge or live delivery; three fictional site checks omitted real pictures; OPENING.md still requires worker connection, alarms, limits decision and real order. DEPLOYED_FLAGS is Dec 2 snapshot, not live verification; main combined checks empty and visible workflow list has no recent release acceptance. Public site inaccessible to web reader, not proof of outage. CUSTOM-EMPLOYEE-PATH reports off/unverified live flags; COST_PER_CUSTOMER is estimated, not a real bill; no new complete SaaS delivery, five-worker quality validation, representative autonomy denominator or founder workload measurement. No material new evidence to raise or lower any score. Read-only review; no paid tests, deployments, spending, configuration or access changes."
+      "status": "BLOCKED: dependency-limited min(V1, expansion-only 37%); prove all five workers, connectors and paid operation.",
+      "summary": "Jan 1 read-only review: canonical businessbuilder 6f688761 and Stromation 8e10dfeb unchanged; front-end skill 5eca184a log only, latest 05:49 CT check not rerun; app-factory 743ceb76 unchanged. Pinned designer 3542854c. Open PRs #1757/#1746/#1738/#1732/#1722, skill #183–190, app-factory #38, Stromation #386 receive no implementation credit; merged #1709 and #1743 are credited only for scoped evidence. Historical Dec 2 flags, no live AWS/Stripe/worker receipts; public site and pricing unavailable to web reader (not outage evidence). Nov 10 app-room proof is partial. No recent businessbuilder release acceptance; Stromation merge train success is not a live test. No paid tests or spending. First evidence-gated rubric baseline, not regression; score is evidence maturity, not code percent."
     },
     "v3": {
       "name": "V3 / Full 10/10 vision",
-      "current": 70,
+      "current": 36,
       "confidence": "medium",
-      "status": "Scoped website workflow gains; complete SaaS/custom agents and economic/autonomy proof unchanged.",
-      "summary": "Dec 31: independently checked canonical main heads: businessbuilder 6f688761 (latest merged #1877, Dec 29 CT), Stromation 8e10dfeb (Nov 27), both unchanged from Dec 30. Updated PR search found no new merge or implementation since yesterday's checkpoint. Open PRs include fixture-only whole-order proof, app carryover and Maya promise guard; no additional credit. Latest skill 90eae840 05:50 CT check changed only CLOUD-LOOP.md; nothing unblocked; prior 770 unit and 20 browser passes were not rerun. Stromation #386 remains open with $11.71 minimum vs $10 default and missing cloud judges. WEBSITE_ORDER_MAP confirms stand-in builder/hosting, not real charge or live delivery; three fictional site checks omitted real pictures; OPENING.md still requires worker connection, alarms, limits decision and real order. DEPLOYED_FLAGS is Dec 2 snapshot, not live verification; main combined checks empty and visible workflow list has no recent release acceptance. Public site inaccessible to web reader, not proof of outage. CUSTOM-EMPLOYEE-PATH reports off/unverified live flags; COST_PER_CUSTOMER is estimated, not a real bill; no new complete SaaS delivery, five-worker quality validation, representative autonomy denominator or founder workload measurement. No material new evidence to raise or lower any score. Read-only review; no paid tests, deployments, spending, configuration or access changes."
+      "status": "BLOCKED: separate vision index, not launch readiness; complete apps, custom agents, autonomy and economics.",
+      "summary": "Jan 1 read-only review: canonical businessbuilder 6f688761 and Stromation 8e10dfeb unchanged; front-end skill 5eca184a log only, latest 05:49 CT check not rerun; app-factory 743ceb76 unchanged. Pinned designer 3542854c. Open PRs #1757/#1746/#1738/#1732/#1722, skill #183–190, app-factory #38, Stromation #386 receive no implementation credit; merged #1709 and #1743 are credited only for scoped evidence. Historical Dec 2 flags, no live AWS/Stripe/worker receipts; public site and pricing unavailable to web reader (not outage evidence). Nov 10 app-room proof is partial. No recent businessbuilder release acceptance; Stromation merge train success is not a live test. No paid tests or spending. First evidence-gated rubric baseline, not regression; score is evidence maturity, not code percent."
     }
   },
   "autonomyProof": {
@@ -32,170 +32,170 @@
     "denominator": null,
     "scope": "Representative supported routine workflows",
     "observationWindow": null,
-    "note": "Representative success/attempt denominator is still unavailable; do not imply the 95–99% V3 mature target has been measured."
+    "note": "No representative supported routine-workflow denominator."
   },
   "founderWorkload": {
     "measurement": "unknown",
     "hoursPerWeek": null,
     "targetHoursPerWeek": "1–2",
     "targetContext": "mature V3 scale",
-    "note": "Darius minutes are not comprehensively separated from operator effort, customer approvals or specialist review."
+    "note": "No comprehensive founder time records."
   },
   "dimensions": [
     {
       "key": "understanding",
       "name": "Business understanding & scope selection",
       "group": "V3 capability",
-      "current": 96,
-      "day30": 96,
-      "day60": 96,
-      "day90": 96,
-      "confidence": "high",
-      "blocker": "Verified live business facts and branding.",
-      "nextMilestone": "Verify representative live fact refresh."
+      "current": 53,
+      "day30": 53,
+      "day60": 53,
+      "day90": 53,
+      "confidence": "medium",
+      "blocker": "Verify live facts, research and scope selection.",
+      "nextMilestone": "Verify live facts, research and scope selection."
     },
     {
       "key": "website",
       "name": "Premium website delivery",
       "group": "V3 capability",
-      "current": 82,
-      "day30": 87,
-      "day60": 93,
-      "day90": 97,
+      "current": 40,
+      "day30": 40,
+      "day60": 40,
+      "day90": 40,
       "confidence": "medium",
-      "blocker": "Calibrated 8.5+/10 quality, functional carryover, real paid build.",
-      "nextMilestone": "Resolve #386 cloud judges/budget; prove real website order."
+      "blocker": "Calibrated 8.5+ real builds, revisions and paid delivery.",
+      "nextMilestone": "Calibrated 8.5+ real builds, revisions and paid delivery."
     },
     {
       "key": "saas",
       "name": "Complete SaaS & existing-app engineering",
       "group": "V3 capability",
-      "current": 22,
-      "day30": 22,
-      "day60": 25,
-      "day90": 35,
+      "current": 33,
+      "day30": 33,
+      "day60": 33,
+      "day90": 33,
       "confidence": "medium",
-      "blocker": "Actual automated app engineering, Stripe, maintenance, live end-to-end proof; lifecycle is off.",
-      "nextMilestone": "Prove app factory delivery after website milestone."
+      "blocker": "Complete automated customer SaaS delivery.",
+      "nextMilestone": "Complete automated customer SaaS delivery."
     },
     {
       "key": "workforce",
       "name": "Standard AI workforce capability",
       "group": "V3 capability",
-      "current": 92,
-      "day30": 92,
-      "day60": 92,
-      "day90": 94,
+      "current": 40,
+      "day30": 40,
+      "day60": 40,
+      "day90": 40,
       "confidence": "medium",
-      "blocker": "Five workers consistently 8.5+/10 on live held-out tasks; Maya promise safety.",
-      "nextMilestone": "Verify live worker and integration acceptance."
+      "blocker": "Five workers 8.5+ on real tasks with action receipts.",
+      "nextMilestone": "Five workers 8.5+ on real tasks with action receipts."
     },
     {
       "key": "customAgents",
       "name": "Automated custom-agent delivery",
       "group": "V3 capability",
-      "current": 28,
-      "day30": 28,
-      "day60": 30,
+      "current": 40,
+      "day30": 40,
+      "day60": 40,
       "day90": 40,
       "confidence": "medium",
-      "blocker": "Automated build/deploy, real inputs and models, payments, reliable live operation; fixture example only.",
-      "nextMilestone": "Prove real custom employee lifecycle after website milestone."
+      "blocker": "Automated live sandboxed build, payment and operation.",
+      "nextMilestone": "Automated live sandboxed build, payment and operation."
     },
     {
       "key": "coordination",
       "name": "Autonomous coordination & recovery",
       "group": "V3 capability",
-      "current": 93,
-      "day30": 94,
-      "day60": 94,
-      "day90": 96,
+      "current": 27,
+      "day30": 27,
+      "day60": 27,
+      "day90": 27,
       "confidence": "medium",
-      "blocker": "Worker-to-builder connection and repeated unattended live recovery.",
-      "nextMilestone": "Verify worker builder connection and unattended recovery."
+      "blocker": "Unattended recovery and measured autonomy.",
+      "nextMilestone": "Unattended recovery and measured autonomy."
     },
     {
       "key": "reliability",
       "name": "Reliability, security & ongoing maintenance",
       "group": "V3 capability",
-      "current": 82,
-      "day30": 89,
-      "day60": 93,
-      "day90": 96,
+      "current": 40,
+      "day30": 40,
+      "day60": 40,
+      "day90": 40,
       "confidence": "medium",
-      "blocker": "Live release acceptance, payment safety, DB recovery and erasure/restore proof.",
-      "nextMilestone": "Verify merged payment and release safeguards live."
+      "blocker": "Production acceptance, restore, security and privacy.",
+      "nextMilestone": "Production acceptance, restore, security and privacy."
     },
     {
       "key": "journey",
       "name": "Complete customer journey & ownership",
       "group": "V3 capability",
-      "current": 97,
-      "day30": 97,
-      "day60": 97,
-      "day90": 98,
+      "current": 40,
+      "day30": 40,
+      "day60": 40,
+      "day90": 40,
       "confidence": "medium",
-      "blocker": "Real paid handoff, portable owner edits and complete live delivery.",
-      "nextMilestone": "Prove payment through publish, domain, handoff and export."
+      "blocker": "Real purchase, fulfillment and ownership.",
+      "nextMilestone": "Real purchase, fulfillment and ownership."
     },
     {
       "key": "commercial",
       "name": "Commercial delivery & acquisition readiness",
       "group": "V3 capability",
-      "current": 88,
-      "day30": 91,
-      "day60": 94,
-      "day90": 96,
+      "current": 33,
+      "day30": 33,
+      "day60": 33,
+      "day90": 33,
       "confidence": "medium",
-      "blocker": "Verify opening gates, enable promised delivery, reopen checkout and prove fulfillment.",
-      "nextMilestone": "Meet OPENING.md gates before opening."
+      "blocker": "Open safely, prove paid delivery and retention.",
+      "nextMilestone": "Open safely, prove paid delivery and retention."
     },
     {
       "key": "economics",
       "name": "Economic proof & low-founder-workload operation",
       "group": "V3 capability",
-      "current": 15,
-      "day30": 18,
-      "day60": 28,
-      "day90": 42,
-      "confidence": "high",
-      "blocker": "Actual build and operating margins and founder workload; cost caps not enough.",
-      "nextMilestone": "Measure real costs and Darius hours on completed workflows."
+      "current": 13,
+      "day30": 13,
+      "day60": 13,
+      "day90": 13,
+      "confidence": "low",
+      "blocker": "Actual unit economics and founder workload.",
+      "nextMilestone": "Actual unit economics and founder workload."
     }
   ],
   "v1Remaining": [
-    "Calibrated 8.5+/10 real websites and functional carryover.",
-    "Resolve cloud judge/budget, connect worker to builder and verify paid order, publishing and handoff before opening."
+    "Resolve cloud judges and budget, prove 8.5+/10 output and functional revisions.",
+    "Connect worker, verify real paid delivery and safe launch gates for both plans."
   ],
   "v2Remaining": [
-    "Five consistently capable standard workers and verified live integrations.",
-    "Repeated unattended recovery and reliable paid fulfillment."
+    "V1 prerequisites; five-worker quality and live connectors.",
+    "Prove unattended recovery, ownership and paid operations."
   ],
-  "biggestChange": "No material capability change: both canonical main heads unchanged; latest cloud check confirms builder blockers remain unresolved.",
+  "biggestChange": "Rubric reset: scores now derive from fixed evidence stages; no confirmed new product capability today.",
   "improvements": [
-    "No newly verified implementation or live capability since Dec 30."
+    "No material new product implementation; skill log only."
   ],
   "regressions": [
-    "No new confirmed material regression; latest release and customer delivery remain independently unverified."
+    "No confirmed new product regression; lower numbers reflect stricter rubric."
   ],
   "mergedDeployedVerified": {
-    "merged": "businessbuilder 6f688761 and Stromation 8e10dfeb unchanged; no new merged capability.",
-    "deployed": "Latest live release and worker flags unverified; Dec 2 flag snapshot is historical.",
-    "verified": "Dec 31 05:50 CT skill check log only; prior tests not rerun; fixture journeys not real paid build."
+    "merged": "Canonical heads unchanged; open-only improvements excluded.",
+    "deployed": "Dec 2 flags historical; current release/worker status unverified.",
+    "verified": "Local/component evidence and dated partial live room proof only; no new paid website or operating outcome."
   },
   "promisesOverreach": [
-    "Website sales and signup remain closed; no real current paid build.",
-    "Launch kit automation and business handover switches remain off; portable download misses owner edits.",
-    "Complete SaaS and real custom-agent delivery remain unproven."
+    "Website opening gates remain unmet; whole-order fixture PR still open.",
+    "SaaS and custom agent delivery disabled/unverified.",
+    "Portable edited website export incomplete."
   ],
-  "founderWorkloadTrend": "Unknown; no comprehensive new time measurements.",
+  "founderWorkloadTrend": "Unknown.",
   "nextActions": [
-    "Resolve #386 cloud judges and budget decision.",
-    "Verify worker connection, safety gates and real paid website workflow.",
-    "Prove calibrated quality and live ownership/handoff before reopening."
+    "Resolve Stromation #386 cloud judges and budget choice; fix designer edit gap.",
+    "Connect worker and satisfy opening gates, including merged retry/publish workflow.",
+    "Prove one actual premium website order through delivery before expanding scope."
   ],
   "businessOutlook": {
-    "reliability": "illustrative scenario",
+    "reliability": "illustrative scenario (carried forward; not measured)",
     "customersMin": 0,
     "customersMax": 8,
     "mrrMin": 0,
@@ -207,13 +207,570 @@
       "Supervised delivery capacity roughly 2–4 projects per month.",
       "Up to six ongoing subscribers at merged $99/month founding rate, if deployed and retained."
     ],
-    "note": "Illustrative scenario unchanged; no verified customer revenue, costs or founder hours."
+    "note": "Prior conditional scenario only; no verified actual customers, revenue, costs or founder hours. No new forecast supported."
   },
   "costReporting": {
-    "measuredSpend": "No new verified finished-build cost or customer bills; no forecast-initiated spend.",
-    "reservedUnconfirmedSpend": "No paid tests, deployments, cloud changes or access expansion initiated.",
-    "estimatedFutureCosts": "OPENING.md reports $40 per-build model ceiling, $30 daily limit and $5 default app hold; actual current build average unmeasured. #386 $11.71 vs $10 unresolved.",
-    "note": "Dec 31 read-only review and forecast-only update."
+    "measuredSpend": "No new verified completed build costs or live bills.",
+    "reservedUnconfirmedSpend": "No audit-initiated paid calls, deployment or access expansion.",
+    "estimatedFutureCosts": "Dec 29 estimates/caps only; #386 $11.71 vs $10 unresolved.",
+    "note": "Read-only product audit."
   },
-  "method": "Dec 31: independently checked canonical main heads: businessbuilder 6f688761 (latest merged #1877, Dec 29 CT), Stromation 8e10dfeb (Nov 27), both unchanged from Dec 30. Updated PR search found no new merge or implementation since yesterday's checkpoint. Open PRs include fixture-only whole-order proof, app carryover and Maya promise guard; no additional credit. Latest skill 90eae840 05:50 CT check changed only CLOUD-LOOP.md; nothing unblocked; prior 770 unit and 20 browser passes were not rerun. Stromation #386 remains open with $11.71 minimum vs $10 default and missing cloud judges. WEBSITE_ORDER_MAP confirms stand-in builder/hosting, not real charge or live delivery; three fictional site checks omitted real pictures; OPENING.md still requires worker connection, alarms, limits decision and real order. DEPLOYED_FLAGS is Dec 2 snapshot, not live verification; main combined checks empty and visible workflow list has no recent release acceptance. Public site inaccessible to web reader, not proof of outage. CUSTOM-EMPLOYEE-PATH reports off/unverified live flags; COST_PER_CUSTOMER is estimated, not a real bill; no new complete SaaS delivery, five-worker quality validation, representative autonomy denominator or founder workload measurement. No material new evidence to raise or lower any score. Read-only review; no paid tests, deployments, spending, configuration or access changes."
+  "method": "Jan 1 read-only review: canonical businessbuilder 6f688761 and Stromation 8e10dfeb unchanged; front-end skill 5eca184a log only, latest 05:49 CT check not rerun; app-factory 743ceb76 unchanged. Pinned designer 3542854c. Open PRs #1757/#1746/#1738/#1732/#1722, skill #183–190, app-factory #38, Stromation #386 receive no implementation credit; merged #1709 and #1743 are credited only for scoped evidence. Historical Dec 2 flags, no live AWS/Stripe/worker receipts; public site and pricing unavailable to web reader (not outage evidence). Nov 10 app-room proof is partial. No recent businessbuilder release acceptance; Stromation merge train success is not a live test. No paid tests or spending. First evidence-gated rubric baseline, not regression; score is evidence maturity, not code percent. 30/60/90 estimates flat baseline until evidence justifies milestones. {\"v1\":\"240/6 -> 40\",\"v2ExpansionOnly\":\"220/6 -> 37\",\"v2\":\"min(40, 37) = 37\",\"v3\":\"1080/30 -> 36\"}",
+  "audit": {
+    "v2ExpansionOnly": 37,
+    "releaseStatus": {
+      "v1": "BLOCKED",
+      "v2": "BLOCKED",
+      "v3": "BLOCKED"
+    },
+    "v1Criteria": [
+      {
+        "id": "A",
+        "score": 60,
+        "evidence": "Local API/site/Postgres intake; fact and plan flows tested, external research and Google login omitted.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/activation.md",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/setup.md"
+        ],
+        "blocker": "Verify live research and plan selection.",
+        "confidence": "medium",
+        "state": "integrated local"
+      },
+      {
+        "id": "B",
+        "score": 40,
+        "evidence": "Pinned designer has component checks; latest cloud judge/design repairs and carryover remain open, outputs ungraded.",
+        "source": [
+          "https://github.com/dariusstrongman/Stromation/pull/386",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/builder-design.md",
+          "https://github.com/dariusstrongman/selfoperate-front-end-skill/commit/5eca184a797d131afad14488e7f93f67c49f917c"
+        ],
+        "blocker": "Cloud judges, budget, real calibrated 8.5+ and edit preservation.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "C",
+        "score": 40,
+        "evidence": "Existing order/hosting code and merged #1743; whole-order fixture #1757, publish #1738 and start #1722 still open.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/WEBSITE_ORDER_MAP.md",
+          "https://github.com/dariusstrongman/businessbuilder/pull/1757",
+          "https://github.com/dariusstrongman/businessbuilder/pull/1738",
+          "https://github.com/dariusstrongman/businessbuilder/pull/1722"
+        ],
+        "blocker": "Prove real payment to live site with revisions, domain and complete export for both plans.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "D",
+        "score": 40,
+        "evidence": "Merged #1709 adds monitoring; worker builder connection missing in last snapshot; retry PR remains open.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/pull/1709",
+          "https://github.com/dariusstrongman/businessbuilder/pull/1722",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/OPENING.md"
+        ],
+        "blocker": "Wire worker, safe idempotent retry and alarm evidence.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "E",
+        "score": 40,
+        "evidence": "Payment/cache fixes on main, security and privacy paths exist; historical flags only, baseline test failures and unresolved erasure.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/DEPLOYED_FLAGS.md",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/privacy.md",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/activation.md"
+        ],
+        "blocker": "Current release acceptance, restore, privacy and capacity.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "F",
+        "score": 20,
+        "evidence": "Offers, opening runbook and cost caps exist; opening gates explicitly unmet and no measured finished-build economics.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/OPENING.md",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/COST_PER_CUSTOMER.md"
+        ],
+        "blocker": "Complete opening gates; prove paid delivery and cost.",
+        "confidence": "medium",
+        "state": "partial foundation"
+      }
+    ],
+    "v2Criteria": [
+      {
+        "id": "G",
+        "score": 40,
+        "evidence": "Five workers have implementations and component tests; #1784 invented-message eval, no held-out live model quality proof.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/maya.md",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/richard.md",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/alex.md",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/avery.md",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/jordan.md",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/ai-quality.md"
+        ],
+        "blocker": "Each of five reaches 8.5+ on held-out realistic tasks.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "H",
+        "score": 40,
+        "evidence": "Merged #1804/#1813/#1823/#1827 connector fixes and mocked paths; real connected read/action/revocation not demonstrated.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/connections.md",
+          "https://github.com/dariusstrongman/businessbuilder/pull/1823"
+        ],
+        "blocker": "Representative real provider acceptance.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "I",
+        "score": 40,
+        "evidence": "Merged #1743 launch-kit and handoff switches historically off; existing-site onboarding also off in Dec 2 snapshot.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/pull/1743",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/WEBSITE_ORDER_MAP.md",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/DEPLOYED_FLAGS.md"
+        ],
+        "blocker": "Prove both live business paths.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "J",
+        "score": 40,
+        "evidence": "Worker sweeps, alert handling and component tests; no live recovery receipts.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/alerts.md",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/avery.md"
+        ],
+        "blocker": "Unattended representative operating routines.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "K",
+        "score": 40,
+        "evidence": "Dashboard local checks and ownership paths; privacy/export gaps including open #1690.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/dashboard.md",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/privacy.md",
+          "https://github.com/dariusstrongman/businessbuilder/pull/1690"
+        ],
+        "blocker": "Verify live ownership, privacy and consistent dashboard.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "L",
+        "score": 20,
+        "evidence": "Pricing, subscription/support code and cost bounds; real paid operating plan outcomes and bills unverified.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/OPENING.md",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/COST_PER_CUSTOMER.md",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/alerts.md"
+        ],
+        "blocker": "Real paid fulfillment and operating cost proof.",
+        "confidence": "low",
+        "state": "partial foundation"
+      }
+    ],
+    "v3Criteria": [
+      {
+        "id": "1a",
+        "score": 60,
+        "evidence": "Local intake/fact flow exercised with API and PostgreSQL.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/activation.md",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/setup.md"
+        ],
+        "blocker": "Live provenance.",
+        "confidence": "medium",
+        "state": "integrated local"
+      },
+      {
+        "id": "1b",
+        "score": 60,
+        "evidence": "Local first-run setup and plan selection walked; external research missing.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/activation.md",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/setup.md"
+        ],
+        "blocker": "Representative real business decisions.",
+        "confidence": "medium",
+        "state": "integrated local"
+      },
+      {
+        "id": "1c",
+        "score": 40,
+        "evidence": "Fact refresh and setup components tested; real site refresh/correction pending.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/setup.md"
+        ],
+        "blocker": "Verify live fact refresh and owner corrections.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "2a",
+        "score": 40,
+        "evidence": "Pinned designer has component checks; latest cloud judge/design repairs and carryover remain open, outputs ungraded.",
+        "source": [
+          "https://github.com/dariusstrongman/Stromation/pull/386",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/builder-design.md",
+          "https://github.com/dariusstrongman/selfoperate-front-end-skill/commit/5eca184a797d131afad14488e7f93f67c49f917c"
+        ],
+        "blocker": "Cloud judges, budget, real calibrated 8.5+ and edit preservation.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "2b",
+        "score": 40,
+        "evidence": "Legacy build/hosting and editing paths exist; current designer edit gap and carryover fixes open.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/builder-design.md",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/WEBSITE_ORDER_MAP.md"
+        ],
+        "blocker": "Real build, host, change and carryover.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "2c",
+        "score": 40,
+        "evidence": "Existing order/hosting code and merged #1743; whole-order fixture #1757, publish #1738 and start #1722 still open.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/WEBSITE_ORDER_MAP.md",
+          "https://github.com/dariusstrongman/businessbuilder/pull/1757",
+          "https://github.com/dariusstrongman/businessbuilder/pull/1738",
+          "https://github.com/dariusstrongman/businessbuilder/pull/1722"
+        ],
+        "blocker": "Prove real payment to live site with revisions, domain and complete export for both plans.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "3a",
+        "score": 40,
+        "evidence": "Merged app-factory foundations and inventory variant; general booking/groomer generation #38 open.",
+        "source": [
+          "https://github.com/dariusstrongman/selfoperate-app-factory/blob/743ceb760fb33c68854cbd3f40cfac2840313ae6/docs/OWNER-GO-LIVE.md",
+          "https://github.com/dariusstrongman/selfoperate-app-factory/pull/38"
+        ],
+        "blocker": "Merged supported requirements-to-app acceptance.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "3b",
+        "score": 40,
+        "evidence": "Nov 10 live inventory room upgrade/restore recorded, not full customer path with payments and auth.",
+        "source": [
+          "https://github.com/dariusstrongman/selfoperate-app-factory/blob/743ceb760fb33c68854cbd3f40cfac2840313ae6/tests/rooms/recorded/live-zero-skew-room-test-01.json"
+        ],
+        "blocker": "Isolated live app with real auth/payment/data.",
+        "confidence": "medium",
+        "state": "historical live partial"
+      },
+      {
+        "id": "3c",
+        "score": 20,
+        "evidence": "Merged app order contract #1821 off; maintenance/restore foundation but no real full customer order.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/pull/1821",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/saas-builder.md"
+        ],
+        "blocker": "Actual order, maintenance, export and restore.",
+        "confidence": "medium",
+        "state": "partial foundation"
+      },
+      {
+        "id": "4a",
+        "score": 40,
+        "evidence": "Five workers have implementations and component tests; #1784 invented-message eval, no held-out live model quality proof.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/maya.md",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/richard.md",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/alex.md",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/avery.md",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/jordan.md",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/ai-quality.md"
+        ],
+        "blocker": "Each of five reaches 8.5+ on held-out realistic tasks.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "4b",
+        "score": 40,
+        "evidence": "Merged #1804/#1813/#1823/#1827 connector fixes and mocked paths; real connected read/action/revocation not demonstrated.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/connections.md",
+          "https://github.com/dariusstrongman/businessbuilder/pull/1823"
+        ],
+        "blocker": "Representative real provider acceptance.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "4c",
+        "score": 40,
+        "evidence": "Standard worker guardrails and sweep tests; outcomes not repeatedly observed.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/ai-quality.md",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/alerts.md"
+        ],
+        "blocker": "Repeated useful live outcomes and safety.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "5a",
+        "score": 40,
+        "evidence": "Merged #1699/#1714/#1728 request/quote flow and offline tests; checkout off/unverified.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/pull/1699",
+          "https://github.com/dariusstrongman/businessbuilder/pull/1714",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/CUSTOM-EMPLOYEE-PATH.md"
+        ],
+        "blocker": "Live quote/payment.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "5b",
+        "score": 40,
+        "evidence": "Offline assembly and test code; model code sandbox absent, flags off.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/pull/1728",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/CUSTOM-EMPLOYEE-PATH.md"
+        ],
+        "blocker": "Real automated safe deployment.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "5c",
+        "score": 40,
+        "evidence": "Schedule, receipts, practice and pause code tested offline.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/pull/1728",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/CUSTOM-EMPLOYEE-PATH.md"
+        ],
+        "blocker": "Scheduled live operation and recovery.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "6a",
+        "score": 40,
+        "evidence": "Cross-worker handoff and sweep implementation; no actual end-to-end receipts.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/avery.md",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/maya.md",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/DEPLOYED_FLAGS.md"
+        ],
+        "blocker": "Live cross-worker execution.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "6b",
+        "score": 40,
+        "evidence": "Recovery/alerts implemented in part; worker-builder connection and retry gaps.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/pull/1709",
+          "https://github.com/dariusstrongman/businessbuilder/pull/1722",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/alerts.md"
+        ],
+        "blocker": "Unattended live recovery.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "6c",
+        "score": 0,
+        "evidence": "No representative success/attempt denominator or observation window available.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/OPENING.md"
+        ],
+        "blocker": "Measure 95–99% supported workflows without founder.",
+        "confidence": "low",
+        "state": "unknown"
+      },
+      {
+        "id": "7a",
+        "score": 40,
+        "evidence": "Merged fixes and historical deployment flags; no current release acceptance. Merge train is not deployment.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/DEPLOYED_FLAGS.md",
+          "https://github.com/dariusstrongman/businessbuilder/actions"
+        ],
+        "blocker": "Current release monitoring and rollback proof.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "7b",
+        "score": 40,
+        "evidence": "Local ownership checks and security components; unresolved baseline security tests.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/activation.md"
+        ],
+        "blocker": "Live isolation and permission acceptance.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "7c",
+        "score": 40,
+        "evidence": "Restore/erasure mechanisms and tests; object erasure off and domain cleanup gap, export PR open.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/privacy.md",
+          "https://github.com/dariusstrongman/businessbuilder/pull/1690"
+        ],
+        "blocker": "Live restore and complete erasure.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "8a",
+        "score": 40,
+        "evidence": "Local intake works but external login and checkout unwalked; before-pay PR open.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/activation.md",
+          "https://github.com/dariusstrongman/businessbuilder/pull/1746"
+        ],
+        "blocker": "Real signup and checkout.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "8b",
+        "score": 40,
+        "evidence": "Existing order/hosting code and merged #1743; whole-order fixture #1757, publish #1738 and start #1722 still open.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/WEBSITE_ORDER_MAP.md",
+          "https://github.com/dariusstrongman/businessbuilder/pull/1757",
+          "https://github.com/dariusstrongman/businessbuilder/pull/1738",
+          "https://github.com/dariusstrongman/businessbuilder/pull/1722"
+        ],
+        "blocker": "Prove real payment to live site with revisions, domain and complete export for both plans.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "8c",
+        "score": 40,
+        "evidence": "Existing export/edits/support mechanisms; edited takeaway omits changes and export #1690 open.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/WEBSITE_ORDER_MAP.md",
+          "https://github.com/dariusstrongman/businessbuilder/pull/1690"
+        ],
+        "blocker": "Portable complete ownership and support.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "9a",
+        "score": 40,
+        "evidence": "Merged launch plan corrections and opening safeguards; opening conditions not met.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/pull/1743",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/OPENING.md"
+        ],
+        "blocker": "Truthful open offer with gates satisfied.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "9b",
+        "score": 20,
+        "evidence": "Commercial/payment foundation and audit flow exist but actual paid website delivery/acquisition receipts unavailable.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/OPENING.md",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/alerts.md"
+        ],
+        "blocker": "Paid acquisition and fulfillment receipts.",
+        "confidence": "low",
+        "state": "partial foundation"
+      },
+      {
+        "id": "9c",
+        "score": 40,
+        "evidence": "Support/retention components and alerts tested; live capacity not established.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/status/alerts.md",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/OPENING.md"
+        ],
+        "blocker": "Proven retention, support and capacity.",
+        "confidence": "medium",
+        "state": "merged/component"
+      },
+      {
+        "id": "10a",
+        "score": 20,
+        "evidence": "Cost ledger and caps exist; no completed current build bill or customer actual margin.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/COST_PER_CUSTOMER.md"
+        ],
+        "blocker": "Measured costs and margins.",
+        "confidence": "low",
+        "state": "partial foundation"
+      },
+      {
+        "id": "10b",
+        "score": 20,
+        "evidence": "Per-customer operating caps and capacity estimates, no representative measured volume.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/swarm-1228/COST_PER_CUSTOMER.md",
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/OPENING.md"
+        ],
+        "blocker": "Real volume/unit economics.",
+        "confidence": "low",
+        "state": "partial foundation"
+      },
+      {
+        "id": "10c",
+        "score": 0,
+        "evidence": "No measured founder hours at mature supported scale.",
+        "source": [
+          "https://github.com/dariusstrongman/businessbuilder/blob/6f688761e6650b3631a31e5469bc53fa96840bee/docs/OPENING.md"
+        ],
+        "blocker": "Measure 1–2 hours/week.",
+        "confidence": "low",
+        "state": "unknown"
+      }
+    ],
+    "coverageNote": "Jan 1 read-only review: canonical businessbuilder 6f688761 and Stromation 8e10dfeb unchanged; front-end skill 5eca184a log only, latest 05:49 CT check not rerun; app-factory 743ceb76 unchanged. Pinned designer 3542854c. Open PRs #1757/#1746/#1738/#1732/#1722, skill #183–190, app-factory #38, Stromation #386 receive no implementation credit; merged #1709 and #1743 are credited only for scoped evidence. Historical Dec 2 flags, no live AWS/Stripe/worker receipts; public site and pricing unavailable to web reader (not outage evidence). Nov 10 app-room proof is partial. No recent businessbuilder release acceptance; Stromation merge train success is not a live test. No paid tests or spending. First evidence-gated rubric baseline, not regression; score is evidence maturity, not code percent.",
+    "arithmetic": {
+      "v1": "240/6 -> 40",
+      "v2ExpansionOnly": "220/6 -> 37",
+      "v2": "min(40, 37) = 37",
+      "v3": "1080/30 -> 36"
+    },
+    "workerStages": {
+      "Maya": 40,
+      "Richard": 40,
+      "Alex": 40,
+      "Avery": 40,
+      "Jordan": 40
+    },
+    "heads": {
+      "businessbuilder": "6f688761e6650b3631a31e5469bc53fa96840bee",
+      "Stromation": "8e10dfebf5f9309c58d8f9af2ddf2941107d5287",
+      "selfoperateFrontEndSkill": "5eca184a797d131afad14488e7f93f67c49f917c",
+      "selfoperateAppFactory": "743ceb760fb33c68854cbd3f40cfac2840313ae6",
+      "pinnedDesigner": "3542854ceb692a70f779be01d39152515b9ed0f4"
+    }
+  }
 }
